@@ -1,0 +1,364 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0" DefaultTargets="Build">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{80552638-67CB-450C-8760-A15B50C9D370}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MessageForm</RootNamespace>
+    <AssemblyName>MessageForm</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <LangVersion>6</LangVersion>
+    <SharedSourceDirectory>$(MSBuildThisFileDirectory)..\MessageForm.Net48\</SharedSourceDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>MessageForm.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>obj\$(Configuration)\Application.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon0.ico">
+      <LogicalName>MessageForm.Icons.0.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon1.ico">
+      <LogicalName>MessageForm.Icons.1.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon2.ico">
+      <LogicalName>MessageForm.Icons.2.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon3.ico">
+      <LogicalName>MessageForm.Icons.3.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon4.ico">
+      <LogicalName>MessageForm.Icons.4.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon5.ico">
+      <LogicalName>MessageForm.Icons.5.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon6.ico">
+      <LogicalName>MessageForm.Icons.6.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon7.ico">
+      <LogicalName>MessageForm.Icons.7.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon8.ico">
+      <LogicalName>MessageForm.Icons.8.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\$(Configuration)\Icon9.ico">
+      <LogicalName>MessageForm.Icons.9.ico</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\MessageForm.Net48\Localization.cs">
+      <Link>Localization.cs</Link>
+    </Compile>
+    <EmbeddedResource Include="..\MessageForm.Net48\Localization.resx">
+      <Link>Localization.resx</Link>
+      <WithCulture>false</WithCulture>
+      <LogicalName>MessageForm.Localization.resources</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\MessageForm.Net48\Print.cs">
+      <Link>Print.cs</Link>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\ComboBox.cs">
+      <Link>ComboBox.cs</Link>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\AboutForm.cs">
+      <SubType>Form</SubType>
+      <Link>AboutForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+      <Link>AboutForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\ArgumentParser.cs">
+      <Link>ArgumentParser.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\ArgumentParserForm.cs">
+      <SubType>Form</SubType>
+      <Link>ArgumentParserForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\ArgumentParserForm.Designer.cs">
+      <DependentUpon>ArgumentParserForm.cs</DependentUpon>
+      <Link>ArgumentParserForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\CodeGenerator.cs">
+      <Link>CodeGenerator.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\Constants.cs">
+      <Link>Constants.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\ErrorLog.cs">
+      <Link>ErrorLog.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\FileExtensionFilter.cs">
+      <Link>FileExtensionFilter.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\LinkLabel.cs">
+      <SubType>Component</SubType>
+      <Link>LinkLabel.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\MainForm.cs">
+      <SubType>Form</SubType>
+      <Link>MainForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <Link>MainForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\MessageForm.cs">
+      <SubType>Form</SubType>
+      <Link>MessageForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\MessageForm.Designer.cs">
+      <DependentUpon>MessageForm.cs</DependentUpon>
+      <Link>MessageForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\PersistentSettings.cs">
+      <SubType>Component</SubType>
+      <Link>PersistentSettings.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\PersistWindowState.cs">
+      <SubType>Component</SubType>
+      <Link>PersistWindowState.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\PreferencesForm.cs">
+      <SubType>Form</SubType>
+      <Link>PreferencesForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\PreferencesForm.Designer.cs">
+      <DependentUpon>PreferencesForm.cs</DependentUpon>
+      <Link>PreferencesForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\Program.cs">
+      <Link>Program.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\Properties\AssemblyInfo.cs">
+      <Link>Properties\AssemblyInfo.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\Settings.cs">
+      <Link>Settings.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\CodeForm.cs">
+      <SubType>Form</SubType>
+      <Link>CodeForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\CodeForm.Designer.cs">
+      <DependentUpon>CodeForm.cs</DependentUpon>
+      <Link>CodeForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\SingleInstance.cs">
+      <Link>SingleInstance.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\StaticMethods.cs">
+      <Link>StaticMethods.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\ContextMenu.cs">
+      <Link>ContextMenu.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\RichTextBox.cs">
+      <Link>RichTextBox.cs</Link>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\UpdateCheckForm.cs">
+      <SubType>Form</SubType>
+      <Link>UpdateCheckForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\UpdateCheckForm.Designer.cs">
+      <DependentUpon>UpdateCheckForm.cs</DependentUpon>
+      <Link>UpdateCheckForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\WebPWrapper.cs">
+      <Link>WebPWrapper.cs</Link>
+    </Compile>
+    <EmbeddedResource Include="..\MessageForm.Net48\UpdateCheckForm.resx">
+      <DependentUpon>UpdateCheckForm.cs</DependentUpon>
+      <Link>UpdateCheckForm.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\MessageForm.Net48\AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+      <Link>AboutForm.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\MessageForm.Net48\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <Link>MainForm.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\MessageForm.Net48\PreferencesForm.resx">
+      <DependentUpon>PreferencesForm.cs</DependentUpon>
+      <Link>PreferencesForm.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\MessageForm.Net48\Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+      <Link>Properties\Resources.resx</Link>
+    </EmbeddedResource>
+    <Compile Include="..\MessageForm.Net48\Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <Link>Properties\Resources.Designer.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\MessageForm.Net48\UpdateCheckForm.DesignTime.targets" />
+  <ItemGroup>
+    <Compile Include="..\MessageForm.Net48\FindForm.cs">
+      <SubType>Form</SubType>
+      <Link>FindForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\FindForm.Designer.cs">
+      <DependentUpon>FindForm.cs</DependentUpon>
+      <Link>FindForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\HelpForm.cs">
+      <SubType>Form</SubType>
+      <Link>HelpForm.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\HelpForm.Designer.cs">
+      <DependentUpon>HelpForm.cs</DependentUpon>
+      <Link>HelpForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\IconLibrary.cs">
+      <Link>IconLibrary.cs</Link>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\TextBox.cs">
+      <Link>TextBox.cs</Link>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="..\MessageForm.Net48\TextSearch.cs">
+      <Link>TextSearch.cs</Link>
+    </Compile>
+    <EmbeddedResource Include="..\MessageForm.Net48\MessageForm.resx">
+      <DependentUpon>MessageForm.cs</DependentUpon>
+      <Link>MessageForm.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\MessageForm.Net48\HelpForm.resx">
+      <DependentUpon>HelpForm.cs</DependentUpon>
+      <Link>HelpForm.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\MessageForm.Net48\FindForm.resx">
+      <DependentUpon>FindForm.cs</DependentUpon>
+      <Link>FindForm.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\license.txt">
+      <LogicalName>MessageForm.License.txt</LogicalName>
+      <Link>Resources\license.txt</Link>
+    </EmbeddedResource>
+    <None Include="..\MessageForm.Net48\Resources\libwebp.dll">
+      <Link>Resources\libwebp.dll</Link>
+    </None>
+    <EmbeddedResource Include="$(IntermediateOutputPath)libwebp.packed" Condition="'$(DesignTimeBuild)' != 'true'">
+      <LogicalName>IDR_LIBRARY_WEBP</LogicalName>
+      <WithCulture>false</WithCulture>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <None Include="..\MessageForm.Net48\prepare.ps1">
+      <Link>prepare.ps1</Link>
+    </None>
+  </ItemGroup>
+  <Target Name="PrepareApplicationIcon" BeforeTargets="PrepareResources;CoreCompile" Inputs="$(SharedSourceDirectory)Resources\Resources.dll;$(SharedSourceDirectory)IconLibrary.cs;$(SharedSourceDirectory)prepare.ps1" Outputs="$(ProjectDir)$(ApplicationIcon);$(ProjectDir)obj\$(Configuration)\Icon0.ico;$(ProjectDir)obj\$(Configuration)\Icon1.ico;$(ProjectDir)obj\$(Configuration)\Icon2.ico;$(ProjectDir)obj\$(Configuration)\Icon3.ico;$(ProjectDir)obj\$(Configuration)\Icon4.ico;$(ProjectDir)obj\$(Configuration)\Icon5.ico;$(ProjectDir)obj\$(Configuration)\Icon6.ico;$(ProjectDir)obj\$(Configuration)\Icon7.ico;$(ProjectDir)obj\$(Configuration)\Icon8.ico;$(ProjectDir)obj\$(Configuration)\Icon9.ico">
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(SharedSourceDirectory)prepare.ps1&quot; -OutputPath &quot;$(ProjectDir)$(ApplicationIcon)&quot;" />
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -Command &quot; $ErrorActionPreference = 'Stop'; Add-Type -Path '$(SharedSourceDirectory)IconLibrary.cs' -ReferencedAssemblies System.Drawing; for ($index = 0; $index -lt 10; $index++) { $iconPath = Join-Path '$(ProjectDir)obj\$(Configuration)' ('Icon' + $index + '.ico'); [FortSoft.Tools.IconLibrary]::ExportIconAtIndex( '$(SharedSourceDirectory)Resources\Resources.dll', $index, $iconPath); }&quot;" />
+    <ItemGroup>
+      <FileWrites Include="$(ProjectDir)$(ApplicationIcon)" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+  </ItemGroup>
+  <Target Name="PrepareLocalResourceInputs" BeforeTargets="CoreResGen">
+    <PropertyGroup>
+      <LocalResourceDirectory>$(LocalAppData)\FortSoft\Build\MessageForm\$(MSBuildProjectName)\$(Configuration)\</LocalResourceDirectory>
+    </PropertyGroup>
+    <ItemGroup>
+      <_LocalResourceInput Include="@(EmbeddedResource)" Condition="'%(EmbeddedResource.Type)' == 'Resx'">
+        <LocalFile>$(LocalResourceDirectory)%(Filename)%(Extension)</LocalFile>
+      </_LocalResourceInput>
+    </ItemGroup>
+    <Copy SourceFiles="@(_LocalResourceInput)" DestinationFiles="@(_LocalResourceInput->'%(LocalFile)')" SkipUnchangedFiles="true" />
+    <ItemGroup>
+      <EmbeddedResource Remove="@(_LocalResourceInput)" />
+      <EmbeddedResource Include="@(_LocalResourceInput->'%(LocalFile)')" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <Compile Include="..\MessageForm.Net48\PackedResource.cs">
+      <Link>PackedResource.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\MessageForm.Net48\DialogFrame.cs">
+      <Link>DialogFrame.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <Target Name="PackWebpResource" BeforeTargets="AssignTargetPaths;CoreCompile" Condition="'$(DesignTimeBuild)' != 'true'" Inputs="$(SharedSourceDirectory)Resources\libwebp.dll;$(SharedSourceDirectory)ResourcePacker.cs;$(SharedSourceDirectory)prepare.ps1" Outputs="$(IntermediateOutputPath)libwebp.packed">
+    <Exec WorkingDirectory="$(MSBuildProjectDirectory)" Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(SharedSourceDirectory)prepare.ps1&quot; -Source &quot;$(SharedSourceDirectory)Resources\libwebp.dll&quot; -Output &quot;$(IntermediateOutputPath)libwebp.packed.tmp&quot;" />
+    <Move SourceFiles="$(IntermediateOutputPath)libwebp.packed.tmp" DestinationFiles="$(IntermediateOutputPath)libwebp.packed" />
+    <ItemGroup>
+      <FileWrites Include="$(IntermediateOutputPath)libwebp.packed;$(IntermediateOutputPath)libwebp.packed.tmp" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <Compile Include="..\MessageForm.Net48\StatusStripHandler.cs">
+      <Link>StatusStripHandler.cs</Link>
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
