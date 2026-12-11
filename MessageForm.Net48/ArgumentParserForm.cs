@@ -70,6 +70,7 @@ namespace MessageForm {
             InitializeComponent();
             components = new Container();
             Localization.Attach(this);
+            panel.BorderStyle = Application.RenderWithVisualStyles ? BorderStyle.None : BorderStyle.Fixed3D;
             buttonApply.Visible = canApply;
             if (canApply) {
                 buttonApply.Left = textBoxOutput.Right - buttonApply.Width;
