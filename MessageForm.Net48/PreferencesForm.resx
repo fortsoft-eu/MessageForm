@@ -340,7 +340,7 @@
     <value>True</value>
   </data>
   <data name="pictureBox.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="&gt;&gt;button2.Type" xml:space="preserve">
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
@@ -361,7 +361,7 @@
     <value>button1</value>
   </data>
   <data name="pictureBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 113</value>
+    <value>12, 142</value>
   </data>
   <data name="button2.Location" type="System.Drawing.Point, System.Drawing">
     <value>297, 292</value>
@@ -388,7 +388,7 @@
     <value>$this</value>
   </data>
   <data name="label.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="&gt;&gt;pictureBox.Type" xml:space="preserve">
     <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
@@ -466,7 +466,7 @@
     <value>0</value>
   </data>
   <data name="label.Location" type="System.Drawing.Point, System.Drawing">
-    <value>35, 114</value>
+    <value>35, 143</value>
   </data>
   <data name="&gt;&gt;checkBox4.Type" xml:space="preserve">
     <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
@@ -502,21 +502,21 @@
     <value>True</value>
   </data>
   <data name="labelLanguage.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 145</value>
+    <value>12, 116</value>
   </data>
   <data name="labelLanguage.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
+    <value>4</value>
   </data>
   <data name="labelLanguage.Text" xml:space="preserve">
     <value>Language:</value>
   </data>
   <data name="comboBoxLanguage.Location" type="System.Drawing.Point, System.Drawing">
-    <value>195, 142</value>
+    <value>195, 113</value>
   </data>
   <data name="comboBoxLanguage.Size" type="System.Drawing.Size, System.Drawing">
     <value>153, 21</value>
   </data>
   <data name="comboBoxLanguage.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
+    <value>5</value>
   </data>
 </root>

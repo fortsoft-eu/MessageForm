@@ -21,10 +21,11 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using System;
+using System.Drawing;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
@@ -100,11 +101,21 @@ namespace MessageForm {
         /// </summary>
         public PreferencesForm() {
             InitializeComponent();
-            pictureBox.Image = Program.WarningIcon.ToBitmap();
+            using (Icon sized = new Icon(Program.WarningIcon, pictureBox.ClientSize)) {
+                pictureBox.Image = sized.ToBitmap();
+            }
+            Disposed += new EventHandler(OnDisposed);
             Localization.Attach(this);
             foreach (string code in languages) {
                 comboBoxLanguage.Items.Add(FortSoft.Tools.MessageForm.GetLanguageName(code));
             }
+        }
+
+        /// <summary>
+        /// Releases the warning image owned by the preferences dialog.
+        /// </summary>
+        private void OnDisposed(object sender, EventArgs e) {
+            pictureBox.Image?.Dispose();
         }
 
         /// <summary>

@@ -628,7 +628,7 @@
     <value>Některé změny vyžadují restart aplikace</value>
   </data>
   <data name="cs-CZ.PreferencesForm.groupBox3.Text" xml:space="preserve">
-    <value>Aplikace</value>
+    <value>Aktualizace</value>
   </data>
   <data name="cs-CZ.PreferencesForm.labelLanguage.Text" xml:space="preserve">
     <value>&amp;Jazyk:</value>
