@@ -160,7 +160,7 @@
     <value>Ne všem</value>
   </data>
   <data name="cs-CZ.Resources.ButtonClose" xml:space="preserve">
-    <value>Zavřít</value>
+    <value>&amp;Zavřít</value>
   </data>
   <data name="cs-CZ.Resources.CaptionError" xml:space="preserve">
     <value>Chyba</value>
@@ -172,16 +172,16 @@
     <value>Varování</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemAbout" xml:space="preserve">
-    <value>&amp;O aplikaci</value>
+    <value>&amp;O aplikaci...</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCheckForUpdates" xml:space="preserve">
-    <value>Zkontrolov&amp;at aktualizace</value>
+    <value>Zkontrolov&amp;at aktualizace...</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCopy" xml:space="preserve">
     <value>&amp;Kopírovat</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemEdit" xml:space="preserve">
-    <value>&amp;Úpravy</value>
+    <value>Úpr&amp;avy</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemExit" xml:space="preserve">
     <value>&amp;Konec</value>
@@ -199,28 +199,28 @@
     <value>&amp;Nastavení</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemExport" xml:space="preserve">
-    <value>&amp;Export snímku…</value>
+    <value>&amp;Export...</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemView" xml:space="preserve">
     <value>&amp;Zobrazení</value>
   </data>
   <data name="cs-CZ.Resources.MessageApplicationCannotRun" xml:space="preserve">
-    <value>Tuto aplikaci nelze spustit v tomto systému.</value>
+    <value>Tato aplikace nemůže běžet na Vašem systému.</value>
   </data>
   <data name="cs-CZ.Resources.MessageApplicationError" xml:space="preserve">
-    <value>Došlo k neočekávané chybě. Aplikace se ukončí.</value>
+    <value>Došlo k neočekávané chybě. Aplikace bude nyní ukončena.</value>
   </data>
   <data name="cs-CZ.Resources.MessageConnecting" xml:space="preserve">
-    <value>Připojování...</value>
+    <value>Probíhá připojování...</value>
   </data>
   <data name="cs-CZ.Resources.MessageReady" xml:space="preserve">
-    <value>Připraveno</value>
+    <value>Připraven</value>
   </data>
   <data name="cs-CZ.Resources.MessageUpdateAvailable" xml:space="preserve">
     <value>Je k dispozici aktualizace.</value>
   </data>
   <data name="cs-CZ.Resources.MessageUpdateCheckError" xml:space="preserve">
-    <value>Chyba při kontrole aktualizací. Zkuste to později.</value>
+    <value>Při kontrole aktualizací došlo k chybě. Prosím, zkuste to znovu později.</value>
   </data>
   <data name="cs-CZ.Resources.MessageUpToDate" xml:space="preserve">
     <value>Aplikace je aktuální.</value>
@@ -229,13 +229,13 @@
     <value>https://fortsoft.eu/</value>
   </data>
   <data name="cs-CZ.Resources.Description" xml:space="preserve">
-    <value>Ukázková aplikace pro testování třídy MessageForm. Je šířena pod licencí MIT. Obsahuje také kód pod licencemi MIT a BSD; příslušná licenční oznámení jsou uvedena níže.</value>
+    <value>Testovací aplikace k testování třídy MessageForm. Vydáno pod licencí MIT. Tento software používá části kódu v rámci licence MIT a části kódu v rámci licence BSD, jak je uvedeno níže.</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCopyAbout" xml:space="preserve">
-    <value>Kopírovat informace o aplikaci</value>
+    <value>Kopírovat text &amp;O aplikaci</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCopyLink" xml:space="preserve">
-    <value>Kopírovat odkaz</value>
+    <value>&amp;Kopírovat odkaz</value>
   </data>
   <data name="cs-CZ.Resources.DummyCaption" xml:space="preserve">
     <value>Záhlaví</value>
@@ -250,28 +250,28 @@
     <value>Dostupná verze:</value>
   </data>
   <data name="cs-CZ.Resources.LabelThisVersion" xml:space="preserve">
-    <value>Aktuální verze:</value>
+    <value>Tato verze:</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCopyVersion" xml:space="preserve">
-    <value>Kopírovat verzi</value>
+    <value>&amp;Kopírovat verzi</value>
   </data>
   <data name="cs-CZ.Resources.MessageInvalidResponse" xml:space="preserve">
     <value>Neplatná odpověď serveru</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemPreferences" xml:space="preserve">
-    <value>Před&amp;volby…</value>
+    <value>Před&amp;volby...</value>
   </data>
   <data name="cs-CZ.Resources.MessageHelpButtonClicked" xml:space="preserve">
-    <value>Stisknuto tlačítko nápovědy</value>
+    <value>Bylo kliknuto na tlačítko nápovědy</value>
   </data>
   <data name="cs-CZ.Resources.MessageHelpRequested" xml:space="preserve">
-    <value>Vyžádána nápověda</value>
+    <value>Byla požadována nápověda</value>
   </data>
   <data name="cs-CZ.Resources.MessagePreferencesSaved" xml:space="preserve">
     <value>Předvolby byly uloženy</value>
   </data>
   <data name="cs-CZ.Resources.MessagePreviewGenerated" xml:space="preserve">
-    <value>Náhled byl vytvořen</value>
+    <value>Náhled byl vygenerován</value>
   </data>
   <data name="cs-CZ.Resources.MessagePrinting" xml:space="preserve">
     <value>Probíhá tisk...</value>
@@ -289,10 +289,10 @@
     <value>Povoli&amp;t vizuální styly</value>
   </data>
   <data name="cs-CZ.Resources.MessageResetWarningLine1" xml:space="preserve">
-    <value>Opravdu chcete resetovat aplikaci?</value>
+    <value>Opravdu chcete nastavit aplikaci do jejího výchozího nastavení?</value>
   </data>
   <data name="cs-CZ.Resources.MessageResetWarningLine2" xml:space="preserve">
-    <value>Všechna uložená nastavení budou smazána.</value>
+    <value>Veškeré předvolby budou ztraceny.</value>
   </data>
   <data name="cs-CZ.Resources.CaptionExport" xml:space="preserve">
     <value>Export</value>
@@ -301,22 +301,22 @@
     <value>Tiskový výstup</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemPrint" xml:space="preserve">
-    <value>&amp;Tisk…</value>
+    <value>&amp;Tisk...</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemPrintPreview" xml:space="preserve">
-    <value>Ná&amp;hled tisku</value>
+    <value>Ná&amp;hled tisku...</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemShowCode" xml:space="preserve">
-    <value>Zobrazit &amp;kód</value>
+    <value>Zobrazit &amp;kód...</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemShowDialog" xml:space="preserve">
-    <value>Zobrazit &amp;dialog</value>
+    <value>Zobrazit &amp;dialog...</value>
   </data>
   <data name="cs-CZ.Resources.MessageExportCanceled" xml:space="preserve">
     <value>Export byl zrušen</value>
   </data>
   <data name="cs-CZ.Resources.MessageExportFailed" xml:space="preserve">
-    <value>Export se nezdařil</value>
+    <value>Export selhal</value>
   </data>
   <data name="cs-CZ.Resources.MessageExportFinished" xml:space="preserve">
     <value>Export byl dokončen</value>
@@ -325,10 +325,10 @@
     <value>Probíhá export...</value>
   </data>
   <data name="cs-CZ.Resources.MessageGeneratingPreview" xml:space="preserve">
-    <value>Vytváří se náhled tisku...</value>
+    <value>Probíhá generování náhledu...</value>
   </data>
   <data name="cs-CZ.Resources.CaptionCodeForm" xml:space="preserve">
-    <value>Kód v C#</value>
+    <value>C# kód</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemSelectAll" xml:space="preserve">
     <value>Vybr&amp;at vše</value>
@@ -340,19 +340,19 @@
     <value>Ne&amp;zalamovat řádky</value>
   </data>
   <data name="cs-CZ.Resources.MessagePrintingFailed" xml:space="preserve">
-    <value>Tisk se nezdařil.</value>
+    <value>Tisk selhal</value>
   </data>
   <data name="cs-CZ.Resources.CaptionHelp" xml:space="preserve">
     <value>Nápověda</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageM" xml:space="preserve">
-    <value>Argumenty si neodpovídají.</value>
+    <value>Nesoulad argumentů.</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageU" xml:space="preserve">
-    <value>Byl zadán neznámý přepínač.</value>
+    <value>Byl použit neznámý přepínač.</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageS" xml:space="preserve">
-    <value>Je nutné zadat text zprávy.</value>
+    <value>Text zprávy musí být zadán.</value>
   </data>
   <data name="cs-CZ.Resources.CaptionAbout" xml:space="preserve">
     <value>O aplikaci</value>
@@ -406,25 +406,25 @@
     <value>DialogResult:</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageB" xml:space="preserve">
-    <value>Index tlačítek byl zadán vícekrát.</value>
+    <value>Vícenásobné zadání indexu tlačítek.</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageC" xml:space="preserve">
-    <value>Záhlaví bylo zadáno vícekrát.</value>
+    <value>Vícenásobné zadání titulku.</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageD" xml:space="preserve">
-    <value>Index výchozího tlačítka byl zadán vícekrát.</value>
+    <value>Vícenásobné zadání indexu výchozího tlačítka.</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageI" xml:space="preserve">
-    <value>Index ikony byl zadán vícekrát.</value>
+    <value>Vícenásobné zadání indexu ikony.</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageO" xml:space="preserve">
-    <value>Cesta k výstupnímu souboru byla zadána vícekrát.</value>
+    <value>Vícenásobné zadání cesty k výstupnímu souboru.</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageT" xml:space="preserve">
-    <value>Text zprávy byl zadán vícekrát.</value>
+    <value>Vícenásobné zadání textu zprávy.</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageW" xml:space="preserve">
-    <value>Maximální šířka byla zadána vícekrát.</value>
+    <value>Vícenásobné zadání šířky formuláře.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine1" xml:space="preserve">
     <value>/c\tZáhlaví formuláře.</value>
@@ -445,19 +445,19 @@
     <value>/e\tZobrazit tlačítko nápovědy.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine7" xml:space="preserve">
-    <value>/m\tMaximální šířka (px)</value>
+    <value>/m\tMaximální šířka v pixelech.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine8" xml:space="preserve">
     <value>/w\tNezalamovat.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine9" xml:space="preserve">
-    <value>/s\tWindows Basic</value>
+    <value>/s\tZákladní téma.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine10" xml:space="preserve">
     <value>/o\tCesta k výstupnímu souboru.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine11" xml:space="preserve">
-    <value>/T\tTest zpracování argumentů.</value>
+    <value>/T\tTest analýzy argumentů.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine12" xml:space="preserve">
     <value>/h, /?\tZobrazení této nápovědy.</value>
@@ -493,7 +493,7 @@
     <value>Button 2</value>
   </data>
   <data name="cs-CZ.MainForm.checkBox1.Text" xml:space="preserve">
-    <value>&amp;Uprostřed obrazovky</value>
+    <value>Střed displ&amp;aye</value>
   </data>
   <data name="cs-CZ.MainForm.radioButton31.Text" xml:space="preserve">
     <value>YesAllNoAll</value>
@@ -508,13 +508,13 @@
     <value>DeleteAllSkipCancel</value>
   </data>
   <data name="cs-CZ.MainForm.checkBox4.Text" xml:space="preserve">
-    <value>&amp;Nezalamovat řádky</value>
+    <value>N&amp;ezalamovat</value>
   </data>
   <data name="cs-CZ.MainForm.radioButton20.Text" xml:space="preserve">
     <value>YesNo</value>
   </data>
   <data name="cs-CZ.MainForm.button1.Text" xml:space="preserve">
-    <value>Zobrazit &amp;dialog</value>
+    <value>Zobrazit &amp;dialog...</value>
   </data>
   <data name="cs-CZ.MainForm.radioButton9.Text" xml:space="preserve">
     <value>Information</value>
@@ -523,7 +523,7 @@
     <value>Button 3</value>
   </data>
   <data name="cs-CZ.MainForm.checkBox2.Text" xml:space="preserve">
-    <value>Z&amp;obrazit tlačítko nápovědy</value>
+    <value>Zobraz&amp;it tlačítko nápovědy</value>
   </data>
   <data name="cs-CZ.MainForm.radioButton27.Text" xml:space="preserve">
     <value>Button 4</value>
@@ -562,7 +562,7 @@
     <value>Question</value>
   </data>
   <data name="cs-CZ.MainForm.checkBox5.Text" xml:space="preserve">
-    <value>N&amp;astavit vlastníka</value>
+    <value>Nastavit &amp;parent form</value>
   </data>
   <data name="cs-CZ.MainForm.radioButton4.Text" xml:space="preserve">
     <value>Error</value>
@@ -571,7 +571,7 @@
     <value>OKCancel</value>
   </data>
   <data name="cs-CZ.MainForm.checkBox6.Text" xml:space="preserve">
-    <value>Zo&amp;brazit MessageBox</value>
+    <value>Zobrazit Message&amp;Box</value>
   </data>
   <data name="cs-CZ.MainForm.radioButton30.Text" xml:space="preserve">
     <value>Application</value>
@@ -607,13 +607,13 @@
     <value>ContextMenuStrip</value>
   </data>
   <data name="cs-CZ.PreferencesForm.button2.Text" xml:space="preserve">
-    <value>Zrušit</value>
+    <value>&amp;Zrušit</value>
   </data>
   <data name="cs-CZ.PreferencesForm.checkBox3.Text" xml:space="preserve">
-    <value>Au&amp;tomaticky kontrolovat aktualizace</value>
+    <value>Kontrolov&amp;at aktualizace automaticky</value>
   </data>
   <data name="cs-CZ.PreferencesForm.checkBox6.Text" xml:space="preserve">
-    <value>Um&amp;ístit hlavní okno do středu obrazovky</value>
+    <value>Umístit hlavní &amp;okno aplikace do středu displaye</value>
   </data>
   <data name="cs-CZ.PreferencesForm.checkBox2.Text" xml:space="preserve">
     <value>Zakázat &amp;vizuální styly</value>
@@ -622,13 +622,13 @@
     <value>Uživatelské rozhraní</value>
   </data>
   <data name="cs-CZ.PreferencesForm.checkBox1.Text" xml:space="preserve">
-    <value>&amp;Minimalizovat klávesou Escape</value>
+    <value>Klávesou Escape &amp;minimalizovat okno</value>
   </data>
   <data name="cs-CZ.PreferencesForm.label.Text" xml:space="preserve">
     <value>Některé změny vyžadují restart aplikace</value>
   </data>
   <data name="cs-CZ.PreferencesForm.groupBox3.Text" xml:space="preserve">
-    <value>Aktualizace</value>
+    <value>Aplikace</value>
   </data>
   <data name="cs-CZ.PreferencesForm.labelLanguage.Text" xml:space="preserve">
     <value>&amp;Jazyk:</value>
@@ -646,10 +646,10 @@
     <value>&amp;Uložit</value>
   </data>
   <data name="cs-CZ.PreferencesForm.checkBox5.Text" xml:space="preserve">
-    <value>U&amp;končit klávesou Escape</value>
+    <value>&amp;Klávesou Escape ukončit aplikaci</value>
   </data>
   <data name="cs-CZ.PreferencesForm.checkBox4.Text" xml:space="preserve">
-    <value>&amp;Oznamovat pouze ve stavovém řádku</value>
+    <value>Upozorňovat pouze ve &amp;stavovém řádku</value>
   </data>
   <data name="en-US.Resources.ButtonAbort" xml:space="preserve">
     <value>Abort</value>

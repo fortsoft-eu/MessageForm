@@ -288,7 +288,7 @@ namespace MessageForm {
                 FortSoft.Tools.MessageForm.BoxIcon.Warning);
             dialog.HelpRequested += new HelpEventHandler(OpenHelp);
             if (dialog.ShowDialog(this).Equals(DialogResult.Yes)) {
-                FindForm.CloseModeless();
+                FortSoft.Tools.FindForm.CloseModeless();
                 HelpForm.CloseModeless();
                 AboutForm.CloseModeless();
                 settings.Clear();
