@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 namespace MessageForm {
@@ -43,7 +43,7 @@ namespace MessageForm {
         public const int DefaultAboutFormWidth = 420;
 
         /// <summary>
-        ///The number of spaces used for indentation.
+        /// The number of spaces used for indentation.
         /// </summary>
         public const int Indentation = 4;
 
