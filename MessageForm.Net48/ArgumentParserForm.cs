@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using FortSoft.Controls;
@@ -61,9 +61,7 @@ namespace MessageForm {
         /// </summary>
         internal ArgumentParserForm(bool canApply) {
             Icon = Program.ApplicationIcon;
-
             argumentParser = new ArgumentParser();
-
             InitializeComponent();
             components = new Container();
             Localization.Attach(this);
@@ -75,7 +73,6 @@ namespace MessageForm {
                 int height = ClientSize.Height - buttonApply.Height - buttonApply.Margin.Vertical;
                 ClientSize = new Size(ClientSize.Width, height);
             }
-
             Text = new StringBuilder()
                 .Append(Program.GetTitle())
                 .Append(Constants.Space)
@@ -83,7 +80,6 @@ namespace MessageForm {
                 .Append(Constants.Space)
                 .Append(Text)
                 .ToString();
-
             statusHandler = new StatusStripHandler(statusStrip, statusLabel, true,
                 Localization.GetText("MenuItemCopy"), Localization.GetText("ButtonOK"));
             components.Add(statusHandler);
@@ -98,9 +94,7 @@ namespace MessageForm {
             statusHandler.RegisterKeyIndicator(Keys.Scroll, labelScrl,
                 Localization.GetText("CaptionScrollLock"));
             Disposed += new EventHandler(OnStatusDisposed);
-
             SubscribeEvents();
-
             StringBuilder stringBuilder = new StringBuilder()
                 .Append(Constants.CommandLineSwitchWC)
                 .Append(Constants.Space)
@@ -136,7 +130,6 @@ namespace MessageForm {
                 .Append(Constants.Space)
                 .Append(StaticMethods.EscapeArgument(Constants.ExampleOutputFilePath));
             textBox1.Text = stringBuilder.ToString();
-
             textBoxInput.Text = Constants.ExampleOutputFilePath;
         }
 
@@ -274,14 +267,12 @@ namespace MessageForm {
                     ((CheckBox)control).CheckedChanged -= new EventHandler(OnCheckedChanged);
                 }
             }
-
             checkBox1.Checked = argumentParser.DisplayHelpButton;
             checkBox2.Checked = argumentParser.NoWrap;
             checkBox3.Checked = argumentParser.BasicTheme;
             checkBox4.Checked = argumentParser.IsHelp;
             checkBox5.Checked = argumentParser.IsThisTest;
             checkBox6.Checked = argumentParser.HasArguments;
-
             foreach (Control control in Controls) {
                 if (control is CheckBox) {
                     ((CheckBox)control).CheckedChanged += new EventHandler(OnCheckedChanged);
@@ -323,7 +314,6 @@ namespace MessageForm {
                 ? argumentParser.MaximumWidth.ToString()
                 : string.Empty;
             textBox8.Text = argumentParser.OutputFilePath;
-
             textBox4.BackColor = string.Equals(argumentParser.Buttons.ToString(),
                 ((int)argumentParser.Buttons).ToString(), StringComparison.Ordinal)
                 ? Color.FromArgb(255, 128, 128)

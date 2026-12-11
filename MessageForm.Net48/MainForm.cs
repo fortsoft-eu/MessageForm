@@ -132,16 +132,12 @@ namespace MessageForm {
         /// <param name="settings">The saved preferences and demo settings.</param>
         public MainForm(Settings settings) {
             this.settings = settings;
-
             Icon = Program.ApplicationIcon;
             Text = Program.GetTitle();
-
             fileExtensionFilter = new FileExtensionFilter(settings.ExtensionFilterIndex);
-
             persistWindowState = new PersistWindowState();
             persistWindowState.Parent = this;
             persistWindowState.DisableSavePosition = settings.MainFormCenterScreen;
-
             saveFileDialog = new SaveFileDialog() {
                 AddExtension = true,
                 CheckPathExists = true,
@@ -153,7 +149,6 @@ namespace MessageForm {
                 ValidateNames = true
             };
             saveFileDialog.HelpRequest += new EventHandler(OpenHelp);
-
             InitializeComponent();
             appearanceButtons = new RadioButton[] {
                 radioSystemAppearance,
@@ -166,7 +161,6 @@ namespace MessageForm {
                 button.CheckedChanged += new EventHandler(OnAppearanceChanged);
             }
             BuildMainMenu();
-
             InitializeStatus();
             new FortSoft.Controls.ContextMenu(textBox1, components,
                 captionProvider: Localization.GetMenuText);
@@ -179,7 +173,6 @@ namespace MessageForm {
                         captionProvider: Localization.GetMenuText);
                 }
             }
-
             foreach (Control control in contentPanel.Controls) {
                 if (control is GroupBox) {
                     foreach (RadioButton radioButton in ((GroupBox)control).Controls) {
@@ -187,16 +180,12 @@ namespace MessageForm {
                     }
                 }
             }
-
             numericUpDown.Maximum = SystemInformation.VirtualScreen.Width;
-
             Shown += new EventHandler(OnUpdateCheckShown);
-
             codeGenerator = new CodeGenerator();
             codeGenerator.Parent = this;
             codeGenerator.DialogCreated += new EventHandler<CodeGeneratorEventArgs>(OnDialogCreated);
             codeGenerator.HelpRequested += new HelpEventHandler(OpenHelp);
-
             LoadSettings();
             numericUpDown.Select(0, numericUpDown.Text.Length);
             Localization.Attach(this);
@@ -333,7 +322,6 @@ namespace MessageForm {
             ToolStripMenuItem view = CreateMainMenuItem("MenuItemView");
             ToolStripMenuItem options = CreateMainMenuItem("MenuItemOptions");
             ToolStripMenuItem help = CreateMainMenuItem("MenuItemHelp");
-
             file.DropDownItems.AddRange(new ToolStripItem[] {
                 CreateMainMenuItem("MenuItemExport", new EventHandler(Export), Keys.Control | Keys.E),
                 new ToolStripSeparator(),
@@ -380,7 +368,6 @@ namespace MessageForm {
                 new EventHandler(CheckUpdates)));
             help.DropDownItems.Add(new ToolStripSeparator());
             help.DropDownItems.Add(CreateMainMenuItem("MenuItemAbout", new EventHandler(ShowAbout)));
-
             ToolStripItem[] previous = new ToolStripItem[mainMenu.Items.Count];
             mainMenu.Items.CopyTo(previous, 0);
             mainMenu.SuspendLayout();
@@ -661,10 +648,9 @@ namespace MessageForm {
         /// <param name="e">The event data.</param>
         private void Export(object sender, EventArgs e) {
             try {
-                string prefix = checkBox6.Checked ? "MessageBox" : Application.ProductName;
-                string timestamp = DateTime.Now.ToString("yyyy-MM-dd-HHmmss", CultureInfo.InvariantCulture);
+                string timestamp = DateTime.Now.ToString("yyyyMMdd-HHmmss", CultureInfo.InvariantCulture);
                 saveFileDialog.FileName = Path.Combine(saveFileDialog.InitialDirectory,
-                    prefix + "-" + timestamp);
+                    "MessageBox-export-" + timestamp);
                 if (!string.IsNullOrEmpty(pendingExportFileName)) {
                     string requested = pendingExportFileName;
                     pendingExportFileName = null;

@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using System;
@@ -208,7 +208,6 @@ namespace MessageForm {
                         || MaximumWidth > 0 && !MaximumWidth.Equals(FortSoft.Tools.MessageForm.defaultWidth)
                         || NoWrap
                         || menuOptions) {
-
                     stringBuilder.Append(Constants.Comma).Append(Constants.Space);
                     if (string.IsNullOrEmpty(Caption)) {
                         stringBuilder.Append(Constants.CodeGeneratorNull);
@@ -224,7 +223,6 @@ namespace MessageForm {
                         || MaximumWidth > 0 && !MaximumWidth.Equals(FortSoft.Tools.MessageForm.defaultWidth)
                         || NoWrap
                         || menuOptions) {
-
                     stringBuilder.Append(Constants.Comma)
                         .Append(Constants.Space)
                         .Append(string.Join(Constants.Period.ToString(), new string[] {
@@ -240,7 +238,6 @@ namespace MessageForm {
                         || MaximumWidth > 0 && !MaximumWidth.Equals(FortSoft.Tools.MessageForm.defaultWidth)
                         || NoWrap
                         || menuOptions) {
-
                     stringBuilder.Append(Constants.Comma)
                         .Append(Constants.Space)
                         .Append(string.Join(Constants.Period.ToString(), new string[] {
@@ -255,7 +252,6 @@ namespace MessageForm {
                         || MaximumWidth > 0 && !MaximumWidth.Equals(FortSoft.Tools.MessageForm.defaultWidth)
                         || NoWrap
                         || menuOptions) {
-
                     stringBuilder.Append(Constants.Comma)
                         .Append(Constants.Space)
                         .Append(string.Join(Constants.Period.ToString(), new string[] {
@@ -322,8 +318,8 @@ namespace MessageForm {
         /// </summary>
         /// <param name="sender">The source of the event.</param>
         /// <param name="hlpevent">The help request data.</param>
-        private void OnHelpRequested(object sender, HelpEventArgs hlpevent)
-            => HelpRequested?.Invoke(sender, hlpevent);
+        private void OnHelpRequested(object sender, HelpEventArgs hlpevent) => HelpRequested?.Invoke(sender,
+            hlpevent);
 
         /// <summary>
         /// Shows the generated example in a modal code window.

@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using System;
@@ -61,7 +61,6 @@ namespace FortSoft.Tools {
             filters.Add(".png", "Portable Network Graphics PNG (*.png)|*.png");
             filters.Add(".tif", "Tagged Image File Format TIFF (*.tif)|*.tif");
             filters.Add(".webp", "Google WebP (*.webp)|*.webp");
-
             List<string> imageTypes = new List<string> {
                 filters[".bmp"],
                 filters[".gif"],
