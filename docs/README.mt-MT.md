@@ -19,11 +19,10 @@ Profile, .NET Framework 4.0 Client Profile u .NET Framework 4.8. `MessageForm.Ne
 u jżomm il-fajls tas-sors kondiviżi. Il-miri l-oħra jirreferu għall-istess fajls permezz ta’ MSBuild; ma
 jintużawx links tas-sistema tal-fajls.
 
-Iftaħ `MessageForm.sln` f’Visual Studio 2026. Ibni bl-issettjar `Configuration=Release` u `Platform=x86`.
-Il-proġetti jużaw C# 7.3 u l-format klassiku ta’ MSBuild. Installa l-assemblaġġi ta’ referenza ta’ .NET
-Framework meħtieġa; NuGet jipprovdi l-pakkett tal-assemblaġġi ta’ referenza għall-mira .NET Framework 4.0.
-Il-ħruġ ta’ kull proġett jinsab f’`bin/Release`. Ir-riżorsi jiġu pproċessati permezz ta’ cache lokali
-tal-bini, għalhekk is-soluzzjoni tista’ tinbena wkoll minn qsim tan-network.
+Iftaħ `MessageForm.sln` f’Visual Studio 2015. Ibni bl-issettjar `Configuration=Release` u `Platform=x86`.
+Il-proġetti jużaw C# 6 u l-format klassiku ta’ MSBuild. Installa l-assemblaġġi ta’ referenza ta’ .NET
+Framework meħtieġa. Il-ħruġ ta’ kull proġett jinsab f’`bin/Release`. Ir-riżorsi jiġu pproċessati permezz
+ta’ cache lokali tal-bini, għalhekk is-soluzzjoni tista’ tinbena wkoll minn qsim tan-network.
 
 L-applikazzjoni titqassam bħala fajl wieħed `MessageForm.exe`. It-traduzzjonijiet, l-ikoni u l-librerija WebP
 x86 huma inkorporati fil-fajl eżegwibbli. Mhumiex meħtieġa folders tal-lingwi jew DLL satelliti tar-riżorsi.

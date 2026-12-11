@@ -19,12 +19,11 @@ Profile und .NET Framework 4.8. `MessageForm.Net48` ist das Standardprojekt und 
 Quelldateien. Die anderen Ziele verweisen über MSBuild auf dieselben Dateien; Dateisystemverknüpfungen werden
 nicht verwendet.
 
-Öffnen Sie `MessageForm.sln` in Visual Studio 2026. Erstellen Sie die Anwendung mit `Configuration=Release`
-und `Platform=x86`. Die Projekte verwenden C# 7.3 und das klassische MSBuild-Format. Installieren Sie die
-erforderlichen .NET-Framework-Referenzassemblys; NuGet stellt das Referenzassemblypaket für das Ziel .NET
-Framework 4.0 bereit. Die Ausgabe jedes Projekts befindet sich unter `bin/Release`. Ressourcen werden über
-einen lokalen Buildcache verarbeitet, sodass die Projektmappe auch von einer Netzwerkfreigabe erstellt werden
-kann.
+Öffnen Sie `MessageForm.sln` in Visual Studio 2015. Erstellen Sie die Anwendung mit
+`Configuration=Release` und `Platform=x86`. Die Projekte verwenden C# 6 und das klassische
+MSBuild-Format. Installieren Sie die erforderlichen .NET-Framework-Referenzassemblys. Die Ausgabe jedes
+Projekts befindet sich unter `bin/Release`. Ressourcen werden über einen lokalen Buildcache verarbeitet,
+sodass die Projektmappe auch von einer Netzwerkfreigabe erstellt werden kann.
 
 Die Anwendung wird als einzelne Datei `MessageForm.exe` weitergegeben. Übersetzungen, Symbole und die
 x86-WebP-Bibliothek sind in die ausführbare Datei eingebettet. Sprachordner oder Satellitenassemblys für

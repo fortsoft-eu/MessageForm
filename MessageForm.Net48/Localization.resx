@@ -172,7 +172,7 @@
     <value>Varování</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemAbout" xml:space="preserve">
-    <value>&amp;O programu</value>
+    <value>&amp;O aplikaci</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCheckForUpdates" xml:space="preserve">
     <value>Zkontrolov&amp;at aktualizace</value>
@@ -355,7 +355,7 @@
     <value>Je nutné zadat text zprávy.</value>
   </data>
   <data name="cs-CZ.Resources.CaptionAbout" xml:space="preserve">
-    <value>O programu</value>
+    <value>O aplikaci</value>
   </data>
   <data name="cs-CZ.Resources.LabelVersion" xml:space="preserve">
     <value>Verze:</value>
@@ -403,7 +403,7 @@
     <value>Stisknuté tlačítko:</value>
   </data>
   <data name="cs-CZ.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Výsledek dialogu:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="cs-CZ.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Index tlačítek byl zadán vícekrát.</value>
@@ -457,7 +457,7 @@
     <value>/o\tCesta k výstupnímu souboru.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine11" xml:space="preserve">
-    <value>/T\tTest analýzy argumentů.</value>
+    <value>/T\tTest zpracování argumentů.</value>
   </data>
   <data name="cs-CZ.Resources.HelpLine12" xml:space="preserve">
     <value>/h, /?\tZobrazení této nápovědy.</value>
@@ -937,7 +937,7 @@
     <value>Clicked button:</value>
   </data>
   <data name="en-US.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialog result:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="en-US.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Buttons index was specified more than once.</value>
@@ -1471,7 +1471,7 @@
     <value>Clicked button:</value>
   </data>
   <data name="en-GB.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialog result:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="en-GB.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Buttons index was specified more than once.</value>
@@ -2005,7 +2005,7 @@
     <value>Clicked button:</value>
   </data>
   <data name="en-AU.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialog result:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="en-AU.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Buttons index was specified more than once.</value>
@@ -2539,7 +2539,7 @@
     <value>Betätigte Schaltfläche:</value>
   </data>
   <data name="de-DE.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialogergebnis:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="de-DE.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Schaltflächenindex: Das Argument wurde mehrfach angegeben.</value>
@@ -3073,7 +3073,7 @@
     <value>Bouton sélectionné :</value>
   </data>
   <data name="fr-FR.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Résultat de la boîte de dialogue :</value>
+    <value>DialogResult:</value>
   </data>
   <data name="fr-FR.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indice des boutons: L’argument a été fourni plusieurs fois.</value>
@@ -3607,7 +3607,7 @@
     <value>Botón pulsado:</value>
   </data>
   <data name="es-ES.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Resultado del cuadro de diálogo:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="es-ES.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Índice de botones: El argumento se ha indicado varias veces.</value>
@@ -4141,7 +4141,7 @@
     <value>Pulsante premuto:</value>
   </data>
   <data name="it-IT.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Risultato della finestra di dialogo:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="it-IT.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indice dei pulsanti: L’argomento è stato specificato più volte.</value>
@@ -4675,7 +4675,7 @@
     <value>Botão premido:</value>
   </data>
   <data name="pt-PT.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Resultado da caixa de diálogo:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="pt-PT.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Índice dos botões: O argumento foi indicado várias vezes.</value>
@@ -5209,7 +5209,7 @@
     <value>Naciśnięty przycisk:</value>
   </data>
   <data name="pl-PL.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Wynik okna dialogowego:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="pl-PL.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indeks przycisków: Argument podano wielokrotnie.</value>
@@ -5743,7 +5743,7 @@
     <value>Stlačené tlačidlo:</value>
   </data>
   <data name="sk-SK.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Výsledok dialógu:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="sk-SK.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Index tlačidiel: Argument bol zadaný viackrát.</value>
@@ -6277,7 +6277,7 @@
     <value>Valgt knap:</value>
   </data>
   <data name="da-DK.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialogresultat:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="da-DK.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Knapindeks: Argumentet blev angivet flere gange.</value>
@@ -6811,7 +6811,7 @@
     <value>Painettu painike:</value>
   </data>
   <data name="fi-FI.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Valintaikkunan tulos:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="fi-FI.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Painikkeiden indeksi: Argumentti annettiin useita kertoja.</value>
@@ -7345,7 +7345,7 @@
     <value>Valinn hnappur:</value>
   </data>
   <data name="is-IS.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Niðurstaða svarglugga:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="is-IS.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Vísir hnappa: Frumbreytan var gefin oftar en einu sinni.</value>
@@ -7879,7 +7879,7 @@
     <value>Valgt knapp:</value>
   </data>
   <data name="nb-NO.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialogresultat:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="nb-NO.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Knappeindeks: Argumentet ble angitt flere ganger.</value>
@@ -8413,7 +8413,7 @@
     <value>Vald knapp:</value>
   </data>
   <data name="sv-SE.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialogresultat:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="sv-SE.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Knappindex: Argumentet angavs flera gånger.</value>
@@ -8947,7 +8947,7 @@
     <value>Basılan düğme:</value>
   </data>
   <data name="tr-TR.Resources.LabelDialogResult" xml:space="preserve">
-    <value>İletişim kutusu sonucu:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="tr-TR.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Düğme indeksi: Bağımsız değişken birden çok kez belirtildi.</value>
@@ -9481,7 +9481,7 @@
     <value>Vajutatud nupp:</value>
   </data>
   <data name="et-EE.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialoogi tulemus:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="et-EE.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Nuppude indeks: Argument määrati mitu korda.</value>
@@ -10015,7 +10015,7 @@
     <value>Cnaipe a brúdh:</value>
   </data>
   <data name="ga-IE.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Toradh an dialóige:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="ga-IE.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Innéacs na gcnaipí: Tugadh an argóint níos mó ná uair amháin.</value>
@@ -10549,7 +10549,7 @@
     <value>Paspaustas mygtukas:</value>
   </data>
   <data name="lt-LT.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialogo rezultatas:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="lt-LT.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Mygtukų indeksas: Argumentas nurodytas kelis kartus.</value>
@@ -11083,7 +11083,7 @@
     <value>Nospiestā poga:</value>
   </data>
   <data name="lv-LV.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Dialoga rezultāts:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="lv-LV.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Pogu indekss: Arguments norādīts vairākas reizes.</value>
@@ -11617,7 +11617,7 @@
     <value>Megnyomott gomb:</value>
   </data>
   <data name="hu-HU.Resources.LabelDialogResult" xml:space="preserve">
-    <value>A párbeszédpanel eredménye:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="hu-HU.Resources.ExceptionMessageB" xml:space="preserve">
     <value>A gombok indexe: Az argumentum többször lett megadva.</value>
@@ -12151,7 +12151,7 @@
     <value>Buttuna magħfusa:</value>
   </data>
   <data name="mt-MT.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Riżultat tad-djalogu:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="mt-MT.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indiċi tal-buttuni: L-argument ingħata aktar minn darba.</value>
@@ -12685,7 +12685,7 @@
     <value>Ingedrukte knop:</value>
   </data>
   <data name="nl-NL.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Resultaat van het dialoogvenster:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="nl-NL.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Knoppenindex: Het argument is meerdere keren opgegeven.</value>
@@ -13219,7 +13219,7 @@
     <value>Buton apăsat:</value>
   </data>
   <data name="ro-RO.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Rezultatul dialogului:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="ro-RO.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indicele butoanelor: Argumentul a fost furnizat de mai multe ori.</value>
@@ -13753,7 +13753,7 @@
     <value>Κουμπί που πατήθηκε:</value>
   </data>
   <data name="el-GR.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Αποτέλεσμα διαλόγου:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="el-GR.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Δείκτης κουμπιών: Το όρισμα δόθηκε περισσότερες από μία φορές.</value>
@@ -14287,7 +14287,7 @@
     <value>Pritisnuto dugme:</value>
   </data>
   <data name="bs-Latn-BA.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Rezultat dijaloga:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="bs-Latn-BA.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indeks dugmadi: Argument je naveden više puta.</value>
@@ -14821,7 +14821,7 @@
     <value>Pritisnuti gumb:</value>
   </data>
   <data name="hr-HR.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Rezultat dijaloga:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="hr-HR.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indeks gumba: Argument je naveden više puta.</value>
@@ -15355,7 +15355,7 @@
     <value>Pritisnjeni gumb:</value>
   </data>
   <data name="sl-SI.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Rezultat pogovornega okna:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="sl-SI.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indeks gumbov: Argument je naveden večkrat.</value>
@@ -15889,7 +15889,7 @@
     <value>Pritisnuto dugme:</value>
   </data>
   <data name="sr-Latn-ME.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Rezultat dijaloga:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="sr-Latn-ME.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Indeks dugmadi: Argument je naveden više puta.</value>
@@ -16423,7 +16423,7 @@
     <value>Націснутая кнопка:</value>
   </data>
   <data name="be-BY.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Вынік дыялогу:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="be-BY.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Індэкс кнопак: Аргумент зададзены некалькі разоў.</value>
@@ -16957,7 +16957,7 @@
     <value>Натиснат бутон:</value>
   </data>
   <data name="bg-BG.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Резултат от диалога:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="bg-BG.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Индекс на бутоните: Аргументът е зададен повече от веднъж.</value>
@@ -17491,7 +17491,7 @@
     <value>Притиснато копче:</value>
   </data>
   <data name="mk-MK.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Резултат од дијалогот:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="mk-MK.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Индекс на копчињата: Аргументот е наведен повеќепати.</value>
@@ -18025,7 +18025,7 @@
     <value>Притиснуто дугме:</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Резултат дијалога:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Индекс дугмади: Аргумент је наведен више пута.</value>
@@ -18559,7 +18559,7 @@
     <value>Натиснута кнопка:</value>
   </data>
   <data name="uk-UA.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Результат діалогу:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="uk-UA.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Індекс кнопок: Аргумент указано кілька разів.</value>
@@ -19093,7 +19093,7 @@
     <value>Нажатая кнопка:</value>
   </data>
   <data name="ru-RU.Resources.LabelDialogResult" xml:space="preserve">
-    <value>Результат диалога:</value>
+    <value>DialogResult:</value>
   </data>
   <data name="ru-RU.Resources.ExceptionMessageB" xml:space="preserve">
     <value>Индекс кнопок: Аргумент указан несколько раз.</value>
@@ -19343,39 +19343,18 @@
   </data>
   <data name="en-US.Resources.HelpGuide" xml:space="preserve">
     <value>USING MESSAGEFORM
-Set the caption, message text, icon, button combination, and default
-action button in the main window. The optional settings control the
-maximum width, word wrap, the Help button, centering, and window ownership.
-Choose the right-click menu for the sample dialog: Native menu, ContextMenu,
-or ContextMenuStrip. Show MessageBox previews the standard Windows dialog
-with the options it supports.
+Set the caption, message text, icon, button combination, and default action button in the main window. The optional settings control the maximum width, word wrap, the Help button, centering, and window ownership. Choose the right-click menu for the sample dialog: Native menu, ContextMenu, or ContextMenuStrip. Show MessageBox previews the standard Windows dialog with the options it supports.
 
-The Dialog appearance group in the main window sets the saved look for the dialog, export, and printing. Windows Basic is the Windows 7 appearance
-without Aero. Windows Standard uses the Windows 2000 palette. Windows
-Classic uses the Windows 98 gradient title bar and classic palette.
+The Dialog appearance group in the main window sets the saved look for the dialog, export, and printing. Windows Basic is the Windows 7 appearance without Aero. Windows Standard uses the Windows 2000 palette. Windows Classic uses the Windows 98 gradient title bar and classic palette.
 
 VIEW AND EXPORT
-F5 shows the configured dialog. After closing it, the status bar reports
-the result and the button clicked. F7 displays the equivalent C# code.
-Ctrl+E exports a screenshot. Choose PNG, BMP, GIF, JPG, TIF, or
-lossless WebP in the Save dialog. Export renders the selected appearance directly to the image
-without showing the sample window on the desktop. This also applies to
-the standard MessageBox selected by Show MessageBox.
+F5 shows the configured dialog. After closing it, the status bar reports the result and the button clicked. F7 displays the equivalent C# code. Ctrl+E exports a screenshot. Choose PNG, BMP, GIF, JPG, TIF, or lossless WebP in the Save dialog. Export renders the selected appearance directly to the image without showing the sample window on the desktop. This also applies to the standard MessageBox selected by Show MessageBox.
 
 PRINT AND PREFERENCES
-File &gt; Page Setup sets the printer, paper, orientation, and margins for
-Print Preview and Print (Ctrl+P). Both use the selected appearance.
-Options &gt; Preferences (Ctrl+G) includes the language, Escape key action, and update notifications. Options also
-lets you reset the application and toggle visual styles when available. Reset deletes all saved settings. F1 opens this help. The Help menu also shows version and license
-information and lets you check for updates.
+File &gt; Page Setup sets the printer, paper, orientation, and margins for Print Preview and Print (Ctrl+P). Both use the selected appearance. Options &gt; Preferences (Ctrl+G) includes the language, Escape key action, and update notifications. Options also lets you reset the application and toggle visual styles when available. Reset deletes all saved settings. F1 opens this help. The Help menu also shows version and license information and lets you check for updates.
 
 COMMAND LINE
-Start without arguments to open the main window. For automatic export, use
-/t for the text and /o for the output file in an existing folder. Quote
-values containing spaces. The filename extension selects the image format.
-Add /s to export the Windows Basic rendering. Export runs without displaying
-the dialog. Run /T with an uppercase T to test argument parsing and quoting.
-The lowercase /t supplies the text. All switches also accept a leading -.
+Start without arguments to open the main window. For automatic export, use /t for the text and /o for the output file in an existing folder. Quote values containing spaces. The filename extension selects the image format. Add /s to export the Windows Basic rendering. Export runs without displaying the dialog. Run /T with an uppercase T to test argument parsing and quoting. The lowercase /t supplies the text. All switches also accept a leading -.
 
 Example:
 MessageForm.exe /t "Job finished." /c "Report" /o "C:\Temp\Report.png"</value>
@@ -19385,41 +19364,18 @@ MessageForm.exe /t "Job finished." /c "Report" /o "C:\Temp\Report.png"</value>
   </data>
   <data name="cs-CZ.Resources.HelpGuide" xml:space="preserve">
     <value>POUŽITÍ MESSAGEFORM
-V hlavním okně nastavte záhlaví, text, ikonu, kombinaci tlačítek a výchozí
-tlačítko. Volitelně nastavte maximální šířku, zalamování, tlačítko nápovědy,
-vycentrování dialogu a jeho vlastníka. Pro ukázkový dialog
-lze zvolit nativní nabídku, ContextMenu nebo ContextMenuStrip. Volba
-Zobrazit MessageBox vyzkouší standardní dialog Windows s volbami, které
-podporuje.
+V hlavním okně nastavte záhlaví, text, ikonu, kombinaci tlačítek a výchozí tlačítko. Volitelně nastavte maximální šířku, zalamování, tlačítko nápovědy, vycentrování dialogu a jeho vlastníka. Pro ukázkový dialog lze zvolit nativní nabídku, ContextMenu nebo ContextMenuStrip. Volba Zobrazit MessageBox vyzkouší standardní dialog Windows s volbami, které podporuje.
 
-Vzhled dialogu nastavíte v hlavním okně. Volba platí pro dialog, export i tisk. Volba se ukládá. Windows Basic odpovídá vzhledu Windows 7 bez Aera.
-Windows Standard používá barvy Windows 2000. Windows Classic používá
-klasické barvy a přechod v záhlaví jako ve Windows 98.
+Vzhled dialogu nastavíte v hlavním okně. Volba platí pro dialog, export i tisk. Volba se ukládá. Windows Basic odpovídá vzhledu Windows 7 bez Aera. Windows Standard používá barvy Windows 2000. Windows Classic používá klasické barvy a přechod v záhlaví jako ve Windows 98.
 
 ZOBRAZENÍ A EXPORT
-F5 zobrazí nastavený dialog. Po zavření uvidíte ve stavovém řádku výsledek
-a stisknuté tlačítko. F7 zobrazí odpovídající kód C#. Ctrl+E exportuje
-snímek. V dialogu uložení vyberte PNG, BMP, GIF, JPG, TIF nebo
-bezeztrátový WebP.
-Export vykreslí zvolený vzhled přímo do obrázku. Ukázkové okno se při
-exportu na ploše nezobrazuje. Platí to i pro nativní MessageBox.
+F5 zobrazí nastavený dialog. Po zavření uvidíte ve stavovém řádku výsledek a stisknuté tlačítko. F7 zobrazí odpovídající kód C#. Ctrl+E exportuje snímek. V dialogu uložení vyberte PNG, BMP, GIF, JPG, TIF nebo bezeztrátový WebP. Export vykreslí zvolený vzhled přímo do obrázku. Ukázkové okno se při exportu na ploše nezobrazuje. Platí to i pro nativní MessageBox.
 
 TISK A NASTAVENÍ
-Soubor → Vzhled stránky nastavuje tiskárnu, papír, orientaci a okraje
-pro Náhled tisku a Tisk (Ctrl+P). Oba příkazy používají zvolený vzhled.
-Nastavení → Předvolby (Ctrl+G) obsahují jazyk, funkci klávesy Escape a oznámení o aktualizacích. Příkaz Reset aplikace
-smaže všechna uložená nastavení. Nabídka Nastavení také umožňuje
-přepnout dostupné vizuální styly.
-F1 otevře tuto nápovědu. Nabídka Nápověda zpřístupňuje také kontrolu
-aktualizací, informace o verzi a licenci.
+Soubor → Vzhled stránky nastavuje tiskárnu, papír, orientaci a okraje pro Náhled tisku a Tisk (Ctrl+P). Oba příkazy používají zvolený vzhled. Nastavení → Předvolby (Ctrl+G) obsahují jazyk, funkci klávesy Escape a oznámení o aktualizacích. Příkaz Reset aplikace smaže všechna uložená nastavení. Nabídka Nastavení také umožňuje přepnout dostupné vizuální styly. F1 otevře tuto nápovědu. Nabídka Nápověda zpřístupňuje také kontrolu aktualizací, informace o verzi a licenci.
 
-PŘÍKAZOVÁ ŘÁDKA
-Spuštění bez argumentů otevře hlavní okno. Pro automatický export zadejte
-text pomocí /t a výstupní soubor v existující složce pomocí /o. Hodnoty
-s mezerami uzavřete do uvozovek. Formát určí přípona souboru. Přepínač /s
-použije vzhled Windows Basic. Při exportu se dialog nezobrazuje. Velké
-/T otevře zkoušku zpracování a uvozování argumentů. Malé /t zadává text.
-Všechny přepínače lze zapsat také s pomlčkou místo lomítka.
+PŘÍKAZOVÝ ŘÁDEK
+Spuštění bez argumentů otevře hlavní okno. Pro automatický export zadejte text pomocí /t a výstupní soubor v existující složce pomocí /o. Hodnoty s mezerami uzavřete do uvozovek. Formát určí přípona souboru. Přepínač /s použije vzhled Windows Basic. Při exportu se dialog nezobrazuje. Velké /T otevře zkoušku zpracování a uvozování argumentů. Malé /t zadává text. Všechny přepínače lze zapsat také s pomlčkou místo lomítka.
 
 Příklad:
 MessageForm.exe /t "Úloha dokončena." /c "Výsledek" /o "C:\Temp\Vysledek.png"</value>
@@ -19483,39 +19439,18 @@ MessageForm.exe /t "Úloha dokončena." /c "Výsledek" /o "C:\Temp\Vysledek.png"
   </data>
   <data name="en-GB.Resources.HelpGuide" xml:space="preserve">
     <value>USING MESSAGEFORM
-Set the caption, message text, icon, button combination, and default
-action button in the main window. The optional settings control the
-maximum width, word wrap, the Help button, centring, and window ownership.
-Choose the right-click menu for the sample dialog: Native menu, ContextMenu,
-or ContextMenuStrip. Show MessageBox previews the standard Windows dialog
-with the options it supports.
+Set the caption, message text, icon, button combination, and default action button in the main window. The optional settings control the maximum width, word wrap, the Help button, centring, and window ownership. Choose the right-click menu for the sample dialog: Native menu, ContextMenu, or ContextMenuStrip. Show MessageBox previews the standard Windows dialog with the options it supports.
 
-The Dialog appearance group in the main window sets the saved look for the dialog, export, and printing. Windows Basic is the Windows 7 appearance
-without Aero. Windows Standard uses the Windows 2000 palette. Windows
-Classic uses the Windows 98 gradient title bar and classic palette.
+The Dialog appearance group in the main window sets the saved look for the dialog, export, and printing. Windows Basic is the Windows 7 appearance without Aero. Windows Standard uses the Windows 2000 palette. Windows Classic uses the Windows 98 gradient title bar and classic palette.
 
 VIEW AND EXPORT
-F5 shows the configured dialog. After closing it, the status bar reports
-the result and the button clicked. F7 displays the equivalent C# code.
-Ctrl+E exports a screenshot. Choose PNG, BMP, GIF, JPG, TIF, or
-lossless WebP in the Save dialog. Export renders the selected appearance directly to the image
-without showing the sample window on the desktop. This also applies to
-the standard MessageBox selected by Show MessageBox.
+F5 shows the configured dialog. After closing it, the status bar reports the result and the button clicked. F7 displays the equivalent C# code. Ctrl+E exports a screenshot. Choose PNG, BMP, GIF, JPG, TIF, or lossless WebP in the Save dialog. Export renders the selected appearance directly to the image without showing the sample window on the desktop. This also applies to the standard MessageBox selected by Show MessageBox.
 
 PRINT AND PREFERENCES
-File &gt; Page Setup sets the printer, paper, orientation, and margins for
-Print Preview and Print (Ctrl+P). Both use the selected appearance.
-Options &gt; Preferences (Ctrl+G) includes the language, Escape key action, and update notifications. Options also
-lets you reset the application and toggle visual styles when available. Reset deletes all saved settings. F1 opens this help. The Help menu also shows version and license
-information and lets you check for updates.
+File &gt; Page Setup sets the printer, paper, orientation, and margins for Print Preview and Print (Ctrl+P). Both use the selected appearance. Options &gt; Preferences (Ctrl+G) includes the language, Escape key action, and update notifications. Options also lets you reset the application and toggle visual styles when available. Reset deletes all saved settings. F1 opens this help. The Help menu also shows version and license information and lets you check for updates.
 
 COMMAND LINE
-Start without arguments to open the main window. For automatic export, use
-/t for the text and /o for the output file in an existing folder. Quote
-values containing spaces. The filename extension selects the image format.
-Add /s to export the Windows Basic rendering. Export runs without displaying
-the dialog. Run /T with an uppercase T to test argument parsing and quoting.
-The lowercase /t supplies the text. All switches also accept a leading -.
+Start without arguments to open the main window. For automatic export, use /t for the text and /o for the output file in an existing folder. Quote values containing spaces. The filename extension selects the image format. Add /s to export the Windows Basic rendering. Export runs without displaying the dialog. Run /T with an uppercase T to test argument parsing and quoting. The lowercase /t supplies the text. All switches also accept a leading -.
 
 Example:
 MessageForm.exe /t "Job finished." /c "Report" /o "C:\Temp\Report.png"</value>
@@ -19543,39 +19478,18 @@ MessageForm.exe /t "Job finished." /c "Report" /o "C:\Temp\Report.png"</value>
   </data>
   <data name="en-AU.Resources.HelpGuide" xml:space="preserve">
     <value>USING MESSAGEFORM
-Set the caption, message text, icon, button combination, and default
-action button in the main window. The optional settings control the
-maximum width, word wrap, the Help button, centring, and window ownership.
-Choose the right-click menu for the sample dialog: Native menu, ContextMenu,
-or ContextMenuStrip. Show MessageBox previews the standard Windows dialog
-with the options it supports.
+Set the caption, message text, icon, button combination, and default action button in the main window. The optional settings control the maximum width, word wrap, the Help button, centring, and window ownership. Choose the right-click menu for the sample dialog: Native menu, ContextMenu, or ContextMenuStrip. Show MessageBox previews the standard Windows dialog with the options it supports.
 
-The Dialog appearance group in the main window sets the saved look for the dialog, export, and printing. Windows Basic is the Windows 7 appearance
-without Aero. Windows Standard uses the Windows 2000 palette. Windows
-Classic uses the Windows 98 gradient title bar and classic palette.
+The Dialog appearance group in the main window sets the saved look for the dialog, export, and printing. Windows Basic is the Windows 7 appearance without Aero. Windows Standard uses the Windows 2000 palette. Windows Classic uses the Windows 98 gradient title bar and classic palette.
 
 VIEW AND EXPORT
-F5 shows the configured dialog. After closing it, the status bar reports
-the result and the button clicked. F7 displays the equivalent C# code.
-Ctrl+E exports a screenshot. Choose PNG, BMP, GIF, JPG, TIF, or
-lossless WebP in the Save dialog. Export renders the selected appearance directly to the image
-without showing the sample window on the desktop. This also applies to
-the standard MessageBox selected by Show MessageBox.
+F5 shows the configured dialog. After closing it, the status bar reports the result and the button clicked. F7 displays the equivalent C# code. Ctrl+E exports a screenshot. Choose PNG, BMP, GIF, JPG, TIF, or lossless WebP in the Save dialog. Export renders the selected appearance directly to the image without showing the sample window on the desktop. This also applies to the standard MessageBox selected by Show MessageBox.
 
 PRINT AND PREFERENCES
-File &gt; Page Setup sets the printer, paper, orientation, and margins for
-Print Preview and Print (Ctrl+P). Both use the selected appearance.
-Options &gt; Preferences (Ctrl+G) includes the language, Escape key action, and update notifications. Options also
-lets you reset the application and toggle visual styles when available. Reset deletes all saved settings. F1 opens this help. The Help menu also shows version and license
-information and lets you check for updates.
+File &gt; Page Setup sets the printer, paper, orientation, and margins for Print Preview and Print (Ctrl+P). Both use the selected appearance. Options &gt; Preferences (Ctrl+G) includes the language, Escape key action, and update notifications. Options also lets you reset the application and toggle visual styles when available. Reset deletes all saved settings. F1 opens this help. The Help menu also shows version and license information and lets you check for updates.
 
 COMMAND LINE
-Start without arguments to open the main window. For automatic export, use
-/t for the text and /o for the output file in an existing folder. Quote
-values containing spaces. The filename extension selects the image format.
-Add /s to export the Windows Basic rendering. Export runs without displaying
-the dialog. Run /T with an uppercase T to test argument parsing and quoting.
-The lowercase /t supplies the text. All switches also accept a leading -.
+Start without arguments to open the main window. For automatic export, use /t for the text and /o for the output file in an existing folder. Quote values containing spaces. The filename extension selects the image format. Add /s to export the Windows Basic rendering. Export runs without displaying the dialog. Run /T with an uppercase T to test argument parsing and quoting. The lowercase /t supplies the text. All switches also accept a leading -.
 
 Example:
 MessageForm.exe /t "Job finished." /c "Report" /o "C:\Temp\Report.png"</value>
@@ -19602,20 +19516,13 @@ MessageForm.exe /t "Job finished." /c "Report" /o "C:\Temp\Report.png"</value>
     <value>Ausgabezeichenfolge:</value>
   </data>
   <data name="de-DE.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 zeigt den eingestellten Dialog und meldet anschließend die betätigte Schaltfläche. F7 zeigt
-den entsprechenden C#-Code. Die Gruppe für das Kontextmenü wählt zwischen dem nativen Menü,
-ContextMenu und ContextMenuStrip.
+    <value>F5 zeigt den eingestellten Dialog und meldet anschließend die betätigte Schaltfläche. F7 zeigt den entsprechenden C#-Code. Die Gruppe für das Kontextmenü wählt zwischen dem nativen Menü, ContextMenu und ContextMenuStrip.
 
-Ctrl+E exportiert ein Bildschirmbild als PNG, BMP, GIF, JPG, TIF oder WebP. Im Menü Datei
-stellen Sie Papier, Ausrichtung, Drucker und Ränder für die Druckvorschau und den Druck (Ctrl+P)
-ein.
+Ctrl+E exportiert ein Bildschirmbild als PNG, BMP, GIF, JPG, TIF oder WebP. Im Menü Datei stellen Sie Papier, Ausrichtung, Drucker und Ränder für die Druckvorschau und den Druck (Ctrl+P) ein.
 
-In den Einstellungen (Ctrl+G) wählen Sie Sprache, Verhalten der Escape-Taste und Updatebenachrichtigungen aus. Das Aussehen des Beispieldialogs wählen Sie im Hauptfenster. Die verfügbaren
-Stile sind System, Windows Basic, Windows Standard und Windows Classic. Das Zurücksetzen löscht
-die gespeicherten Einstellungen.
+In den Einstellungen (Ctrl+G) wählen Sie Sprache, Verhalten der Escape-Taste und Updatebenachrichtigungen aus. Das Aussehen des Beispieldialogs wählen Sie im Hauptfenster. Die verfügbaren Stile sind System, Windows Basic, Windows Standard und Windows Classic. Das Zurücksetzen löscht die gespeicherten Einstellungen.
 
-Für den Export über die Befehlszeile geben Sie den Text mit /t, den Titel mit /c und die
-Ausgabedatei mit /o an. /s wählt Windows Basic. /T öffnet den Test der Argumentverarbeitung.</value>
+Für den Export über die Befehlszeile geben Sie den Text mit /t, den Titel mit /c und die Ausgabedatei mit /o an. /s wählt Windows Basic. /T öffnet den Test der Argumentverarbeitung.</value>
   </data>
   <data name="de-DE.Resources.HelpSwitches" xml:space="preserve">
     <value>SCHALTER</value>
@@ -19639,20 +19546,13 @@ Ausgabedatei mit /o an. /s wählt Windows Basic. /T öffnet den Test der Argumen
     <value>Chaîne de sortie :</value>
   </data>
   <data name="fr-FR.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 affiche la boîte de dialogue configurée, puis indique le bouton sélectionné. F7 affiche le
-code C# correspondant. Le groupe du menu contextuel propose le menu natif, ContextMenu ou
-ContextMenuStrip.
+    <value>F5 affiche la boîte de dialogue configurée, puis indique le bouton sélectionné. F7 affiche le code C# correspondant. Le groupe du menu contextuel propose le menu natif, ContextMenu ou ContextMenuStrip.
 
-Ctrl+E exporte une capture au format PNG, BMP, GIF, JPG, TIF ou WebP. Dans le menu Fichier, la
-mise en page règle le papier, l’orientation, l’imprimante et les marges pour l’aperçu et
-l’impression (Ctrl+P).
+Ctrl+E exporte une capture au format PNG, BMP, GIF, JPG, TIF ou WebP. Dans le menu Fichier, la mise en page règle le papier, l’orientation, l’imprimante et les marges pour l’aperçu et l’impression (Ctrl+P).
 
-Les préférences (Ctrl+G) règlent la langue, le comportement de la touche Échap et les notifications de mise à jour. Choisissez l’apparence de la boîte de dialogue dans la fenêtre principale. Les styles
-disponibles sont Système, Windows Basic, Windows Standard et Windows Classic. La
-réinitialisation efface les paramètres enregistrés.
+Les préférences (Ctrl+G) règlent la langue, le comportement de la touche Échap et les notifications de mise à jour. Choisissez l’apparence de la boîte de dialogue dans la fenêtre principale. Les styles disponibles sont Système, Windows Basic, Windows Standard et Windows Classic. La réinitialisation efface les paramètres enregistrés.
 
-En ligne de commande, utilisez /t pour le texte, /c pour le titre et /o pour le fichier de
-sortie. /s sélectionne Windows Basic. /T ouvre le test d’analyse des arguments.</value>
+En ligne de commande, utilisez /t pour le texte, /c pour le titre et /o pour le fichier de sortie. /s sélectionne Windows Basic. /T ouvre le test d’analyse des arguments.</value>
   </data>
   <data name="fr-FR.Resources.HelpSwitches" xml:space="preserve">
     <value>OPTIONS</value>
@@ -19676,20 +19576,13 @@ sortie. /s sélectionne Windows Basic. /T ouvre le test d’analyse des argument
     <value>Cadena de salida:</value>
   </data>
   <data name="es-ES.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 muestra el cuadro de diálogo configurado e indica qué botón se pulsó. F7 muestra el código C#
-correspondiente. El grupo del menú contextual permite elegir el menú nativo, ContextMenu o
-ContextMenuStrip.
+    <value>F5 muestra el cuadro de diálogo configurado e indica qué botón se pulsó. F7 muestra el código C# correspondiente. El grupo del menú contextual permite elegir el menú nativo, ContextMenu o ContextMenuStrip.
 
-Ctrl+E exporta una captura en formato PNG, BMP, GIF, JPG, TIF o WebP. En Archivo, Configurar
-página permite elegir el papel, la orientación, la impresora y los márgenes para la vista previa
-y la impresión (Ctrl+P).
+Ctrl+E exporta una captura en formato PNG, BMP, GIF, JPG, TIF o WebP. En Archivo, Configurar página permite elegir el papel, la orientación, la impresora y los márgenes para la vista previa y la impresión (Ctrl+P).
 
-En Preferencias (Ctrl+G) se eligen el idioma, la acción de la tecla Escape y las notificaciones de actualización. El aspecto del cuadro de diálogo se elige en la ventana principal. Los estilos disponibles son
-Sistema, Windows Basic, Windows Standard y Windows Classic. El restablecimiento borra la
-configuración guardada.
+En Preferencias (Ctrl+G) se eligen el idioma, la acción de la tecla Escape y las notificaciones de actualización. El aspecto del cuadro de diálogo se elige en la ventana principal. Los estilos disponibles son Sistema, Windows Basic, Windows Standard y Windows Classic. El restablecimiento borra la configuración guardada.
 
-En la línea de comandos, use /t para el texto, /c para el título y /o para el archivo de salida.
-/s selecciona Windows Basic. /T abre la prueba de análisis de argumentos.</value>
+En la línea de comandos, use /t para el texto, /c para el título y /o para el archivo de salida. /s selecciona Windows Basic. /T abre la prueba de análisis de argumentos.</value>
   </data>
   <data name="es-ES.Resources.HelpSwitches" xml:space="preserve">
     <value>OPCIONES</value>
@@ -19713,18 +19606,13 @@ En la línea de comandos, use /t para el texto, /c para el título y /o para el 
     <value>Stringa di output:</value>
   </data>
   <data name="it-IT.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 mostra la finestra di dialogo configurata e indica il pulsante premuto. F7 mostra il codice
-C# corrispondente. Nel gruppo del menu contestuale sono disponibili il menu nativo, ContextMenu
-e ContextMenuStrip.
+    <value>F5 mostra la finestra di dialogo configurata e indica il pulsante premuto. F7 mostra il codice C# corrispondente. Nel gruppo del menu contestuale sono disponibili il menu nativo, ContextMenu e ContextMenuStrip.
 
-Ctrl+E esporta una schermata in formato PNG, BMP, GIF, JPG, TIF o WebP. Nel menu File, Imposta
-pagina definisce carta, orientamento, stampante e margini per l’anteprima e la stampa (Ctrl+P).
+Ctrl+E esporta una schermata in formato PNG, BMP, GIF, JPG, TIF o WebP. Nel menu File, Imposta pagina definisce carta, orientamento, stampante e margini per l’anteprima e la stampa (Ctrl+P).
 
-In Preferenze (Ctrl+G) si scelgono la lingua, l’azione del tasto Esc e le notifiche degli aggiornamenti. L’aspetto della finestra di esempio si sceglie nella finestra principale. Gli stili sono Sistema, Windows
-Basic, Windows Standard e Windows Classic. La reimpostazione cancella le impostazioni salvate.
+In Preferenze (Ctrl+G) si scelgono la lingua, l’azione del tasto Esc e le notifiche degli aggiornamenti. L’aspetto della finestra di esempio si sceglie nella finestra principale. Gli stili sono Sistema, Windows Basic, Windows Standard e Windows Classic. La reimpostazione cancella le impostazioni salvate.
 
-Dalla riga di comando, /t specifica il testo, /c il titolo e /o il file di output. /s seleziona
-Windows Basic. /T apre il test dell’analisi degli argomenti.</value>
+Dalla riga di comando, /t specifica il testo, /c il titolo e /o il file di output. /s seleziona Windows Basic. /T apre il test dell’analisi degli argomenti.</value>
   </data>
   <data name="it-IT.Resources.HelpSwitches" xml:space="preserve">
     <value>OPZIONI</value>
@@ -19748,18 +19636,13 @@ Windows Basic. /T apre il test dell’analisi degli argomenti.</value>
     <value>Cadeia de saída:</value>
   </data>
   <data name="pt-PT.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 apresenta a caixa configurada e indica o botão premido. F7 apresenta o código C# equivalente.
-No grupo do menu de contexto, escolha o menu nativo, ContextMenu ou ContextMenuStrip.
+    <value>F5 apresenta a caixa configurada e indica o botão premido. F7 apresenta o código C# equivalente. No grupo do menu de contexto, escolha o menu nativo, ContextMenu ou ContextMenuStrip.
 
-Ctrl+E exporta uma captura em PNG, BMP, GIF, JPG, TIF ou WebP. No menu Ficheiro, a configuração
-da página define o papel, a orientação, a impressora e as margens da pré-visualização e da
-impressão (Ctrl+P).
+Ctrl+E exporta uma captura em PNG, BMP, GIF, JPG, TIF ou WebP. No menu Ficheiro, a configuração da página define o papel, a orientação, a impressora e as margens da pré-visualização e da impressão (Ctrl+P).
 
-Nas Preferências (Ctrl+G), escolha o idioma, a ação da tecla Esc e as notificações de atualização. Escolha o aspeto da caixa de demonstração na janela principal. Os estilos disponíveis são Sistema, Windows Basic,
-Windows Standard e Windows Classic. Repor a aplicação elimina as definições guardadas.
+Nas Preferências (Ctrl+G), escolha o idioma, a ação da tecla Esc e as notificações de atualização. Escolha o aspeto da caixa de demonstração na janela principal. Os estilos disponíveis são Sistema, Windows Basic, Windows Standard e Windows Classic. Repor a aplicação elimina as definições guardadas.
 
-Na linha de comandos, indique o texto com /t, o título com /c e o ficheiro de saída com /o. /s
-seleciona Windows Basic. /T abre o teste de análise de argumentos.</value>
+Na linha de comandos, indique o texto com /t, o título com /c e o ficheiro de saída com /o. /s seleciona Windows Basic. /T abre o teste de análise de argumentos.</value>
   </data>
   <data name="pt-PT.Resources.HelpSwitches" xml:space="preserve">
     <value>OPÇÕES</value>
@@ -19783,18 +19666,13 @@ seleciona Windows Basic. /T abre o teste de análise de argumentos.</value>
     <value>Ciąg wyjściowy:</value>
   </data>
   <data name="pl-PL.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 wyświetla skonfigurowane okno dialogowe, a potem informuje, który przycisk naciśnięto. F7
-pokazuje odpowiedni kod C#. Grupa menu kontekstowego pozwala wybrać menu natywne, ContextMenu
-albo ContextMenuStrip.
+    <value>F5 wyświetla skonfigurowane okno dialogowe, a potem informuje, który przycisk naciśnięto. F7 pokazuje odpowiedni kod C#. Grupa menu kontekstowego pozwala wybrać menu natywne, ContextMenu albo ContextMenuStrip.
 
-Ctrl+E eksportuje zrzut w formacie PNG, BMP, GIF, JPG, TIF lub WebP. W menu Plik ustawienia
-strony określają papier, orientację, drukarkę i marginesy podglądu oraz drukowania (Ctrl+P).
+Ctrl+E eksportuje zrzut w formacie PNG, BMP, GIF, JPG, TIF lub WebP. W menu Plik ustawienia strony określają papier, orientację, drukarkę i marginesy podglądu oraz drukowania (Ctrl+P).
 
-W preferencjach (Ctrl+G) wybiera się język, działanie klawisza Esc i powiadomienia o aktualizacjach. Wygląd okna testowego wybiera się w oknie głównym. Dostępne style to Systemowy, Windows Basic, Windows
-Standard i Windows Classic. Reset usuwa zapisane ustawienia.
+W preferencjach (Ctrl+G) wybiera się język, działanie klawisza Esc i powiadomienia o aktualizacjach. Wygląd okna testowego wybiera się w oknie głównym. Dostępne style to Systemowy, Windows Basic, Windows Standard i Windows Classic. Reset usuwa zapisane ustawienia.
 
-W wierszu polecenia parametr /t określa tekst, /c tytuł, a /o plik wyjściowy. /s wybiera Windows
-Basic. /T otwiera test analizy argumentów.</value>
+W wierszu polecenia parametr /t określa tekst, /c tytuł, a /o plik wyjściowy. /s wybiera Windows Basic. /T otwiera test analizy argumentów.</value>
   </data>
   <data name="pl-PL.Resources.HelpSwitches" xml:space="preserve">
     <value>PRZEŁĄCZNIKI</value>
@@ -19818,17 +19696,13 @@ Basic. /T otwiera test analizy argumentów.</value>
     <value>Výstupný reťazec:</value>
   </data>
   <data name="sk-SK.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 zobrazí nastavený dialóg a potom oznámi, ktoré tlačidlo bolo stlačené. F7 zobrazí príslušný
-kód C#. V skupine kontextovej ponuky vyberte natívnu ponuku, ContextMenu alebo ContextMenuStrip.
+    <value>F5 zobrazí nastavený dialóg a potom oznámi, ktoré tlačidlo bolo stlačené. F7 zobrazí príslušný kód C#. V skupine kontextovej ponuky vyberte natívnu ponuku, ContextMenu alebo ContextMenuStrip.
 
-Ctrl+E exportuje snímku vo formáte PNG, BMP, GIF, JPG, TIF alebo WebP. V ponuke Súbor sa
-nastavuje papier, orientácia, tlačiareň a okraje pre ukážku pred tlačou a tlač (Ctrl+P).
+Ctrl+E exportuje snímku vo formáte PNG, BMP, GIF, JPG, TIF alebo WebP. V ponuke Súbor sa nastavuje papier, orientácia, tlačiareň a okraje pre ukážku pred tlačou a tlač (Ctrl+P).
 
-V predvoľbách (Ctrl+G) nastavte jazyk, správanie klávesu Escape a oznámenia o aktualizáciách. Vzhľad ukážkového dialógu nastavte v hlavnom okne. Dostupné sú systémový vzhľad, Windows Basic, Windows
-Standard a Windows Classic. Reset vymaže uložené nastavenia.
+V predvoľbách (Ctrl+G) nastavte jazyk, správanie klávesu Escape a oznámenia o aktualizáciách. Vzhľad ukážkového dialógu nastavte v hlavnom okne. Dostupné sú systémový vzhľad, Windows Basic, Windows Standard a Windows Classic. Reset vymaže uložené nastavenia.
 
-V príkazovom riadku zadajte text pomocou /t, záhlavie pomocou /c a výstupný súbor pomocou /o. /s
-vyberie Windows Basic. /T otvorí test spracovania argumentov.</value>
+V príkazovom riadku zadajte text pomocou /t, záhlavie pomocou /c a výstupný súbor pomocou /o. /s vyberie Windows Basic. /T otvorí test spracovania argumentov.</value>
   </data>
   <data name="sk-SK.Resources.HelpSwitches" xml:space="preserve">
     <value>PREPÍNAČE</value>
@@ -19852,19 +19726,13 @@ vyberie Windows Basic. /T otvorí test spracovania argumentov.</value>
     <value>Outputstreng:</value>
   </data>
   <data name="da-DK.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 viser den valgte dialogboks og angiver bagefter, hvilken knap der blev trykket på. F7 viser
-den tilsvarende C#-kode. Vælg den indbyggede genvejsmenu, ContextMenu eller ContextMenuStrip i
-gruppen for genvejsmenuer.
+    <value>F5 viser den valgte dialogboks og angiver bagefter, hvilken knap der blev trykket på. F7 viser den tilsvarende C#-kode. Vælg den indbyggede genvejsmenu, ContextMenu eller ContextMenuStrip i gruppen for genvejsmenuer.
 
-Ctrl+E eksporterer et skærmbillede som PNG, BMP, GIF, JPG, TIF eller WebP. I menuen Filer
-angiver sideopsætningen papir, retning, printer og margener for udskriftsvisning og udskrivning
-(Ctrl+P).
+Ctrl+E eksporterer et skærmbillede som PNG, BMP, GIF, JPG, TIF eller WebP. I menuen Filer angiver sideopsætningen papir, retning, printer og margener for udskriftsvisning og udskrivning (Ctrl+P).
 
-I indstillingerne (Ctrl+G) vælges sprog, Escape-tastens handling og opdateringsmeddelelser. Vælg testdialogens udseende i hovedvinduet. Tilgængelige typografier er System, Windows Basic, Windows
-Standard og Windows Classic. Nulstilling sletter de gemte indstillinger.
+I indstillingerne (Ctrl+G) vælges sprog, Escape-tastens handling og opdateringsmeddelelser. Vælg testdialogens udseende i hovedvinduet. Tilgængelige typografier er System, Windows Basic, Windows Standard og Windows Classic. Nulstilling sletter de gemte indstillinger.
 
-På kommandolinjen angiver /t teksten, /c titlen og /o outputfilen. /s vælger Windows Basic. /T
-åbner testen af argumentanalysen.</value>
+På kommandolinjen angiver /t teksten, /c titlen og /o outputfilen. /s vælger Windows Basic. /T åbner testen af argumentanalysen.</value>
   </data>
   <data name="da-DK.Resources.HelpSwitches" xml:space="preserve">
     <value>PARAMETRE</value>
@@ -19888,19 +19756,13 @@ På kommandolinjen angiver /t teksten, /c titlen og /o outputfilen. /s vælger W
     <value>Tulostemerkkijono:</value>
   </data>
   <data name="fi-FI.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 näyttää määritetyn valintaikkunan ja ilmoittaa painetun painikkeen. F7 näyttää vastaavan
-C#-koodin. Pikavalikkoryhmästä voi valita järjestelmän valikon, ContextMenun tai
-ContextMenuStripin.
+    <value>F5 näyttää määritetyn valintaikkunan ja ilmoittaa painetun painikkeen. F7 näyttää vastaavan C#-koodin. Pikavalikkoryhmästä voi valita järjestelmän valikon, ContextMenun tai ContextMenuStripin.
 
-Ctrl+E vie kuvakaappauksen PNG-, BMP-, GIF-, JPG-, TIF- tai WebP-muodossa. Tiedosto-valikon
-sivun asetuksissa valitaan paperi, suunta, tulostin ja reunukset esikatselua ja tulostusta
-(Ctrl+P) varten.
+Ctrl+E vie kuvakaappauksen PNG-, BMP-, GIF-, JPG-, TIF- tai WebP-muodossa. Tiedosto-valikon sivun asetuksissa valitaan paperi, suunta, tulostin ja reunukset esikatselua ja tulostusta (Ctrl+P) varten.
 
-Asetuksissa (Ctrl+G) valitaan kieli, Esc-näppäimen toiminto ja päivitysilmoitukset. Testi-ikkunan ulkoasu valitaan pääikkunassa. Käytettävissä ovat järjestelmän ulkoasu, Windows Basic, Windows Standard
-ja Windows Classic. Nollaus poistaa tallennetut asetukset.
+Asetuksissa (Ctrl+G) valitaan kieli, Esc-näppäimen toiminto ja päivitysilmoitukset. Testi-ikkunan ulkoasu valitaan pääikkunassa. Käytettävissä ovat järjestelmän ulkoasu, Windows Basic, Windows Standard ja Windows Classic. Nollaus poistaa tallennetut asetukset.
 
-Komentorivillä /t määrittää tekstin, /c otsikon ja /o tulostiedoston. /s valitsee Windows
-Basicin. /T avaa argumenttien jäsennystestin.</value>
+Komentorivillä /t määrittää tekstin, /c otsikon ja /o tulostiedoston. /s valitsee Windows Basicin. /T avaa argumenttien jäsennystestin.</value>
   </data>
   <data name="fi-FI.Resources.HelpSwitches" xml:space="preserve">
     <value>VALITSIMET</value>
@@ -19924,18 +19786,13 @@ Basicin. /T avaa argumenttien jäsennystestin.</value>
     <value>Úttaksstrengur:</value>
   </data>
   <data name="is-IS.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 sýnir uppsettan svarglugga og segir hvaða hnappur var valinn. F7 sýnir samsvarandi C#-kóða. Í
-flýtivalmyndahópnum má velja innbyggða valmynd, ContextMenu eða ContextMenuStrip.
+    <value>F5 sýnir uppsettan svarglugga og segir hvaða hnappur var valinn. F7 sýnir samsvarandi C#-kóða. Í flýtivalmyndahópnum má velja innbyggða valmynd, ContextMenu eða ContextMenuStrip.
 
-Ctrl+E flytur út skjámynd á PNG-, BMP-, GIF-, JPG-, TIF- eða WebP-sniði. Í skráarvalmyndinni
-ákvarðar síðuuppsetning pappír, stefnu, prentara og spássíur fyrir forskoðun og prentun
-(Ctrl+P).
+Ctrl+E flytur út skjámynd á PNG-, BMP-, GIF-, JPG-, TIF- eða WebP-sniði. Í skráarvalmyndinni ákvarðar síðuuppsetning pappír, stefnu, prentara og spássíur fyrir forskoðun og prentun (Ctrl+P).
 
-Í kjörstillingum (Ctrl+G) má velja tungumál, virkni Escape-lykils og uppfærslutilkynningar. Útlit prufuglugga er valið í aðalglugganum. Útlitsstílarnir eru kerfisútlit, Windows Basic, Windows Standard og
-Windows Classic. Endurstilling eyðir vistuðum stillingum.
+Í kjörstillingum (Ctrl+G) má velja tungumál, virkni Escape-lykils og uppfærslutilkynningar. Útlit prufuglugga er valið í aðalglugganum. Útlitsstílarnir eru kerfisútlit, Windows Basic, Windows Standard og Windows Classic. Endurstilling eyðir vistuðum stillingum.
 
-Á skipanalínunni tilgreinir /t textann, /c titilinn og /o úttaksskrána. /s velur Windows Basic.
-/T opnar prófun á þáttun viðfanga.</value>
+Á skipanalínunni tilgreinir /t textann, /c titilinn og /o úttaksskrána. /s velur Windows Basic. /T opnar prófun á þáttun viðfanga.</value>
   </data>
   <data name="is-IS.Resources.HelpSwitches" xml:space="preserve">
     <value>ROFAR</value>
@@ -19959,19 +19816,13 @@ Windows Classic. Endurstilling eyðir vistuðum stillingum.
     <value>Utdatastreng:</value>
   </data>
   <data name="nb-NO.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 viser den konfigurerte dialogboksen og oppgir hvilken knapp som ble valgt. F7 viser den
-tilsvarende C#-koden. Velg innebygd hurtigmeny, ContextMenu eller ContextMenuStrip i gruppen for
-hurtigmenyer.
+    <value>F5 viser den konfigurerte dialogboksen og oppgir hvilken knapp som ble valgt. F7 viser den tilsvarende C#-koden. Velg innebygd hurtigmeny, ContextMenu eller ContextMenuStrip i gruppen for hurtigmenyer.
 
-Ctrl+E eksporterer et skjermbilde som PNG, BMP, GIF, JPG, TIF eller WebP. Utskriftsformat i
-Fil-menyen angir papir, papirretning, skriver og marger for forhåndsvisning og utskrift
-(Ctrl+P).
+Ctrl+E eksporterer et skjermbilde som PNG, BMP, GIF, JPG, TIF eller WebP. Utskriftsformat i Fil-menyen angir papir, papirretning, skriver og marger for forhåndsvisning og utskrift (Ctrl+P).
 
-I innstillingene (Ctrl+G) velger du språk, handlingen til Escape-tasten og oppdateringsvarsler. Velg utseendet til testdialogen i hovedvinduet. Tilgjengelige stiler er System, Windows Basic, Windows Standard
-og Windows Classic. Tilbakestilling sletter lagrede innstillinger.
+I innstillingene (Ctrl+G) velger du språk, handlingen til Escape-tasten og oppdateringsvarsler. Velg utseendet til testdialogen i hovedvinduet. Tilgjengelige stiler er System, Windows Basic, Windows Standard og Windows Classic. Tilbakestilling sletter lagrede innstillinger.
 
-På kommandolinjen angir /t teksten, /c tittelen og /o utdatafilen. /s velger Windows Basic. /T
-åpner testen for argumenttolking.</value>
+På kommandolinjen angir /t teksten, /c tittelen og /o utdatafilen. /s velger Windows Basic. /T åpner testen for argumenttolking.</value>
   </data>
   <data name="nb-NO.Resources.HelpSwitches" xml:space="preserve">
     <value>ALTERNATIVER</value>
@@ -19995,19 +19846,13 @@ På kommandolinjen angir /t teksten, /c tittelen og /o utdatafilen. /s velger Wi
     <value>Utdatasträng:</value>
   </data>
   <data name="sv-SE.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 visar den inställda dialogrutan och anger vilken knapp som valdes. F7 visar motsvarande
-C#-kod. I gruppen för snabbmenyer väljer du den inbyggda menyn, ContextMenu eller
-ContextMenuStrip.
+    <value>F5 visar den inställda dialogrutan och anger vilken knapp som valdes. F7 visar motsvarande C#-kod. I gruppen för snabbmenyer väljer du den inbyggda menyn, ContextMenu eller ContextMenuStrip.
 
-Ctrl+E exporterar en skärmbild som PNG, BMP, GIF, JPG, TIF eller WebP. I Arkiv-menyns
-utskriftsformat väljer du papper, orientering, skrivare och marginaler för förhandsgranskning
-och utskrift (Ctrl+P).
+Ctrl+E exporterar en skärmbild som PNG, BMP, GIF, JPG, TIF eller WebP. I Arkiv-menyns utskriftsformat väljer du papper, orientering, skrivare och marginaler för förhandsgranskning och utskrift (Ctrl+P).
 
-I inställningarna (Ctrl+G) väljer du språk, Escape-tangentens funktion och uppdateringsmeddelanden. Välj testdialogens utseende i huvudfönstret. Formaten är System, Windows Basic, Windows Standard och
-Windows Classic. En återställning tar bort de sparade inställningarna.
+I inställningarna (Ctrl+G) väljer du språk, Escape-tangentens funktion och uppdateringsmeddelanden. Välj testdialogens utseende i huvudfönstret. Formaten är System, Windows Basic, Windows Standard och Windows Classic. En återställning tar bort de sparade inställningarna.
 
-På kommandoraden anger /t texten, /c titeln och /o utdatafilen. /s väljer Windows Basic. /T
-öppnar testet av argumenttolkningen.</value>
+På kommandoraden anger /t texten, /c titeln och /o utdatafilen. /s väljer Windows Basic. /T öppnar testet av argumenttolkningen.</value>
   </data>
   <data name="sv-SE.Resources.HelpSwitches" xml:space="preserve">
     <value>VÄXLAR</value>
@@ -20031,19 +19876,13 @@ På kommandoraden anger /t texten, /c titeln och /o utdatafilen. /s väljer Wind
     <value>Çıkış dizesi:</value>
   </data>
   <data name="tr-TR.Resources.HelpGuide" xml:space="preserve">
-    <value>F5, yapılandırılan iletişim kutusunu gösterir ve ardından basılan düğmeyi bildirir. F7, karşılık
-gelen C# kodunu gösterir. Bağlam menüsü grubundan yerel menüyü, ContextMenu veya
-ContextMenuStrip seçeneğini belirleyin.
+    <value>F5, yapılandırılan iletişim kutusunu gösterir ve ardından basılan düğmeyi bildirir. F7, karşılık gelen C# kodunu gösterir. Bağlam menüsü grubundan yerel menüyü, ContextMenu veya ContextMenuStrip seçeneğini belirleyin.
 
-Ctrl+E, PNG, BMP, GIF, JPG, TIF veya WebP biçiminde ekran görüntüsü dışa aktarır. Dosya
-menüsündeki sayfa yapısı, baskı önizleme ve yazdırma (Ctrl+P) için kâğıdı, yönü, yazıcıyı ve
-kenar boşluklarını belirler.
+Ctrl+E, PNG, BMP, GIF, JPG, TIF veya WebP biçiminde ekran görüntüsü dışa aktarır. Dosya menüsündeki sayfa yapısı, baskı önizleme ve yazdırma (Ctrl+P) için kâğıdı, yönü, yazıcıyı ve kenar boşluklarını belirler.
 
-Tercihlerde (Ctrl+G) dili, Esc tuşunun işlevini ve güncelleme bildirimlerini seçin. İletişim kutusunun görünümünü ana pencerede seçin. Stiller Sistem, Windows Basic, Windows Standard ve Windows
-Classic’tir. Sıfırlama, kayıtlı ayarları siler.
+Tercihlerde (Ctrl+G) dili, Esc tuşunun işlevini ve güncelleme bildirimlerini seçin. İletişim kutusunun görünümünü ana pencerede seçin. Stiller Sistem, Windows Basic, Windows Standard ve Windows Classic’tir. Sıfırlama, kayıtlı ayarları siler.
 
-Komut satırında metin için /t, başlık için /c ve çıkış dosyası için /o kullanın. /s, Windows
-Basic görünümünü seçer. /T, bağımsız değişken ayrıştırma testini açar.</value>
+Komut satırında metin için /t, başlık için /c ve çıkış dosyası için /o kullanın. /s, Windows Basic görünümünü seçer. /T, bağımsız değişken ayrıştırma testini açar.</value>
   </data>
   <data name="tr-TR.Resources.HelpSwitches" xml:space="preserve">
     <value>SEÇENEKLER</value>
@@ -20067,17 +19906,13 @@ Basic görünümünü seçer. /T, bağımsız değişken ayrıştırma testini a
     <value>Väljundstring:</value>
   </data>
   <data name="et-EE.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 kuvab seadistatud dialoogi ja teatab seejärel, millist nuppu vajutati. F7 kuvab vastava
-C#-koodi. Kontekstimenüü rühmas saab valida süsteemimenüü, ContextMenu või ContextMenuStripi.
+    <value>F5 kuvab seadistatud dialoogi ja teatab seejärel, millist nuppu vajutati. F7 kuvab vastava C#-koodi. Kontekstimenüü rühmas saab valida süsteemimenüü, ContextMenu või ContextMenuStripi.
 
-Ctrl+E ekspordib ekraanipildi PNG-, BMP-, GIF-, JPG-, TIF- või WebP-vormingus. Menüüs Fail
-määrab lehe häälestus paberi, suuna, printeri ja veerised eelvaateks ning printimiseks (Ctrl+P).
+Ctrl+E ekspordib ekraanipildi PNG-, BMP-, GIF-, JPG-, TIF- või WebP-vormingus. Menüüs Fail määrab lehe häälestus paberi, suuna, printeri ja veerised eelvaateks ning printimiseks (Ctrl+P).
 
-Eelistustes (Ctrl+G) saab valida keele, Escape-klahvi toimingu ja uuenduste teavitused. Dialoogi ilme saab valida peaaknas. Saadaval on süsteemi ilme, Windows Basic, Windows Standard ja
-Windows Classic. Lähtestamine kustutab salvestatud sätted.
+Eelistustes (Ctrl+G) saab valida keele, Escape-klahvi toimingu ja uuenduste teavitused. Dialoogi ilme saab valida peaaknas. Saadaval on süsteemi ilme, Windows Basic, Windows Standard ja Windows Classic. Lähtestamine kustutab salvestatud sätted.
 
-Käsureal määrab /t teksti, /c pealkirja ja /o väljundfaili. /s valib Windows Basicu. /T avab
-argumentide sõelumise testi.</value>
+Käsureal määrab /t teksti, /c pealkirja ja /o väljundfaili. /s valib Windows Basicu. /T avab argumentide sõelumise testi.</value>
   </data>
   <data name="et-EE.Resources.HelpSwitches" xml:space="preserve">
     <value>LÜLITID</value>
@@ -20101,19 +19936,13 @@ argumentide sõelumise testi.</value>
     <value>Teaghrán aschuir:</value>
   </data>
   <data name="ga-IE.Resources.HelpGuide" xml:space="preserve">
-    <value>Taispeánann F5 an dialóg chumraithe agus insíonn sé cén cnaipe a brúdh. Taispeánann F7 an cód C#
-comhfhreagrach. Roghnaigh an roghchlár dúchasach, ContextMenu nó ContextMenuStrip sa ghrúpa
-roghchláir chomhthéacsúil.
+    <value>Taispeánann F5 an dialóg chumraithe agus insíonn sé cén cnaipe a brúdh. Taispeánann F7 an cód C# comhfhreagrach. Roghnaigh an roghchlár dúchasach, ContextMenu nó ContextMenuStrip sa ghrúpa roghchláir chomhthéacsúil.
 
-Easpórtálann Ctrl+E gabháil scáileáin mar PNG, BMP, GIF, JPG, TIF nó WebP. Úsáid socrú
-leathanaigh sa roghchlár Comhad chun páipéar, treoshuíomh, printéir agus imill a roghnú don
-réamhamharc agus don phriontáil (Ctrl+P).
+Easpórtálann Ctrl+E gabháil scáileáin mar PNG, BMP, GIF, JPG, TIF nó WebP. Úsáid socrú leathanaigh sa roghchlár Comhad chun páipéar, treoshuíomh, printéir agus imill a roghnú don réamhamharc agus don phriontáil (Ctrl+P).
 
-Sna sainroghanna (Ctrl+G), roghnaigh teanga, gníomh na heochrach Escape agus fógraí nuashonraithe. Roghnaigh cuma na dialóige sa phríomhfhuinneog. Is iad cuma an chórais, Windows Basic, Windows Standard agus
-Windows Classic na stíleanna. Scriosann athshocrú na socruithe sábháilte.
+Sna sainroghanna (Ctrl+G), roghnaigh teanga, gníomh na heochrach Escape agus fógraí nuashonraithe. Roghnaigh cuma na dialóige sa phríomhfhuinneog. Is iad cuma an chórais, Windows Basic, Windows Standard agus Windows Classic na stíleanna. Scriosann athshocrú na socruithe sábháilte.
 
-Ar an líne ordaithe, sonraíonn /t an téacs, /c an teideal agus /o an comhad aschuir. Roghnaíonn
-/s Windows Basic. Osclaíonn /T tástáil pharsála na n-argóintí.</value>
+Ar an líne ordaithe, sonraíonn /t an téacs, /c an teideal agus /o an comhad aschuir. Roghnaíonn /s Windows Basic. Osclaíonn /T tástáil pharsála na n-argóintí.</value>
   </data>
   <data name="ga-IE.Resources.HelpSwitches" xml:space="preserve">
     <value>LASCA</value>
@@ -20137,18 +19966,13 @@ Ar an líne ordaithe, sonraíonn /t an téacs, /c an teideal agus /o an comhad a
     <value>Išvesties eilutė:</value>
   </data>
   <data name="lt-LT.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 atveria nustatytą dialogą ir praneša, kuris mygtukas buvo paspaustas. F7 parodo atitinkamą C#
-kodą. Kontekstinio meniu grupėje pasirinkite sistemos meniu, ContextMenu arba ContextMenuStrip.
+    <value>F5 atveria nustatytą dialogą ir praneša, kuris mygtukas buvo paspaustas. F7 parodo atitinkamą C# kodą. Kontekstinio meniu grupėje pasirinkite sistemos meniu, ContextMenu arba ContextMenuStrip.
 
-Ctrl+E eksportuoja ekrano vaizdą PNG, BMP, GIF, JPG, TIF arba WebP formatu. Meniu Failas
-puslapio parametrai nustato popierių, padėtį, spausdintuvą ir paraštes peržiūrai ir spausdinimui
-(Ctrl+P).
+Ctrl+E eksportuoja ekrano vaizdą PNG, BMP, GIF, JPG, TIF arba WebP formatu. Meniu Failas puslapio parametrai nustato popierių, padėtį, spausdintuvą ir paraštes peržiūrai ir spausdinimui (Ctrl+P).
 
-Nuostatose (Ctrl+G) pasirinkite kalbą, klavišo „Escape“ veiksmą ir naujinimų pranešimus. Dialogo išvaizdą pasirinkite pagrindiniame lange. Galima rinktis sistemos išvaizdą, Windows Basic, Windows Standard
-arba Windows Classic. Atkūrus pradinę būseną išsaugotos nuostatos ištrinamos.
+Nuostatose (Ctrl+G) pasirinkite kalbą, klavišo „Escape“ veiksmą ir naujinimų pranešimus. Dialogo išvaizdą pasirinkite pagrindiniame lange. Galima rinktis sistemos išvaizdą, Windows Basic, Windows Standard arba Windows Classic. Atkūrus pradinę būseną išsaugotos nuostatos ištrinamos.
 
-Komandų eilutėje /t nurodo tekstą, /c antraštę, o /o – išvesties failą. /s parenka Windows
-Basic. /T atveria argumentų analizės testą.</value>
+Komandų eilutėje /t nurodo tekstą, /c antraštę, o /o – išvesties failą. /s parenka Windows Basic. /T atveria argumentų analizės testą.</value>
   </data>
   <data name="lt-LT.Resources.HelpSwitches" xml:space="preserve">
     <value>PARAMETRAI</value>
@@ -20172,18 +19996,13 @@ Basic. /T atveria argumentų analizės testą.</value>
     <value>Izvades virkne:</value>
   </data>
   <data name="lv-LV.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 parāda konfigurēto dialogu un pēc tam norāda nospiesto pogu. F7 parāda atbilstošo C# kodu.
-Kontekstizvēlnes grupā izvēlieties sistēmas izvēlni, ContextMenu vai ContextMenuStrip.
+    <value>F5 parāda konfigurēto dialogu un pēc tam norāda nospiesto pogu. F7 parāda atbilstošo C# kodu. Kontekstizvēlnes grupā izvēlieties sistēmas izvēlni, ContextMenu vai ContextMenuStrip.
 
-Ctrl+E eksportē ekrānuzņēmumu PNG, BMP, GIF, JPG, TIF vai WebP formātā. Izvēlnē Fails lappuses
-iestatījumi nosaka papīru, orientāciju, printeri un piemales priekšskatījumam un drukāšanai
-(Ctrl+P).
+Ctrl+E eksportē ekrānuzņēmumu PNG, BMP, GIF, JPG, TIF vai WebP formātā. Izvēlnē Fails lappuses iestatījumi nosaka papīru, orientāciju, printeri un piemales priekšskatījumam un drukāšanai (Ctrl+P).
 
-Iestatījumos (Ctrl+G) izvēlieties valodu, taustiņa Escape darbību un atjauninājumu paziņojumus. Dialoga izskatu izvēlieties galvenajā logā. Pieejams sistēmas izskats, Windows Basic, Windows Standard un
-Windows Classic. Atiestatīšana dzēš saglabātos iestatījumus.
+Iestatījumos (Ctrl+G) izvēlieties valodu, taustiņa Escape darbību un atjauninājumu paziņojumus. Dialoga izskatu izvēlieties galvenajā logā. Pieejams sistēmas izskats, Windows Basic, Windows Standard un Windows Classic. Atiestatīšana dzēš saglabātos iestatījumus.
 
-Komandrindā /t norāda tekstu, /c virsrakstu un /o izvades failu. /s izvēlas Windows Basic. /T
-atver argumentu parsēšanas testu.</value>
+Komandrindā /t norāda tekstu, /c virsrakstu un /o izvades failu. /s izvēlas Windows Basic. /T atver argumentu parsēšanas testu.</value>
   </data>
   <data name="lv-LV.Resources.HelpSwitches" xml:space="preserve">
     <value>SLĒDŽI</value>
@@ -20207,19 +20026,13 @@ atver argumentu parsēšanas testu.</value>
     <value>Kimeneti karakterlánc:</value>
   </data>
   <data name="hu-HU.Resources.HelpGuide" xml:space="preserve">
-    <value>Az F5 megjeleníti a beállított párbeszédpanelt, majd jelzi, melyik gombot nyomta meg. Az F7
-megjeleníti a megfelelő C#-kódot. A helyi menü csoportjában a natív menü, a ContextMenu vagy a
-ContextMenuStrip választható.
+    <value>Az F5 megjeleníti a beállított párbeszédpanelt, majd jelzi, melyik gombot nyomta meg. Az F7 megjeleníti a megfelelő C#-kódot. A helyi menü csoportjában a natív menü, a ContextMenu vagy a ContextMenuStrip választható.
 
-A Ctrl+E PNG, BMP, GIF, JPG, TIF vagy WebP formátumban exportál képernyőképet. A Fájl menü
-oldalbeállítása adja meg a papírt, a tájolást, a nyomtatót és a margókat a nyomtatási képhez és
-nyomtatáshoz (Ctrl+P).
+A Ctrl+E PNG, BMP, GIF, JPG, TIF vagy WebP formátumban exportál képernyőképet. A Fájl menü oldalbeállítása adja meg a papírt, a tájolást, a nyomtatót és a margókat a nyomtatási képhez és nyomtatáshoz (Ctrl+P).
 
-A beállításokban (Ctrl+G) választható ki a nyelv, az Escape billentyű művelete és a frissítési értesítések. A párbeszédablak megjelenését a főablakban választhatja ki. A választható stílusok: Rendszer, Windows Basic, Windows
-Standard és Windows Classic. Az alaphelyzetbe állítás törli a mentett beállításokat.
+A beállításokban (Ctrl+G) választható ki a nyelv, az Escape billentyű művelete és a frissítési értesítések. A párbeszédablak megjelenését a főablakban választhatja ki. A választható stílusok: Rendszer, Windows Basic, Windows Standard és Windows Classic. Az alaphelyzetbe állítás törli a mentett beállításokat.
 
-A parancssorban a /t a szöveget, a /c a címet, a /o a kimeneti fájlt adja meg. A /s a Windows
-Basic stílust választja. A /T megnyitja az argumentumelemzési tesztet.</value>
+A parancssorban a /t a szöveget, a /c a címet, a /o a kimeneti fájlt adja meg. A /s a Windows Basic stílust választja. A /T megnyitja az argumentumelemzési tesztet.</value>
   </data>
   <data name="hu-HU.Resources.HelpSwitches" xml:space="preserve">
     <value>KAPCSOLÓK</value>
@@ -20243,19 +20056,13 @@ Basic stílust választja. A /T megnyitja az argumentumelemzési tesztet.</value
     <value>Sekwenza tal-ħruġ:</value>
   </data>
   <data name="mt-MT.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 juri d-djalogu kkonfigurat u mbagħad jindika liema buttuna ngħafset. F7 juri l-kodiċi C#
-korrispondenti. Fil-grupp tal-menu tal-kuntest agħżel il-menu nattiv, ContextMenu jew
-ContextMenuStrip.
+    <value>F5 juri d-djalogu kkonfigurat u mbagħad jindika liema buttuna ngħafset. F7 juri l-kodiċi C# korrispondenti. Fil-grupp tal-menu tal-kuntest agħżel il-menu nattiv, ContextMenu jew ContextMenuStrip.
 
-Ctrl+E jesporta qbid tal-iskrin bħala PNG, BMP, GIF, JPG, TIF jew WebP. Fis-setup tal-paġna
-fil-menu Fajl agħżel il-karta, l-orjentazzjoni, l-istampatur u l-marġini għall-previżjoni u
-l-istampar (Ctrl+P).
+Ctrl+E jesporta qbid tal-iskrin bħala PNG, BMP, GIF, JPG, TIF jew WebP. Fis-setup tal-paġna fil-menu Fajl agħżel il-karta, l-orjentazzjoni, l-istampatur u l-marġini għall-previżjoni u l-istampar (Ctrl+P).
 
-Fil-preferenzi (Ctrl+G) agħżel il-lingwa, l-azzjoni tat-tast Escape u in-notifiki tal-aġġornamenti. Agħżel id-dehra tad-djalogu fit-tieqa prinċipali. L-istili huma Sistema, Windows Basic, Windows
-Standard u Windows Classic. Ir-risettjar iħassar is-settings issejvjati.
+Fil-preferenzi (Ctrl+G) agħżel il-lingwa, l-azzjoni tat-tast Escape u in-notifiki tal-aġġornamenti. Agħżel id-dehra tad-djalogu fit-tieqa prinċipali. L-istili huma Sistema, Windows Basic, Windows Standard u Windows Classic. Ir-risettjar iħassar is-settings issejvjati.
 
-Fil-linja tal-kmand, /t jispeċifika t-test, /c it-titlu u /o il-fajl tal-ħruġ. /s jagħżel
-Windows Basic. /T jiftaħ it-test tal-analiżi tal-argumenti.</value>
+Fil-linja tal-kmand, /t jispeċifika t-test, /c it-titlu u /o il-fajl tal-ħruġ. /s jagħżel Windows Basic. /T jiftaħ it-test tal-analiżi tal-argumenti.</value>
   </data>
   <data name="mt-MT.Resources.HelpSwitches" xml:space="preserve">
     <value>GĦAŻLIET</value>
@@ -20279,19 +20086,13 @@ Windows Basic. /T jiftaħ it-test tal-analiżi tal-argumenti.</value>
     <value>Uitvoertekenreeks:</value>
   </data>
   <data name="nl-NL.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 toont het ingestelde dialoogvenster en meldt daarna op welke knop is gedrukt. F7 toont de
-bijbehorende C#-code. Kies in de groep voor het contextmenu het ingebouwde menu, ContextMenu of
-ContextMenuStrip.
+    <value>F5 toont het ingestelde dialoogvenster en meldt daarna op welke knop is gedrukt. F7 toont de bijbehorende C#-code. Kies in de groep voor het contextmenu het ingebouwde menu, ContextMenu of ContextMenuStrip.
 
-Ctrl+E exporteert een schermafbeelding als PNG, BMP, GIF, JPG, TIF of WebP. In het menu Bestand
-stelt u bij Pagina-instelling het papier, de afdrukstand, de printer en marges in voor het
-afdrukvoorbeeld en afdrukken (Ctrl+P).
+Ctrl+E exporteert een schermafbeelding als PNG, BMP, GIF, JPG, TIF of WebP. In het menu Bestand stelt u bij Pagina-instelling het papier, de afdrukstand, de printer en marges in voor het afdrukvoorbeeld en afdrukken (Ctrl+P).
 
-In de voorkeuren (Ctrl+G) kiest u de taal, de werking van Escape en updatemeldingen. Kies het uiterlijk van het testdialoogvenster in het hoofdvenster. De stijlen zijn Systeem, Windows Basic, Windows Standard en Windows
-Classic. Opnieuw instellen wist de opgeslagen instellingen.
+In de voorkeuren (Ctrl+G) kiest u de taal, de werking van Escape en updatemeldingen. Kies het uiterlijk van het testdialoogvenster in het hoofdvenster. De stijlen zijn Systeem, Windows Basic, Windows Standard en Windows Classic. Opnieuw instellen wist de opgeslagen instellingen.
 
-Geef op de opdrachtregel de tekst op met /t, de titel met /c en het uitvoerbestand met /o. /s
-kiest Windows Basic. /T opent de test voor argumentanalyse.</value>
+Geef op de opdrachtregel de tekst op met /t, de titel met /c en het uitvoerbestand met /o. /s kiest Windows Basic. /T opent de test voor argumentanalyse.</value>
   </data>
   <data name="nl-NL.Resources.HelpSwitches" xml:space="preserve">
     <value>SCHAKELPARAMETERS</value>
@@ -20315,18 +20116,13 @@ kiest Windows Basic. /T opent de test voor argumentanalyse.</value>
     <value>Șir de ieșire:</value>
   </data>
   <data name="ro-RO.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 afișează dialogul configurat și indică butonul apăsat. F7 afișează codul C# corespunzător. În
-grupul meniului contextual, alegeți meniul nativ, ContextMenu sau ContextMenuStrip.
+    <value>F5 afișează dialogul configurat și indică butonul apăsat. F7 afișează codul C# corespunzător. În grupul meniului contextual, alegeți meniul nativ, ContextMenu sau ContextMenuStrip.
 
-Ctrl+E exportă o captură în format PNG, BMP, GIF, JPG, TIF sau WebP. În meniul Fișier,
-configurarea paginii stabilește hârtia, orientarea, imprimanta și marginile pentru
-previzualizare și imprimare (Ctrl+P).
+Ctrl+E exportă o captură în format PNG, BMP, GIF, JPG, TIF sau WebP. În meniul Fișier, configurarea paginii stabilește hârtia, orientarea, imprimanta și marginile pentru previzualizare și imprimare (Ctrl+P).
 
-În Preferințe (Ctrl+G) alegeți limba, acțiunea tastei Escape și notificările de actualizare. Alegeți aspectul dialogului în fereastra principală. Stilurile sunt Sistem, Windows Basic, Windows Standard și Windows
-Classic. Resetarea șterge setările salvate.
+În Preferințe (Ctrl+G) alegeți limba, acțiunea tastei Escape și notificările de actualizare. Alegeți aspectul dialogului în fereastra principală. Stilurile sunt Sistem, Windows Basic, Windows Standard și Windows Classic. Resetarea șterge setările salvate.
 
-În linia de comandă, /t specifică textul, /c titlul și /o fișierul de ieșire. /s alege Windows
-Basic. /T deschide testul de analiză a argumentelor.</value>
+În linia de comandă, /t specifică textul, /c titlul și /o fișierul de ieșire. /s alege Windows Basic. /T deschide testul de analiză a argumentelor.</value>
   </data>
   <data name="ro-RO.Resources.HelpSwitches" xml:space="preserve">
     <value>OPȚIUNI</value>
@@ -20350,19 +20146,13 @@ Basic. /T deschide testul de analiză a argumentelor.</value>
     <value>Συμβολοσειρά εξόδου:</value>
   </data>
   <data name="el-GR.Resources.HelpGuide" xml:space="preserve">
-    <value>Το F5 εμφανίζει τον ρυθμισμένο διάλογο και αναφέρει ποιο κουμπί πατήθηκε. Το F7 εμφανίζει τον
-αντίστοιχο κώδικα C#. Στην ομάδα του μενού περιβάλλοντος επιλέξτε το εγγενές μενού, ContextMenu
-ή ContextMenuStrip.
+    <value>Το F5 εμφανίζει τον ρυθμισμένο διάλογο και αναφέρει ποιο κουμπί πατήθηκε. Το F7 εμφανίζει τον αντίστοιχο κώδικα C#. Στην ομάδα του μενού περιβάλλοντος επιλέξτε το εγγενές μενού, ContextMenu ή ContextMenuStrip.
 
-Το Ctrl+E εξάγει στιγμιότυπο σε PNG, BMP, GIF, JPG, TIF ή WebP. Στο μενού Αρχείο, η διαμόρφωση
-σελίδας ορίζει χαρτί, προσανατολισμό, εκτυπωτή και περιθώρια για την προεπισκόπηση και την
-εκτύπωση (Ctrl+P).
+Το Ctrl+E εξάγει στιγμιότυπο σε PNG, BMP, GIF, JPG, TIF ή WebP. Στο μενού Αρχείο, η διαμόρφωση σελίδας ορίζει χαρτί, προσανατολισμό, εκτυπωτή και περιθώρια για την προεπισκόπηση και την εκτύπωση (Ctrl+P).
 
-Στις προτιμήσεις (Ctrl+G) επιλέξτε γλώσσα, ενέργεια του πλήκτρου Escape και ειδοποιήσεις ενημέρωσης. Επιλέξτε την εμφάνιση του διαλόγου στο κύριο παράθυρο. Τα στυλ είναι Σύστημα, Windows Basic, Windows Standard και Windows
-Classic. Η επαναφορά διαγράφει τις αποθηκευμένες ρυθμίσεις.
+Στις προτιμήσεις (Ctrl+G) επιλέξτε γλώσσα, ενέργεια του πλήκτρου Escape και ειδοποιήσεις ενημέρωσης. Επιλέξτε την εμφάνιση του διαλόγου στο κύριο παράθυρο. Τα στυλ είναι Σύστημα, Windows Basic, Windows Standard και Windows Classic. Η επαναφορά διαγράφει τις αποθηκευμένες ρυθμίσεις.
 
-Στη γραμμή εντολών, το /t ορίζει το κείμενο, το /c τον τίτλο και το /o το αρχείο εξόδου. Το /s
-επιλέγει Windows Basic. Το /T ανοίγει τη δοκιμή ανάλυσης ορισμάτων.</value>
+Στη γραμμή εντολών, το /t ορίζει το κείμενο, το /c τον τίτλο και το /o το αρχείο εξόδου. Το /s επιλέγει Windows Basic. Το /T ανοίγει τη δοκιμή ανάλυσης ορισμάτων.</value>
   </data>
   <data name="el-GR.Resources.HelpSwitches" xml:space="preserve">
     <value>ΕΠΙΛΟΓΕΣ</value>
@@ -20386,18 +20176,13 @@ Classic. Η επαναφορά διαγράφει τις αποθηκευμέν�
     <value>Izlazni niz:</value>
   </data>
   <data name="bs-Latn-BA.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 prikazuje podešeni dijalog i javlja koje je dugme pritisnuto. F7 prikazuje odgovarajući C#
-kôd. U grupi kontekstnog menija izaberite izvorni meni, ContextMenu ili ContextMenuStrip.
+    <value>F5 prikazuje podešeni dijalog i javlja koje je dugme pritisnuto. F7 prikazuje odgovarajući C# kôd. U grupi kontekstnog menija izaberite izvorni meni, ContextMenu ili ContextMenuStrip.
 
-Ctrl+E izvozi snimak ekrana u formatu PNG, BMP, GIF, JPG, TIF ili WebP. U meniju Datoteka
-postavke stranice određuju papir, orijentaciju, štampač i margine za pregled i štampanje
-(Ctrl+P).
+Ctrl+E izvozi snimak ekrana u formatu PNG, BMP, GIF, JPG, TIF ili WebP. U meniju Datoteka postavke stranice određuju papir, orijentaciju, štampač i margine za pregled i štampanje (Ctrl+P).
 
-U postavkama (Ctrl+G) izaberite jezik, radnju tipke Escape i obavijesti o ažuriranjima. Izgled dijaloga izaberite u glavnom prozoru. Dostupni su izgled sistema, Windows Basic, Windows Standard i Windows Classic.
-Resetovanje briše sačuvane postavke.
+U postavkama (Ctrl+G) izaberite jezik, radnju tipke Escape i obavijesti o ažuriranjima. Izgled dijaloga izaberite u glavnom prozoru. Dostupni su izgled sistema, Windows Basic, Windows Standard i Windows Classic. Resetovanje briše sačuvane postavke.
 
-U komandnoj liniji /t određuje tekst, /c naslov i /o izlaznu datoteku. /s bira Windows Basic. /T
-otvara test analize argumenata.</value>
+U komandnoj liniji /t određuje tekst, /c naslov i /o izlaznu datoteku. /s bira Windows Basic. /T otvara test analize argumenata.</value>
   </data>
   <data name="bs-Latn-BA.Resources.HelpSwitches" xml:space="preserve">
     <value>OPCIJE</value>
@@ -20421,17 +20206,13 @@ otvara test analize argumenata.</value>
     <value>Izlazni niz:</value>
   </data>
   <data name="hr-HR.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 prikazuje postavljeni dijalog i javlja koji je gumb pritisnut. F7 prikazuje odgovarajući C#
-kôd. U grupi kontekstnog izbornika odaberite izvorni izbornik, ContextMenu ili ContextMenuStrip.
+    <value>F5 prikazuje postavljeni dijalog i javlja koji je gumb pritisnut. F7 prikazuje odgovarajući C# kôd. U grupi kontekstnog izbornika odaberite izvorni izbornik, ContextMenu ili ContextMenuStrip.
 
-Ctrl+E izvozi snimku zaslona u formatu PNG, BMP, GIF, JPG, TIF ili WebP. U izborniku Datoteka
-postavke stranice određuju papir, usmjerenje, pisač i margine za pretpregled i ispis (Ctrl+P).
+Ctrl+E izvozi snimku zaslona u formatu PNG, BMP, GIF, JPG, TIF ili WebP. U izborniku Datoteka postavke stranice određuju papir, usmjerenje, pisač i margine za pretpregled i ispis (Ctrl+P).
 
-U postavkama (Ctrl+G) odaberite jezik, radnju tipke Escape i obavijesti o ažuriranjima. Izgled dijaloga odaberite u glavnom prozoru. Dostupni su izgled sustava, Windows Basic, Windows Standard i
-Windows Classic. Ponovno postavljanje briše spremljene postavke.
+U postavkama (Ctrl+G) odaberite jezik, radnju tipke Escape i obavijesti o ažuriranjima. Izgled dijaloga odaberite u glavnom prozoru. Dostupni su izgled sustava, Windows Basic, Windows Standard i Windows Classic. Ponovno postavljanje briše spremljene postavke.
 
-U naredbenom retku /t određuje tekst, /c naslov i /o izlaznu datoteku. /s odabire Windows Basic.
-/T otvara test raščlambe argumenata.</value>
+U naredbenom retku /t određuje tekst, /c naslov i /o izlaznu datoteku. /s odabire Windows Basic. /T otvara test raščlambe argumenata.</value>
   </data>
   <data name="hr-HR.Resources.HelpSwitches" xml:space="preserve">
     <value>MOGUĆNOSTI</value>
@@ -20455,19 +20236,13 @@ U naredbenom retku /t određuje tekst, /c naslov i /o izlaznu datoteku. /s odabi
     <value>Izhodni niz:</value>
   </data>
   <data name="sl-SI.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 prikaže nastavljeno pogovorno okno in sporoči, kateri gumb je bil pritisnjen. F7 prikaže
-ustrezno kodo C#. V skupini priročnega menija izberite izvorni meni, ContextMenu ali
-ContextMenuStrip.
+    <value>F5 prikaže nastavljeno pogovorno okno in sporoči, kateri gumb je bil pritisnjen. F7 prikaže ustrezno kodo C#. V skupini priročnega menija izberite izvorni meni, ContextMenu ali ContextMenuStrip.
 
-Ctrl+E izvozi posnetek zaslona v obliki PNG, BMP, GIF, JPG, TIF ali WebP. V meniju Datoteka
-nastavitev strani določa papir, usmerjenost, tiskalnik in robove za predogled in tiskanje
-(Ctrl+P).
+Ctrl+E izvozi posnetek zaslona v obliki PNG, BMP, GIF, JPG, TIF ali WebP. V meniju Datoteka nastavitev strani določa papir, usmerjenost, tiskalnik in robove za predogled in tiskanje (Ctrl+P).
 
-V nastavitvah (Ctrl+G) izberite jezik, dejanje tipke Escape in obvestila o posodobitvah. Videz pogovornega okna izberite v glavnem oknu. Na voljo so sistemski videz, Windows Basic, Windows Standard
-in Windows Classic. Ponastavitev izbriše shranjene nastavitve.
+V nastavitvah (Ctrl+G) izberite jezik, dejanje tipke Escape in obvestila o posodobitvah. Videz pogovornega okna izberite v glavnem oknu. Na voljo so sistemski videz, Windows Basic, Windows Standard in Windows Classic. Ponastavitev izbriše shranjene nastavitve.
 
-V ukazni vrstici /t določa besedilo, /c naslov in /o izhodno datoteko. /s izbere Windows Basic.
-/T odpre preskus razčlenjevanja argumentov.</value>
+V ukazni vrstici /t določa besedilo, /c naslov in /o izhodno datoteko. /s izbere Windows Basic. /T odpre preskus razčlenjevanja argumentov.</value>
   </data>
   <data name="sl-SI.Resources.HelpSwitches" xml:space="preserve">
     <value>STIKALA</value>
@@ -20491,18 +20266,13 @@ V ukazni vrstici /t določa besedilo, /c naslov in /o izhodno datoteko. /s izber
     <value>Izlazni niz:</value>
   </data>
   <data name="sr-Latn-ME.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 prikazuje podešeni dijalog i javlja koje je dugme pritisnuto. F7 prikazuje odgovarajući C#
-kôd. U grupi kontekstnog menija izaberite izvorni meni, ContextMenu ili ContextMenuStrip.
+    <value>F5 prikazuje podešeni dijalog i javlja koje je dugme pritisnuto. F7 prikazuje odgovarajući C# kôd. U grupi kontekstnog menija izaberite izvorni meni, ContextMenu ili ContextMenuStrip.
 
-Ctrl+E izvozi snimak ekrana u formatu PNG, BMP, GIF, JPG, TIF ili WebP. U meniju Datoteka
-podešavanje stranice određuje papir, orijentaciju, štampač i margine za pregled i štampanje
-(Ctrl+P).
+Ctrl+E izvozi snimak ekrana u formatu PNG, BMP, GIF, JPG, TIF ili WebP. U meniju Datoteka podešavanje stranice određuje papir, orijentaciju, štampač i margine za pregled i štampanje (Ctrl+P).
 
-U podešavanjima (Ctrl+G) izaberite jezik, radnju tastera Escape i obavještenja o ažuriranjima. Izgled dijaloga izaberite u glavnom prozoru. Dostupni su izgled sistema, Windows Basic, Windows Standard i Windows
-Classic. Resetovanje briše sačuvana podešavanja.
+U podešavanjima (Ctrl+G) izaberite jezik, radnju tastera Escape i obavještenja o ažuriranjima. Izgled dijaloga izaberite u glavnom prozoru. Dostupni su izgled sistema, Windows Basic, Windows Standard i Windows Classic. Resetovanje briše sačuvana podešavanja.
 
-U komandnoj liniji /t određuje tekst, /c naslov i /o izlaznu datoteku. /s bira Windows Basic. /T
-otvara test raščlanjivanja argumenata.</value>
+U komandnoj liniji /t određuje tekst, /c naslov i /o izlaznu datoteku. /s bira Windows Basic. /T otvara test raščlanjivanja argumenata.</value>
   </data>
   <data name="sr-Latn-ME.Resources.HelpSwitches" xml:space="preserve">
     <value>OPCIJE</value>
@@ -20526,17 +20296,13 @@ otvara test raščlanjivanja argumenata.</value>
     <value>Выхадны радок:</value>
   </data>
   <data name="be-BY.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 паказвае наладжаны дыялог і паведамляе, якая кнопка была націснутая. F7 паказвае адпаведны
-код C#. У групе кантэкстнага меню выберыце сістэмнае меню, ContextMenu або ContextMenuStrip.
+    <value>F5 паказвае наладжаны дыялог і паведамляе, якая кнопка была націснутая. F7 паказвае адпаведны код C#. У групе кантэкстнага меню выберыце сістэмнае меню, ContextMenu або ContextMenuStrip.
 
-Ctrl+E экспартуе здымак экрана ў фармаце PNG, BMP, GIF, JPG, TIF або WebP. У меню «Файл»
-параметры старонкі задаюць паперу, арыентацыю, прынтар і палі для прагляду і друку (Ctrl+P).
+Ctrl+E экспартуе здымак экрана ў фармаце PNG, BMP, GIF, JPG, TIF або WebP. У меню «Файл» параметры старонкі задаюць паперу, арыентацыю, прынтар і палі для прагляду і друку (Ctrl+P).
 
-У наладах (Ctrl+G) выберыце мову, дзеянне клавішы Escape і апавяшчэнні аб абнаўленнях. Выгляд дыялогу выберыце ў галоўным акне. Даступныя сістэмны выгляд, Windows Basic, Windows Standard і Windows Classic.
-Скід выдаляе захаваныя налады.
+У наладах (Ctrl+G) выберыце мову, дзеянне клавішы Escape і апавяшчэнні аб абнаўленнях. Выгляд дыялогу выберыце ў галоўным акне. Даступныя сістэмны выгляд, Windows Basic, Windows Standard і Windows Classic. Скід выдаляе захаваныя налады.
 
-У камандным радку /t задае тэкст, /c загаловак, а /o — выхадны файл. /s выбірае Windows Basic.
-/T адкрывае тэст разбору аргументаў.</value>
+У камандным радку /t задае тэкст, /c загаловак, а /o — выхадны файл. /s выбірае Windows Basic. /T адкрывае тэст разбору аргументаў.</value>
   </data>
   <data name="be-BY.Resources.HelpSwitches" xml:space="preserve">
     <value>КЛЮЧЫ</value>
@@ -20560,18 +20326,13 @@ Ctrl+E экспартуе здымак экрана ў фармаце PNG, BMP, 
     <value>Изходен низ:</value>
   </data>
   <data name="bg-BG.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 показва настроения диалог и съобщава кой бутон е натиснат. F7 показва съответния C# код. В
-групата за контекстно меню изберете системното меню, ContextMenu или ContextMenuStrip.
+    <value>F5 показва настроения диалог и съобщава кой бутон е натиснат. F7 показва съответния C# код. В групата за контекстно меню изберете системното меню, ContextMenu или ContextMenuStrip.
 
-Ctrl+E експортира снимка на екрана като PNG, BMP, GIF, JPG, TIF или WebP. В менюто „Файл“
-настройките на страницата определят хартията, ориентацията, принтера и полетата за преглед и
-печат (Ctrl+P).
+Ctrl+E експортира снимка на екрана като PNG, BMP, GIF, JPG, TIF или WebP. В менюто „Файл“ настройките на страницата определят хартията, ориентацията, принтера и полетата за преглед и печат (Ctrl+P).
 
-В предпочитанията (Ctrl+G) изберете език, действие на клавиша Escape и известия за актуализации. Изгледът на диалога се избира в главния прозорец. Достъпните стилове са системен, Windows Basic, Windows Standard и
-Windows Classic. Нулирането изтрива записаните настройки.
+В предпочитанията (Ctrl+G) изберете език, действие на клавиша Escape и известия за актуализации. Изгледът на диалога се избира в главния прозорец. Достъпните стилове са системен, Windows Basic, Windows Standard и Windows Classic. Нулирането изтрива записаните настройки.
 
-В командния ред /t задава текста, /c заглавието, а /o изходния файл. /s избира Windows Basic. /T
-отваря теста за анализ на аргументи.</value>
+В командния ред /t задава текста, /c заглавието, а /o изходния файл. /s избира Windows Basic. /T отваря теста за анализ на аргументи.</value>
   </data>
   <data name="bg-BG.Resources.HelpSwitches" xml:space="preserve">
     <value>ПРЕВКЛЮЧВАТЕЛИ</value>
@@ -20595,19 +20356,13 @@ Windows Classic. Нулирането изтрива записаните нас
     <value>Излезна низа:</value>
   </data>
   <data name="mk-MK.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 го прикажува поставениот дијалог и покажува кое копче е притиснато. F7 го прикажува
-соодветниот C# код. Во групата за контекстно мени изберете системско мени, ContextMenu или
-ContextMenuStrip.
+    <value>F5 го прикажува поставениот дијалог и покажува кое копче е притиснато. F7 го прикажува соодветниот C# код. Во групата за контекстно мени изберете системско мени, ContextMenu или ContextMenuStrip.
 
-Ctrl+E извезува слика од екранот како PNG, BMP, GIF, JPG, TIF или WebP. Во менито „Датотека“,
-поставувањето страница ги одредува хартијата, ориентацијата, печатачот и маргините за преглед и
-печатење (Ctrl+P).
+Ctrl+E извезува слика од екранот како PNG, BMP, GIF, JPG, TIF или WebP. Во менито „Датотека“, поставувањето страница ги одредува хартијата, ориентацијата, печатачот и маргините за преглед и печатење (Ctrl+P).
 
-Во поставките (Ctrl+G) изберете јазик, дејство на копчето Escape и известувања за ажурирања. Изгледот на дијалогот изберете го во главниот прозорец. Достапни се системски изглед, Windows Basic, Windows Standard и
-Windows Classic. Ресетирањето ги брише зачуваните поставки.
+Во поставките (Ctrl+G) изберете јазик, дејство на копчето Escape и известувања за ажурирања. Изгледот на дијалогот изберете го во главниот прозорец. Достапни се системски изглед, Windows Basic, Windows Standard и Windows Classic. Ресетирањето ги брише зачуваните поставки.
 
-Во командната линија /t го задава текстот, /c насловот, а /o излезната датотека. /s избира
-Windows Basic. /T го отвора тестот за анализа на аргументи.</value>
+Во командната линија /t го задава текстот, /c насловот, а /o излезната датотека. /s избира Windows Basic. /T го отвора тестот за анализа на аргументи.</value>
   </data>
   <data name="mk-MK.Resources.HelpSwitches" xml:space="preserve">
     <value>ПРЕКИНУВАЧИ</value>
@@ -20631,18 +20386,13 @@ Windows Basic. /T го отвора тестот за анализа на арг
     <value>Излазни низ:</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 приказује подешени дијалог и јавља које је дугме притиснуто. F7 приказује одговарајући C#
-кôд. У групи контекстног менија изаберите изворни мени, ContextMenu или ContextMenuStrip.
+    <value>F5 приказује подешени дијалог и јавља које је дугме притиснуто. F7 приказује одговарајући C# кôд. У групи контекстног менија изаберите изворни мени, ContextMenu или ContextMenuStrip.
 
-Ctrl+E извози снимак екрана у формату PNG, BMP, GIF, JPG, TIF или WebP. У менију „Датотека“
-подешавање странице одређује папир, оријентацију, штампач и маргине за преглед и штампање
-(Ctrl+P).
+Ctrl+E извози снимак екрана у формату PNG, BMP, GIF, JPG, TIF или WebP. У менију „Датотека“ подешавање странице одређује папир, оријентацију, штампач и маргине за преглед и штампање (Ctrl+P).
 
-У подешавањима (Ctrl+G) изаберите језик, радњу тастера Escape и обавештења о ажурирањима. Изглед дијалога изаберите у главном прозору. Доступни су изглед система, Windows Basic, Windows Standard и Windows
-Classic. Ресетовање брише сачувана подешавања.
+У подешавањима (Ctrl+G) изаберите језик, радњу тастера Escape и обавештења о ажурирањима. Изглед дијалога изаберите у главном прозору. Доступни су изглед система, Windows Basic, Windows Standard и Windows Classic. Ресетовање брише сачувана подешавања.
 
-У командној линији /t одређује текст, /c наслов и /o излазну датотеку. /s бира Windows Basic. /T
-отвара тест рашчлањивања аргумената.</value>
+У командној линији /t одређује текст, /c наслов и /o излазну датотеку. /s бира Windows Basic. /T отвара тест рашчлањивања аргумената.</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.HelpSwitches" xml:space="preserve">
     <value>ОПЦИЈЕ</value>
@@ -20666,18 +20416,13 @@ Classic. Ресетовање брише сачувана подешавања.
     <value>Вихідний рядок:</value>
   </data>
   <data name="uk-UA.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 показує налаштований діалог, а потім повідомляє, яку кнопку натиснуто. F7 показує відповідний
-код C#. У групі контекстного меню виберіть системне меню, ContextMenu або ContextMenuStrip.
+    <value>F5 показує налаштований діалог, а потім повідомляє, яку кнопку натиснуто. F7 показує відповідний код C#. У групі контекстного меню виберіть системне меню, ContextMenu або ContextMenuStrip.
 
-Ctrl+E експортує знімок екрана у форматі PNG, BMP, GIF, JPG, TIF або WebP. У меню «Файл»
-параметри сторінки визначають папір, орієнтацію, принтер і поля для попереднього перегляду й
-друку (Ctrl+P).
+Ctrl+E експортує знімок екрана у форматі PNG, BMP, GIF, JPG, TIF або WebP. У меню «Файл» параметри сторінки визначають папір, орієнтацію, принтер і поля для попереднього перегляду й друку (Ctrl+P).
 
-У налаштуваннях (Ctrl+G) виберіть мову, дію клавіші Escape та сповіщення про оновлення. Вигляд діалогу виберіть у головному вікні. Доступні системний вигляд, Windows Basic, Windows Standard і Windows
-Classic. Скидання видаляє збережені налаштування.
+У налаштуваннях (Ctrl+G) виберіть мову, дію клавіші Escape та сповіщення про оновлення. Вигляд діалогу виберіть у головному вікні. Доступні системний вигляд, Windows Basic, Windows Standard і Windows Classic. Скидання видаляє збережені налаштування.
 
-У командному рядку /t задає текст, /c — заголовок, а /o — вихідний файл. /s вибирає Windows
-Basic. /T відкриває перевірку розбору аргументів.</value>
+У командному рядку /t задає текст, /c — заголовок, а /o — вихідний файл. /s вибирає Windows Basic. /T відкриває перевірку розбору аргументів.</value>
   </data>
   <data name="uk-UA.Resources.HelpSwitches" xml:space="preserve">
     <value>КЛЮЧІ</value>
@@ -20701,19 +20446,13 @@ Basic. /T відкриває перевірку розбору аргумент�
     <value>Выходная строка:</value>
   </data>
   <data name="ru-RU.Resources.HelpGuide" xml:space="preserve">
-    <value>F5 показывает настроенное диалоговое окно, а затем сообщает, какая кнопка нажата. F7 показывает
-соответствующий код C#. В группе контекстного меню выберите системное меню, ContextMenu или
-ContextMenuStrip.
+    <value>F5 показывает настроенное диалоговое окно, а затем сообщает, какая кнопка нажата. F7 показывает соответствующий код C#. В группе контекстного меню выберите системное меню, ContextMenu или ContextMenuStrip.
 
-Ctrl+E экспортирует снимок экрана в формате PNG, BMP, GIF, JPG, TIF или WebP. В меню «Файл»
-параметры страницы определяют бумагу, ориентацию, принтер и поля для предварительного просмотра
-и печати (Ctrl+P).
+Ctrl+E экспортирует снимок экрана в формате PNG, BMP, GIF, JPG, TIF или WebP. В меню «Файл» параметры страницы определяют бумагу, ориентацию, принтер и поля для предварительного просмотра и печати (Ctrl+P).
 
-В настройках (Ctrl+G) выберите язык, действие клавиши Escape и уведомления об обновлениях. Внешний вид диалогового окна выберите в главном окне. Доступны системный вид, Windows Basic, Windows
-Standard и Windows Classic. Сброс удаляет сохранённые настройки.
+В настройках (Ctrl+G) выберите язык, действие клавиши Escape и уведомления об обновлениях. Внешний вид диалогового окна выберите в главном окне. Доступны системный вид, Windows Basic, Windows Standard и Windows Classic. Сброс удаляет сохранённые настройки.
 
-В командной строке /t задаёт текст, /c — заголовок, а /o — выходной файл. /s выбирает Windows
-Basic. /T открывает проверку разбора аргументов.</value>
+В командной строке /t задаёт текст, /c — заголовок, а /o — выходной файл. /s выбирает Windows Basic. /T открывает проверку разбора аргументов.</value>
   </data>
   <data name="ru-RU.Resources.HelpSwitches" xml:space="preserve">
     <value>КЛЮЧИ</value>
@@ -21475,10 +21214,10 @@ Basic. /T открывает проверку разбора аргументо�
     <value>Н&amp;айти предыдущее</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test příkazové řádky…</value>
+    <value>&amp;Test příkazového řádku…</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCommandLineHelp" xml:space="preserve">
-    <value>Nápověda k &amp;příkazové řádce</value>
+    <value>Nápověda k &amp;příkazovému řádku</value>
   </data>
   <data name="cs-CZ.ArgumentParserForm.buttonApply.Text" xml:space="preserve">
     <value>Použít &amp;parametry</value>

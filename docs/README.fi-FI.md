@@ -19,11 +19,10 @@ Client Profile ja .NET Framework 4.8. `MessageForm.Net48` on oletusprojekti ja s
 lähdetiedostot. Muut kohteet viittaavat samoihin tiedostoihin MSBuildin kautta; tiedostojärjestelmän linkkejä
 ei käytetä.
 
-Avaa `MessageForm.sln` Visual Studio 2026:ssa. Koosta asetuksilla `Configuration=Release` ja `Platform=x86`.
-Projektit käyttävät C# 7.3:a ja perinteistä MSBuild-muotoa. Asenna tarvittavat .NET Framework
--viitekokoonpanot; NuGet toimittaa .NET Framework 4.0 -kohteen viitekokoonpanopaketin. Kunkin projektin tulos
-on kansiossa `bin/Release`. Resurssit käsitellään paikallisen koostevälimuistin kautta, joten ratkaisun voi
-koostaa myös verkkojaosta.
+Avaa `MessageForm.sln` Visual Studio 2015:ssa. Koosta asetuksilla `Configuration=Release` ja
+`Platform=x86`. Projektit käyttävät C# 6:ta ja perinteistä MSBuild-muotoa. Asenna tarvittavat .NET
+Framework -viitekokoonpanot. Kunkin projektin tulos on kansiossa `bin/Release`. Resurssit käsitellään
+paikallisen koostevälimuistin kautta, joten ratkaisun voi koostaa myös verkkojaosta.
 
 Sovellus jaetaan yhtenä `MessageForm.exe`-tiedostona. Käännökset, kuvakkeet ja x86-WebP-kirjasto on upotettu
 suoritettavaan tiedostoon. Kielikansioita tai resurssien satelliitti-DLL-tiedostoja ei tarvita. WebP puretaan

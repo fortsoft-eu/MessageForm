@@ -18,11 +18,10 @@ Løsningen inneholder fire x86-mål: .NET Framework 2.0, .NET Framework 3.5 Clie
 Client Profile og .NET Framework 4.8. `MessageForm.Net48` er standardprosjektet og inneholder de felles
 kildefilene. De andre målene refererer til de samme filene gjennom MSBuild; det brukes ingen filsystemlenker.
 
-Åpne `MessageForm.sln` i Visual Studio 2026. Bygg med `Configuration=Release` og `Platform=x86`. Prosjektene
-bruker C# 7.3 og det klassiske MSBuild-formatet. Installer de nødvendige .NET Framework-referansesamlingene;
-NuGet leverer pakken med referansesamlinger for målet .NET Framework 4.0. Resultatet fra hvert prosjekt ligger
-i `bin/Release`. Ressurser behandles gjennom en lokal byggbuffer, slik at løsningen også kan bygges fra en
-nettverksressurs.
+Åpne `MessageForm.sln` i Visual Studio 2015. Bygg med `Configuration=Release` og `Platform=x86`.
+Prosjektene bruker C# 6 og det klassiske MSBuild-formatet. Installer de nødvendige .NET
+Framework-referansesamlingene. Resultatet fra hvert prosjekt ligger i `bin/Release`. Ressurser behandles
+gjennom en lokal byggbuffer, slik at løsningen også kan bygges fra en nettverksressurs.
 
 Programmet distribueres som én `MessageForm.exe`. Oversettelser, ikoner og x86-WebP-biblioteket er innebygd i
 den kjørbare filen. Språkmapper og satellitt-DLL-er med ressurser er ikke nødvendige. WebP pakkes bare ut når

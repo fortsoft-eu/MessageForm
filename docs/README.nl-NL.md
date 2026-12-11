@@ -19,11 +19,10 @@ Client Profile en .NET Framework 4.8. `MessageForm.Net48` is het standaardprojec
 bronbestanden. De andere doelen verwijzen via MSBuild naar dezelfde bestanden; er worden geen
 bestandssysteemkoppelingen gebruikt.
 
-Open `MessageForm.sln` in Visual Studio 2026. Bouw met `Configuration=Release` en `Platform=x86`. De projecten
-gebruiken C# 7.3 en de klassieke MSBuild-indeling. Installeer de benodigde .NET
-Framework-referentieassembly's; NuGet levert het referentieassemblypakket voor het .NET Framework 4.0-doel. De
-uitvoer van ieder project staat in `bin/Release`. Resources worden via een lokale bouwcache verwerkt, zodat de
-oplossing ook vanaf een netwerkshare kan worden gebouwd.
+Open `MessageForm.sln` in Visual Studio 2015. Bouw met `Configuration=Release` en `Platform=x86`. De
+projecten gebruiken C# 6 en de klassieke MSBuild-indeling. Installeer de benodigde .NET
+Framework-referentieassembly's. De uitvoer van ieder project staat in `bin/Release`. Resources worden via
+een lokale bouwcache verwerkt, zodat de oplossing ook vanaf een netwerkshare kan worden gebouwd.
 
 De toepassing wordt verspreid als één `MessageForm.exe`. Vertalingen, pictogrammen en de x86-WebP-bibliotheek
 zijn in het uitvoerbare bestand opgenomen. Taalmappen en satelliet-DLL's met resources zijn niet nodig. WebP

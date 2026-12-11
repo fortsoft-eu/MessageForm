@@ -18,11 +18,10 @@ four x86 targets: .NET Framework 2.0, .NET Framework 3.5 Client Profile, .NET Fr
 and .NET Framework 4.8. `MessageForm.Net48` is the default project and holds the shared sources. The other
 targets reference the same source files through MSBuild; no filesystem links are used.
 
-Open `MessageForm.sln` in Visual Studio 2026. Build with `Configuration=Release` and `Platform=x86`. The
-projects use C# 7.3 and the classic MSBuild format. Install the required .NET Framework targeting assemblies;
-NuGet provides the reference-assembly package for the .NET Framework 4.0 target. Each project's output is in
-`bin/Release`. Resource files are processed through a local build cache, so the solution can also be built
-from a network share.
+Open `MessageForm.sln` in Visual Studio 2015. Build with `Configuration=Release` and `Platform=x86`. The
+projects use C# 6 and the classic MSBuild format. Install the required .NET Framework targeting
+assemblies. Each project's output is in `bin/Release`. Resource files are processed through a local build
+cache, so the solution can also be built from a network share.
 
 The application is distributed as a single `MessageForm.exe`. Translations, icons, and the x86 WebP library
 are embedded in the executable. No culture folders or satellite resource DLLs are required. WebP is extracted

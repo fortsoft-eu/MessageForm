@@ -19,11 +19,10 @@ obsahuje štyri cieľové zostavenia x86: .NET Framework 2.0, .NET Framework 3.5
 zdrojové súbory. Ostatné zostavenia odkazujú na rovnaké súbory prostredníctvom MSBuild; nepoužívajú sa
 prepojenia súborového systému.
 
-Otvorte `MessageForm.sln` vo Visual Studiu 2026. Zostavujte s nastaveniami `Configuration=Release` a
-`Platform=x86`. Projekty používajú C# 7.3 a klasický formát MSBuild. Nainštalujte potrebné referenčné zostavy
-.NET Framework; pre cieľ .NET Framework 4.0 ich poskytuje balík NuGet. Výstup každého projektu je v priečinku
-`bin/Release`. Prostriedky sa spracúvajú v miestnej vyrovnávacej pamäti zostavenia, takže riešenie možno
-zostaviť aj zo sieťového zdieľania.
+Otvorte `MessageForm.sln` vo Visual Studiu 2015. Zostavujte s nastaveniami `Configuration=Release` a
+`Platform=x86`. Projekty používajú C# 6 a klasický formát MSBuild. Nainštalujte potrebné referenčné
+zostavy .NET Framework. Výstup každého projektu je v priečinku `bin/Release`. Prostriedky sa spracúvajú v
+miestnej vyrovnávacej pamäti zostavenia, takže riešenie možno zostaviť aj zo sieťového zdieľania.
 
 Aplikácia sa distribuuje ako jediný súbor `MessageForm.exe`. Preklady, ikony a knižnica WebP pre x86 sú
 vložené priamo do spustiteľného súboru. Jazykové podpriečinky ani satelitné knižnice prostriedkov DLL nie sú

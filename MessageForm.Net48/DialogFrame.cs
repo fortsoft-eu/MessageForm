@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using System;
@@ -240,6 +240,10 @@ namespace MessageForm {
         /// </summary>
         private delegate void WindowCapture(IntPtr window);
 
+        internal delegate Form FormFactory();
+
+        private delegate Bitmap ImageRenderer();
+
         /// <summary>
         /// Receives CBT notifications for window creation, activation, and keyboard focus.
         /// </summary>
@@ -323,7 +327,7 @@ namespace MessageForm {
         /// <summary>
         /// Selects button-text alignment, ellipsis, and mnemonic processing.
         /// </summary>
-        private const int DrawButtonText = 0x8025, DT_NOPREFIX = 0x0800;
+        private const int DrawButtonText = 0x8025, DT_HIDEPREFIX = 0x00100000;
 
         /// <summary>
         /// Identifies requests for dialog and static-control colors.
@@ -398,12 +402,12 @@ namespace MessageForm {
         /// <summary>
         /// Selects frame, client-area, and child-window rendering for WM_PRINT.
         /// </summary>
-        private const int PRF_NONCLIENT = 0x0002, PRF_CLIENT = 0x0004, PRF_CHILDREN = 0x0010;
+        private const int PRF_NONCLIENT = 0x0002, PrintWindowRegions = 0x001E;
 
         /// <summary>
-        /// Selects print-background erasing and the standard native OK result.
+        /// Selects the standard native OK result.
         /// </summary>
-        private const int PRF_ERASEBKGND = 0x0008, IDOK = 1;
+        private const int IDOK = 1;
 
         /// <summary>
         /// Defines the desktop access required to create and capture the isolated preview.
@@ -415,11 +419,15 @@ namespace MessageForm {
         /// </summary>
         private const int DWMWA_NCRENDERING_POLICY = 2, DWMNCRP_DISABLED = 1;
 
+        private const int DWMWA_EXTENDED_FRAME_BOUNDS = 9;
+
         /// <summary>
         /// Selects frame recalculation without moving, reordering, or activating the window.
         /// </summary>
-        private const int SWP_NOMOVE = 0x0002, SWP_NOZORDER = 0x0004, SWP_NOACTIVATE = 0x0010,
-            SWP_FRAMECHANGED = 0x0020;
+        private const int SWP_NOSIZE = 0x0001, SWP_NOMOVE = 0x0002, SWP_NOZORDER = 0x0004,
+            SWP_NOACTIVATE = 0x0010, SWP_FRAMECHANGED = 0x0020, SWP_SHOWWINDOW = 0x0040;
+
+        private const int PW_RENDERFULLCONTENT = 0x0002, RedrawCapture = 0x0585;
 
         /// <summary>
         /// Requests invalidation of the nonclient frame.
@@ -513,6 +521,29 @@ namespace MessageForm {
         [DllImport("dwmapi.dll", ExactSpelling = true)]
         private static extern int DwmSetWindowAttribute(IntPtr window, int attribute, ref int value,
             int size);
+
+        [DllImport("dwmapi.dll", ExactSpelling = true)]
+        private static extern int DwmFlush();
+
+        [DllImport("dwmapi.dll", ExactSpelling = true)]
+        private static extern int DwmGetWindowAttribute(IntPtr window, int attribute,
+            out NativeRectangle value, int size);
+
+        [DllImport("user32.dll", ExactSpelling = true)]
+        private static extern bool PhysicalToLogicalPoint(IntPtr window, ref Point point);
+
+        [DllImport("user32.dll", ExactSpelling = true)]
+        private static extern bool PhysicalToLogicalPointForPerMonitorDPI(IntPtr window, ref Point point);
+
+        [DllImport("user32.dll", ExactSpelling = true)]
+        private static extern bool PrintWindow(IntPtr window, IntPtr context, int flags);
+
+        [DllImport("user32.dll", ExactSpelling = true)]
+        private static extern bool SetForegroundWindow(IntPtr window);
+
+        [DllImport("gdi32.dll", ExactSpelling = true, SetLastError = true)]
+        private static extern bool BitBlt(IntPtr target, int x, int y, int width, int height,
+            IntPtr source, int sourceX, int sourceY, int operation);
 
         /// <summary>
         /// Reads the outer window rectangle in screen coordinates.
@@ -793,9 +824,50 @@ namespace MessageForm {
         }
 
         /// <summary>
-        /// Renders the complete preview into memory without showing a screen window.
+        /// Captures the configured dialog, keeping composited rendering on an isolated desktop.
         /// </summary>
-        internal static Bitmap Render(Form form, int defaultButton) {
+        internal static Bitmap Render(FormFactory createForm, int defaultButton, Mode appearance) {
+            if (appearance == Mode.WindowsBasic) {
+                return RenderActiveForm(createForm, defaultButton, appearance);
+            }
+            return RenderOnDesktop(new ImageRenderer(() => {
+                using (Form form = createForm()) {
+                    int style = GetWindowLong(form.Handle, GWL_EXSTYLE);
+                    SetWindowLong(form.Handle, GWL_EXSTYLE, style | WS_EX_NOACTIVATE);
+                    form.Show();
+                    return RenderForm(form, defaultButton, appearance);
+                }
+            }));
+        }
+
+        private static Bitmap RenderActiveForm(FormFactory createForm, int defaultButton, Mode appearance) {
+            Bitmap image = null;
+            Exception error = null;
+            using (Form form = createForm())
+            using (System.Windows.Forms.Timer timer = new System.Windows.Forms.Timer { Interval = 1 }) {
+                timer.Tick += new EventHandler((sender, e) => {
+                    timer.Stop();
+                    try {
+                        image = RenderForm(form, defaultButton, appearance);
+                    } catch (Exception exception) {
+                        error = exception;
+                    } finally {
+                        form.Close();
+                    }
+                });
+                form.Shown += new EventHandler((sender, e) => timer.Start());
+                form.ShowDialog();
+            }
+            if (error != null) {
+                throw new InvalidOperationException("Could not capture the active message dialog.", error);
+            }
+            if (image == null) {
+                throw new InvalidOperationException("The active message dialog produced no image.");
+            }
+            return image;
+        }
+
+        private static Bitmap RenderForm(Form form, int defaultButton, Mode appearance) {
             PrepareRenderControls(form);
             List<Button> actions = new List<Button>();
             foreach (Control control in form.Controls) {
@@ -811,18 +883,11 @@ namespace MessageForm {
                 }
                 form.AcceptButton = actions[index];
             }
-            Bitmap image = new Bitmap(form.Width, form.Height, PixelFormat.Format32bppArgb);
-            try {
-                form.DrawToBitmap(image, new Rectangle(Point.Empty, image.Size));
-                return image;
-            } catch {
-                image.Dispose();
-                throw;
-            }
+            return CaptureWindow(form.Handle, appearance);
         }
 
         /// <summary>
-        /// Creates the native child windows required by DrawToBitmap before the dialog is shown.
+        /// Creates the native child windows before capturing the dialog.
         /// </summary>
         private static void PrepareRenderControls(Control control) {
             if (control.Handle == IntPtr.Zero) {
@@ -835,10 +900,27 @@ namespace MessageForm {
         }
 
         /// <summary>
-        /// Captures a genuine native message box on a desktop that never becomes the input desktop.
+        /// Captures a genuine native message box with the selected active frame.
         /// </summary>
         internal static Bitmap RenderMessageBox(string text, string caption, MessageBoxButtons buttons,
                 MessageBoxIcon icon, MessageBoxDefaultButton defaultButton, Mode appearance) {
+            ImageRenderer render = new ImageRenderer(() => {
+                Bitmap image = null;
+                try {
+                    ShowMessageBox(null, text, caption, buttons, icon, defaultButton, appearance,
+                        new WindowCapture(window => image = CaptureWindow(window, appearance)));
+                    return image;
+                } catch {
+                    if (image != null) {
+                        image.Dispose();
+                    }
+                    throw;
+                }
+            });
+            return appearance == Mode.WindowsBasic ? render() : RenderOnDesktop(render);
+        }
+
+        private static Bitmap RenderOnDesktop(ImageRenderer render) {
             Bitmap image = null;
             Exception error = null;
             IntPtr desktop = IntPtr.Zero;
@@ -853,13 +935,12 @@ namespace MessageForm {
                     if (!SetThreadDesktop(desktop)) {
                         throw new Win32Exception(Marshal.GetLastWin32Error());
                     }
-                    ShowMessageBox(null, text, caption, buttons, icon, defaultButton, appearance,
-                        new WindowCapture(window => image = CaptureWindow(window)));
+                    image = render();
                 } catch (Exception exception) {
                     error = exception;
                 }
             }));
-            worker.SetApartmentState(ApartmentState.STA);
+            worker.SetApartmentState(ApartmentState.MTA);
             worker.Start();
             worker.Join();
             if (desktop != IntPtr.Zero && !CloseDesktop(desktop)) {
@@ -870,39 +951,109 @@ namespace MessageForm {
                 if (image != null) {
                     image.Dispose();
                 }
-                throw new InvalidOperationException("Could not render the native message box.", error);
+                throw new InvalidOperationException("Could not capture the message dialog.", error);
             }
             if (image == null) {
-                throw new InvalidOperationException("The native message box produced no image.");
+                throw new InvalidOperationException("The message dialog produced no image.");
             }
             return image;
         }
 
         /// <summary>
-        /// Asks the native message box and its child controls to render into memory.
+        /// Captures the active native frame and controls using the selected rendering path.
         /// </summary>
-        private static Bitmap CaptureWindow(IntPtr window) {
+        private static Bitmap CaptureWindow(IntPtr window, Mode appearance) {
+            if (appearance == Mode.WindowsBasic && !SetForegroundWindow(window)) {
+                throw new InvalidOperationException("The message dialog could not be activated for capture.");
+            }
+            int style = GetWindowLong(window, GWL_EXSTYLE);
+            SetWindowLong(window, GWL_EXSTYLE, style | WS_EX_NOACTIVATE);
+            if (!SetWindowPos(window, IntPtr.Zero, 0, 0, 0, 0,
+                    SWP_NOSIZE | SWP_NOMOVE | SWP_NOZORDER | SWP_NOACTIVATE | SWP_SHOWWINDOW)) {
+                throw new Win32Exception(Marshal.GetLastWin32Error());
+            }
+            RedrawWindow(window, IntPtr.Zero, IntPtr.Zero, RedrawCapture);
+            SendMessageW(window, WM_NCACTIVATE, new IntPtr(1), IntPtr.Zero);
+            if (Environment.OSVersion.Version.Major >= 6) {
+                int result = DwmFlush();
+                if (result < 0) {
+                    System.Diagnostics.Trace.TraceInformation("DWM capture flush returned 0x{0:X8}.", result);
+                }
+            }
             NativeRectangle bounds;
             if (!GetWindowRect(window, out bounds)) {
                 throw new Win32Exception();
             }
-            Bitmap image = new Bitmap(bounds.Right - bounds.Left, bounds.Bottom - bounds.Top,
-                PixelFormat.Format32bppRgb);
-            try {
+            Rectangle captureBounds = GetCaptureBounds(window, bounds, appearance);
+            using (Bitmap image = new Bitmap(bounds.Right - bounds.Left, bounds.Bottom - bounds.Top,
+                    PixelFormat.Format32bppRgb)) {
                 using (Graphics graphics = Graphics.FromImage(image)) {
                     IntPtr context = graphics.GetHdc();
                     try {
-                        int flags = PRF_NONCLIENT | PRF_CLIENT | PRF_ERASEBKGND | PRF_CHILDREN;
-                        SendMessageW(window, WM_PRINT, context, new IntPtr(flags));
+                        if (appearance == Mode.WindowsBasic) {
+                            CaptureBasicWindow(window, context, image.Size);
+                        } else if (appearance == Mode.System) {
+                            if (!PrintWindow(window, context, PW_RENDERFULLCONTENT)) {
+                                throw new InvalidOperationException(
+                                    "The window image could not be captured.");
+                            }
+                        } else {
+                            SendMessageW(window, WM_PRINT, context, new IntPtr(PrintWindowRegions));
+                        }
                     } finally {
                         graphics.ReleaseHdc(context);
                     }
                 }
-                return image;
-            } catch {
-                image.Dispose();
-                throw;
+                return image.Clone(captureBounds, PixelFormat.Format32bppRgb);
             }
+        }
+
+        private static void CaptureBasicWindow(IntPtr window, IntPtr context, Size size) {
+            IntPtr source = GetWindowDC(window);
+            if (source == IntPtr.Zero) {
+                throw new InvalidOperationException("The active window surface is unavailable.");
+            }
+            try {
+                if (!BitBlt(context, 0, 0, size.Width, size.Height, source, 0, 0, 0x00CC0020)) {
+                    throw new Win32Exception(Marshal.GetLastWin32Error());
+                }
+            } finally {
+                ReleaseDC(window, source);
+            }
+        }
+
+        private static Rectangle GetCaptureBounds(IntPtr window, NativeRectangle bounds, Mode appearance) {
+            Rectangle complete = new Rectangle(0, 0, bounds.Right - bounds.Left, bounds.Bottom - bounds.Top);
+            if (appearance != Mode.System || Environment.OSVersion.Version.Major < 6) {
+                return complete;
+            }
+            NativeRectangle visible;
+            int size = Marshal.SizeOf(typeof(NativeRectangle));
+            int result = DwmGetWindowAttribute(window, DWMWA_EXTENDED_FRAME_BOUNDS, out visible, size);
+            if (result < 0) {
+                System.Diagnostics.Trace.TraceInformation("DWM capture bounds returned 0x{0:X8}.", result);
+                return complete;
+            }
+            Point topLeft = new Point(visible.Left, visible.Top);
+            Point bottomRight = new Point(visible.Right, visible.Bottom);
+            bool converted;
+            try {
+                converted = PhysicalToLogicalPointForPerMonitorDPI(window, ref topLeft)
+                    && PhysicalToLogicalPointForPerMonitorDPI(window, ref bottomRight);
+            } catch (EntryPointNotFoundException exception) {
+                System.Diagnostics.Trace.TraceInformation("Using legacy frame coordinates: {0}", exception);
+                converted = PhysicalToLogicalPoint(window, ref topLeft)
+                    && PhysicalToLogicalPoint(window, ref bottomRight);
+            }
+            if (!converted) {
+                throw new InvalidOperationException("The window frame coordinates could not be converted.");
+            }
+            Rectangle cropped = Rectangle.FromLTRB(topLeft.X - bounds.Left, topLeft.Y - bounds.Top,
+                bottomRight.X - bounds.Left, bottomRight.Y - bounds.Top);
+            if (cropped.Width <= 0 || cropped.Height <= 0 || !complete.Contains(cropped)) {
+                throw new InvalidOperationException("The window frame bounds are invalid.");
+            }
+            return cropped;
         }
 
         /// <summary>
@@ -920,14 +1071,28 @@ namespace MessageForm {
         private static DialogResult ShowMessageBox(IWin32Window owner, string text, string caption,
                 MessageBoxButtons buttons, MessageBoxIcon icon, MessageBoxDefaultButton defaultButton,
                 Mode appearance, WindowCapture capture) {
-            if (appearance == Mode.System && capture == null) {
-                return MessageBox.Show(owner, text, caption, buttons, icon, defaultButton);
-            }
             DialogFrame applied = null;
             Exception captureError = null;
+            IntPtr capturedWindow = IntPtr.Zero;
+            bool visibleCapture = capture != null && appearance == Mode.WindowsBasic;
             bool matched = false;
+            System.Windows.Forms.Timer timer = null;
+            if (visibleCapture) {
+                timer = new System.Windows.Forms.Timer { Interval = 1 };
+                timer.Tick += new EventHandler((sender, e) => {
+                    timer.Stop();
+                    try {
+                        capture(capturedWindow);
+                    } catch (Exception exception) {
+                        captureError = exception;
+                        System.Diagnostics.Trace.TraceError("Native message box capture: {0}", exception);
+                    } finally {
+                        CloseCapturedMessageBox(capturedWindow);
+                    }
+                });
+            }
             CbtHook callback = new CbtHook((code, window, data) => {
-                if (capture != null) {
+                if (capture != null && !visibleCapture) {
                     if (code == HCBT_SETFOCUS) {
                         return new IntPtr(1);
                     }
@@ -947,18 +1112,21 @@ namespace MessageForm {
                         applied = new DialogFrame(null, appearance);
                         applied.ApplyWindow(window);
                     }
-                    if (capture != null) {
+                    if (capture == null) {
+                        CenterMessageBoxAtOrigin(window, owner);
+                    } else if (visibleCapture) {
+                        CenterMessageBoxAtOrigin(window, owner);
+                        capturedWindow = window;
+                        timer.Start();
+                    } else {
                         capture(window);
                     }
                 } catch (Exception exception) {
                     captureError = exception;
                     System.Diagnostics.Trace.TraceError("Native message box appearance: {0}", exception);
                 }
-                if (capture != null) {
-                    if (!EndDialog(window, new IntPtr(IDOK))) {
-                        System.Diagnostics.Trace.TraceWarning("Closing captured message box: {0}",
-                            Marshal.GetLastWin32Error());
-                    }
+                if (capture != null && (!visibleCapture || captureError != null)) {
+                    CloseCapturedMessageBox(window);
                     return new IntPtr(1);
                 }
                 return CallNextHookEx(IntPtr.Zero, code, window, data);
@@ -978,12 +1146,37 @@ namespace MessageForm {
                 }
                 return result;
             } finally {
+                timer?.Dispose();
                 if (hook != IntPtr.Zero && !UnhookWindowsHookEx(hook)) {
                     System.Diagnostics.Trace.TraceWarning("Removing message box hook: {0}",
                         Marshal.GetLastWin32Error());
                 }
                 GC.KeepAlive(callback);
                 GC.KeepAlive(applied);
+            }
+        }
+
+        private static void CloseCapturedMessageBox(IntPtr window) {
+            if (!EndDialog(window, new IntPtr(IDOK))) {
+                System.Diagnostics.Trace.TraceWarning("Closing captured message box: {0}",
+                    Marshal.GetLastWin32Error());
+            }
+        }
+
+        /// <summary>
+        /// Centers a native message box that would otherwise open at the desktop origin.
+        /// </summary>
+        private static void CenterMessageBoxAtOrigin(IntPtr window, IWin32Window owner) {
+            NativeRectangle bounds;
+            if (!GetWindowRect(window, out bounds) || bounds.Left != 0 || bounds.Top != 0) {
+                return;
+            }
+            Rectangle workArea = Screen.FromHandle(owner == null ? window : owner.Handle).WorkingArea;
+            int x = workArea.Left + Math.Max(0, workArea.Width - (bounds.Right - bounds.Left)) / 2;
+            int y = workArea.Top + Math.Max(0, workArea.Height - (bounds.Bottom - bounds.Top)) / 2;
+            if (!SetWindowPos(window, IntPtr.Zero, x, y, 0, 0, SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE)) {
+                System.Diagnostics.Trace.TraceWarning("Centering native message box: {0}",
+                    Marshal.GetLastWin32Error());
             }
         }
 
@@ -1852,7 +2045,7 @@ namespace MessageForm {
                 }
                 int flags = DrawButtonText;
                 if ((state & ODS_NOACCEL) != 0) {
-                    flags |= DT_NOPREFIX;
+                    flags |= DT_HIDEPREFIX;
                 }
                 DrawText(graphics, bounds, ReadWindowText(Handle), font,
                     disabled ? SystemColors.GrayText : Color.Black, flags);

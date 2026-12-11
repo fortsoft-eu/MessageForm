@@ -19,11 +19,11 @@ solution comprend quatre cibles x86 : .NET Framework 2.0, .NET Framework 3.5 Cli
 communes. Les autres cibles référencent les mêmes fichiers par MSBuild ; aucun lien du système de fichiers
 n’est utilisé.
 
-Ouvrez `MessageForm.sln` dans Visual Studio 2026. Compilez avec `Configuration=Release` et `Platform=x86`. Les
-projets utilisent C# 7.3 et le format MSBuild classique. Installez les assemblys de référence .NET Framework
-nécessaires ; NuGet fournit le package d’assemblys de référence pour la cible .NET Framework 4.0. La sortie de
-chaque projet se trouve dans `bin/Release`. Les ressources passent par un cache de compilation local, ce qui
-permet aussi de compiler la solution depuis un partage réseau.
+Ouvrez `MessageForm.sln` dans Visual Studio 2015. Compilez avec `Configuration=Release` et
+`Platform=x86`. Les projets utilisent C# 6 et le format MSBuild classique. Installez les assemblys de
+référence .NET Framework nécessaires. La sortie de chaque projet se trouve dans `bin/Release`. Les
+ressources passent par un cache de compilation local, ce qui permet aussi de compiler la solution depuis
+un partage réseau.
 
 L’application est distribuée sous la forme d’un seul fichier `MessageForm.exe`. Les traductions, les icônes et
 la bibliothèque WebP x86 sont intégrées à l’exécutable. Aucun dossier de langue ni aucune DLL satellite de

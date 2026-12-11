@@ -19,11 +19,10 @@ Profile a .NET Framework 4.8. Výchozím projektem je `MessageForm.Net48`, kter�
 soubory. Ostatní cílení odkazují na stejné soubory prostřednictvím MSBuild; nepoužívají se odkazy souborového
 systému.
 
-Otevřete `MessageForm.sln` ve Visual Studiu 2026. Sestavujte s nastavením `Configuration=Release` a
-`Platform=x86`. Projekty používají C# 7.3 a klasický formát MSBuild. Nainstalujte potřebná referenční
-sestavení .NET Framework; pro cílení na .NET Framework 4.0 je dodává balíček NuGet. Výstup každého projektu je
-ve složce `bin/Release`. Prostředky se zpracovávají v místní mezipaměti sestavení, takže lze řešení sestavit i
-ze síťového sdílení.
+Otevřete `MessageForm.sln` ve Visual Studiu 2015. Sestavujte s nastavením `Configuration=Release` a
+`Platform=x86`. Projekty používají C# 6 a klasický formát MSBuild. Nainstalujte potřebná referenční
+sestavení .NET Framework. Výstup každého projektu je ve složce `bin/Release`. Prostředky se zpracovávají
+v místní mezipaměti sestavení, takže lze řešení sestavit i ze síťového sdílení.
 
 Aplikace se distribuuje jako jediný soubor `MessageForm.exe`. Překlady, ikony a knihovna WebP pro x86 jsou
 vloženy přímo do spustitelného souboru. Nejsou potřeba jazykové podsložky ani satelitní knihovny prostředků
@@ -37,7 +36,7 @@ následuje OK Blue za OK; kvůli kompatibilitě zůstává pro argumenty příka
 číselná hodnota 18.
 
 Aplikace podporuje 36 jazyků včetně americké, britské a australské angličtiny. Počáteční volba vychází z
-jazyka uživatelského rozhraní Windows. Jiný jazyk vyberete v nabídce Možnosti > Jazyk; rozhraní se ihned změní
+jazyka uživatelského rozhraní Windows. Jiný jazyk vyberete v nabídce Nastavení > Jazyk; rozhraní se ihned změní
 a volba se uloží. Při dalším spuštění má uložená volba přednost. Samostatná volba jazyka podle systému v
 nabídce není.
 

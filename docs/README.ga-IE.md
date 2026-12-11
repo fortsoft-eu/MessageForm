@@ -19,11 +19,11 @@ sa réiteach: .NET Framework 2.0, .NET Framework 3.5 Client Profile, .NET Framew
 chomhroinnte ann. Déanann na spriocanna eile tagairt do na comhaid chéanna trí MSBuild; ní úsáidtear naisc sa
 chóras comhad.
 
-Oscail `MessageForm.sln` in Visual Studio 2026. Tóg leis na socruithe `Configuration=Release` agus
-`Platform=x86`. Úsáideann na tionscadail C# 7.3 agus an fhormáid chlasaiceach MSBuild. Suiteáil na tionóil
-tagartha .NET Framework atá ag teastáil; cuireann NuGet an pacáiste tionól tagartha ar fáil don sprioc .NET
-Framework 4.0. Tá aschur gach tionscadail in `bin/Release`. Próiseáiltear acmhainní trí thaisce tógála
-áitiúil, mar sin is féidir an réiteach a thógáil ó chomhroinnt líonra freisin.
+Oscail `MessageForm.sln` in Visual Studio 2015. Tóg leis na socruithe `Configuration=Release` agus
+`Platform=x86`. Úsáideann na tionscadail C# 6 agus an fhormáid chlasaiceach MSBuild. Suiteáil na tionóil
+tagartha .NET Framework atá ag teastáil. Tá aschur gach tionscadail in `bin/Release`. Próiseáiltear
+acmhainní trí thaisce tógála áitiúil, mar sin is féidir an réiteach a thógáil ó chomhroinnt líonra
+freisin.
 
 Dáiltear an feidhmchlár mar chomhad aonair `MessageForm.exe`. Tá na haistriúcháin, na deilbhíní agus an
 leabharlann WebP x86 leabaithe sa chomhad inrite. Ní theastaíonn fillteáin teanga ná DLLanna satailíte

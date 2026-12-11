@@ -18,11 +18,10 @@ MessageForm je primjer Windows aplikacije za dijaloški prozor `FortSoft.Tools.M
 .NET Framework 4.8. `MessageForm.Net48` je podrazumijevani projekat i sadrži zajedničke izvorne datoteke.
 Ostali ciljevi koriste iste datoteke putem MSBuild referenci; ne koriste se veze sistema datoteka.
 
-Otvorite `MessageForm.sln` u programu Visual Studio 2026. Izgradite s postavkama `Configuration=Release` i
-`Platform=x86`. Projekti koriste C# 7.3 i klasični MSBuild format. Instalirajte potrebne referentne sklopove
-za .NET Framework; NuGet obezbjeđuje paket referentnih sklopova za cilj .NET Framework 4.0. Izlaz svakog
-projekta nalazi se u `bin/Release`. Resursi se obrađuju kroz lokalnu predmemoriju izgradnje, pa se rješenje
-može izgraditi i s mrežnog dijeljenja.
+Otvorite `MessageForm.sln` u programu Visual Studio 2015. Izgradite s postavkama `Configuration=Release`
+i `Platform=x86`. Projekti koriste C# 6 i klasični MSBuild format. Instalirajte potrebne referentne
+sklopove za .NET Framework. Izlaz svakog projekta nalazi se u `bin/Release`. Resursi se obrađuju kroz
+lokalnu predmemoriju izgradnje, pa se rješenje može izgraditi i s mrežnog dijeljenja.
 
 Aplikacija se distribuira kao jedna datoteka `MessageForm.exe`. Prijevodi, ikone i x86 WebP biblioteka
 ugrađeni su u izvršnu datoteku. Nisu potrebne jezičke mape ni satelitske DLL biblioteke resursa. WebP se

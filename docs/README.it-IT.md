@@ -19,11 +19,10 @@ Framework 3.5 Client Profile, .NET Framework 4.0 Client Profile e .NET Framework
 progetto predefinito e contiene i sorgenti condivisi. Le altre destinazioni fanno riferimento agli stessi file
 tramite MSBuild; non vengono usati collegamenti del file system.
 
-Aprire `MessageForm.sln` in Visual Studio 2026. Compilare con `Configuration=Release` e `Platform=x86`. I
-progetti usano C# 7.3 e il formato MSBuild classico. Installare gli assembly di riferimento .NET Framework
-necessari; NuGet fornisce il pacchetto di assembly di riferimento per la destinazione .NET Framework 4.0.
-L’output di ogni progetto si trova in `bin/Release`. Le risorse vengono elaborate tramite una cache di
-compilazione locale, quindi la soluzione può essere compilata anche da una condivisione di rete.
+Aprire `MessageForm.sln` in Visual Studio 2015. Compilare con `Configuration=Release` e `Platform=x86`. I
+progetti usano C# 6 e il formato MSBuild classico. Installare gli assembly di riferimento .NET Framework
+necessari. L’output di ogni progetto si trova in `bin/Release`. Le risorse vengono elaborate tramite una
+cache di compilazione locale, quindi la soluzione può essere compilata anche da una condivisione di rete.
 
 L’applicazione viene distribuita come singolo file `MessageForm.exe`. Le traduzioni, le icone e la libreria
 WebP x86 sono incorporate nell’eseguibile. Non servono cartelle delle lingue né DLL satellite di risorse. WebP

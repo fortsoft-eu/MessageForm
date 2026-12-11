@@ -18,11 +18,10 @@ nelja x86-sihtvarianti: .NET Framework 2.0, .NET Framework 3.5 Client Profile, .
 Profile ja .NET Framework 4.8. `MessageForm.Net48` on vaikeprojekt ja sisaldab ühiseid lähtefaile. Teised
 sihtvariandid viitavad samadele failidele MSBuildi kaudu; failisüsteemi linke ei kasutata.
 
-Ava `MessageForm.sln` programmis Visual Studio 2026. Koosta sätetega `Configuration=Release` ja
-`Platform=x86`. Projektid kasutavad C# 7.3 ja klassikalist MSBuildi vormingut. Paigalda vajalikud .NET
-Frameworki viitekoostud; .NET Framework 4.0 sihtvariandi viitekoostude paketi pakub NuGet. Iga projekti
-väljund asub kaustas `bin/Release`. Ressursse töödeldakse kohaliku koostamisvahemälu kaudu, mistõttu saab
-lahenduse koostada ka võrgujagamisest.
+Ava `MessageForm.sln` programmis Visual Studio 2015. Koosta sätetega `Configuration=Release` ja
+`Platform=x86`. Projektid kasutavad C# 6 ja klassikalist MSBuildi vormingut. Paigalda vajalikud .NET
+Frameworki viitekoostud. Iga projekti väljund asub kaustas `bin/Release`. Ressursse töödeldakse kohaliku
+koostamisvahemälu kaudu, mistõttu saab lahenduse koostada ka võrgujagamisest.
 
 Rakendust levitatakse ühe `MessageForm.exe` failina. Tõlked, ikoonid ja x86 WebP teek on täitmisfaili
 manustatud. Keelekaustu ega satelliitressursside DLL-faile pole vaja. WebP pakitakse lahti alles esimesel

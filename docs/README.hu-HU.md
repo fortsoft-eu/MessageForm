@@ -19,12 +19,11 @@ megoldás négy x86-célverziót tartalmaz: .NET Framework 2.0, .NET Framework 3
 forrásfájlokat tárolja. A többi célverzió MSBuild-hivatkozásokkal használja ugyanazokat a fájlokat;
 fájlrendszerbeli hivatkozások nincsenek.
 
-Nyissa meg a `MessageForm.sln` fájlt a Visual Studio 2026 alkalmazásban. A fordításhoz használja a
-`Configuration=Release` és `Platform=x86` beállítást. A projektek C# 7.3-at és a klasszikus MSBuild-formátumot
-használják. Telepítse a szükséges .NET Framework-referenciaszerelvényeket; a .NET Framework 4.0 célverzió
-referenciacsomagját a NuGet biztosítja. Az egyes projektek kimenete a `bin/Release` mappában található. Az
-erőforrások feldolgozása helyi fordítási gyorsítótáron keresztül történik, ezért a megoldás hálózati
-megosztásról is fordítható.
+Nyissa meg a `MessageForm.sln` fájlt a Visual Studio 2015 alkalmazásban. A fordításhoz használja a
+`Configuration=Release` és `Platform=x86` beállítást. A projektek C# 6-ot és a klasszikus
+MSBuild-formátumot használják. Telepítse a szükséges .NET Framework-referenciaszerelvényeket. Az egyes
+projektek kimenete a `bin/Release` mappában található. Az erőforrások feldolgozása helyi fordítási
+gyorsítótáron keresztül történik, ezért a megoldás hálózati megosztásról is fordítható.
 
 Az alkalmazás egyetlen `MessageForm.exe` fájlként terjeszthető. A fordítások, az ikonok és az x86-os
 WebP-könyvtár a futtatható fájlba vannak ágyazva. Nincs szükség nyelvi mappákra vagy külön erőforrás-DLL-ekre.

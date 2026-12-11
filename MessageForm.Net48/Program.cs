@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using FortSoft.Tools;
@@ -139,19 +139,21 @@ namespace MessageForm {
                         if (Directory.Exists(Path.GetDirectoryName(argumentParser.OutputFilePath))
                                 && !StaticMethods.IsNullOrWhiteSpace(
                                     Path.GetFileNameWithoutExtension(argumentParser.OutputFilePath))) {
-                            using (FortSoft.Tools.MessageForm messageForm = new FortSoft.Tools.MessageForm(
+                            DialogFrame.Mode appearance = argumentParser.BasicTheme
+                                ? DialogFrame.Mode.WindowsBasic
+                                : DialogFrame.Mode.System;
+                            DialogFrame.FormFactory createForm = new DialogFrame.FormFactory(() => {
+                                FortSoft.Tools.MessageForm messageForm = new FortSoft.Tools.MessageForm(
                                     argumentParser.Text, argumentParser.Caption, argumentParser.Buttons,
                                     argumentParser.BoxIcon, argumentParser.DefaultButton, true,
                                     argumentParser.DisplayHelpButton, argumentParser.MaximumWidth,
-                                    argumentParser.NoWrap)) {
-                                if (argumentParser.BasicTheme) {
-                                    DialogFrame.Apply(messageForm,
-                                        DialogFrame.Mode.WindowsBasic);
-                                }
-                                using (Bitmap image = DialogFrame.Render(messageForm,
-                                        (int)argumentParser.DefaultButton)) {
-                                    StaticMethods.SaveBitmap(image, argumentParser.OutputFilePath);
-                                }
+                                    argumentParser.NoWrap);
+                                DialogFrame.Apply(messageForm, appearance);
+                                return messageForm;
+                            });
+                            using (Bitmap image = DialogFrame.Render(createForm,
+                                    (int)argumentParser.DefaultButton, appearance)) {
+                                StaticMethods.SaveBitmap(image, argumentParser.OutputFilePath);
                             }
                         }
                     } catch (Exception exception) {
@@ -228,7 +230,7 @@ namespace MessageForm {
             updateUri.Host = Constants.RemoteApiSubdomain + "." + updateUri.Host;
             updateUri.Scheme = Constants.SchemeHttp;
             updateUri.Port = 80;
-            UpdateCheckForm form = new UpdateCheckForm(useContextMenuStrip: false) {
+            UpdateCheckForm form = new UpdateCheckForm() {
                 Text = GetTitle(Localization.GetText("CaptionUpdateCheck")),
                 Icon = ApplicationIcon,
                 SuccessIcon = OKIcon,

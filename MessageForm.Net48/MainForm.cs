@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using FortSoft.Controls;
@@ -698,27 +698,38 @@ namespace MessageForm {
         /// </summary>
         /// <returns>A custom message dialog configured with the current selections.</returns>
         private FortSoft.Tools.MessageForm CreateMessageForm() {
-            return CreateMessageForm(settings.DialogAppearance);
+            return (FortSoft.Tools.MessageForm)CreateMessageFormFactory(settings.DialogAppearance)();
         }
 
         /// <summary>
-        /// Applies a preview appearance to a new instance of the shared dialog.
+        /// Captures the selected options before constructing a dialog on its capture thread.
         /// </summary>
-        private FortSoft.Tools.MessageForm CreateMessageForm(DialogFrame.Mode appearance) {
+        private DialogFrame.FormFactory CreateMessageFormFactory(DialogFrame.Mode appearance) {
             Form parent = checkBox5.Checked ? this : null;
-            FortSoft.Tools.MessageForm form = new FortSoft.Tools.MessageForm(parent, textBox2.Text,
-                textBox1.Text, MessageFormButtons(), MessageFormBoxIcon(), MessageFormDefaultButton(),
-                checkBox1.Checked, checkBox2.Checked,
-                checkBox3.Checked
-                    ? (int)numericUpDown.Value
-                    : FortSoft.Tools.MessageForm.defaultWidth,
-                checkBox4.Checked, radioContextMenuStrip.Checked, !radioNativeMenu.Checked);
-            DialogFrame.Apply(form, appearance);
-            return form;
+            string text = textBox2.Text;
+            string caption = textBox1.Text;
+            FortSoft.Tools.MessageForm.Buttons buttons = MessageFormButtons();
+            FortSoft.Tools.MessageForm.BoxIcon icon = MessageFormBoxIcon();
+            FortSoft.Tools.MessageForm.DefaultButton defaultButton = MessageFormDefaultButton();
+            bool centerScreen = checkBox1.Checked;
+            bool helpButton = checkBox2.Checked;
+            int maximumWidth = checkBox3.Checked
+                ? (int)numericUpDown.Value
+                : FortSoft.Tools.MessageForm.defaultWidth;
+            bool noWrap = checkBox4.Checked;
+            bool useContextMenuStrip = radioContextMenuStrip.Checked;
+            bool useCustomMenu = !radioNativeMenu.Checked;
+            return new DialogFrame.FormFactory(() => {
+                FortSoft.Tools.MessageForm form = new FortSoft.Tools.MessageForm(parent, text, caption,
+                    buttons, icon, defaultButton, centerScreen, helpButton, maximumWidth, noWrap,
+                    useContextMenuStrip, useCustomMenu);
+                DialogFrame.Apply(form, appearance);
+                return form;
+            });
         }
 
         /// <summary>
-        /// Renders the selected message dialog appearance without showing the dialog.
+        /// Captures the selected message dialog on an isolated desktop.
         /// </summary>
         /// <returns>The rendered dialog bitmap. The caller owns it.</returns>
         private Bitmap GetMessageForm(DialogFrame.Mode appearance) {
@@ -726,9 +737,8 @@ namespace MessageForm {
                 return DialogFrame.RenderMessageBox(textBox2.Text, textBox1.Text,
                     MessageBoxButtons(), MessageBoxIcon(), MessageBoxDefaultButton(), appearance);
             }
-            using (FortSoft.Tools.MessageForm messageForm = CreateMessageForm(appearance)) {
-                return DialogFrame.Render(messageForm, (int)MessageFormDefaultButton());
-            }
+            return DialogFrame.Render(CreateMessageFormFactory(appearance), (int)MessageFormDefaultButton(),
+                appearance);
         }
 
         /// <summary>
@@ -1355,7 +1365,7 @@ namespace MessageForm {
                 messageForm.HelpButtonClicked += new CancelEventHandler(OnMessageFormHelpButtonClicked);
                 messageForm.HelpRequested += new HelpEventHandler(OnMessageFormHelpRequested);
                 dialog = messageForm;
-                stringBuilder.Append(messageForm.ShowDialog().ToString())
+                stringBuilder.Append(messageForm.ShowDialog(messageForm.DialogParent).ToString())
                     .Append(CultureInfo.InvariantCulture.TextInfo.ListSeparator)
                     .Append(Constants.Space)
                     .Append(Localization.GetText("LabelClickedButton"))

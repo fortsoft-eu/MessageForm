@@ -19,11 +19,10 @@ Client Profile un .NET Framework 4.8. `MessageForm.Net48` ir noklusējuma projek
 pirmkoda faili. Citi mērķi atsaucas uz tiem pašiem failiem, izmantojot MSBuild; failu sistēmas saites netiek
 izmantotas.
 
-Atveriet `MessageForm.sln` programmā Visual Studio 2026. Kompilējiet ar `Configuration=Release` un
-`Platform=x86`. Projektos tiek izmantota C# 7.3 un klasiskais MSBuild formāts. Instalējiet nepieciešamos .NET
-Framework atsauču komplektus; .NET Framework 4.0 mērķa atsauču komplektu pakotni nodrošina NuGet. Katra
-projekta izvade ir mapē `bin/Release`. Resursi tiek apstrādāti vietējā kompilēšanas kešatmiņā, tāpēc
-risinājumu var kompilēt arī no tīkla koplietojuma.
+Atveriet `MessageForm.sln` programmā Visual Studio 2015. Kompilējiet ar `Configuration=Release` un
+`Platform=x86`. Projektos tiek izmantota C# 6 un klasiskais MSBuild formāts. Instalējiet nepieciešamos
+.NET Framework atsauču komplektus. Katra projekta izvade ir mapē `bin/Release`. Resursi tiek apstrādāti
+vietējā kompilēšanas kešatmiņā, tāpēc risinājumu var kompilēt arī no tīkla koplietojuma.
 
 Lietotni izplata kā vienu `MessageForm.exe` failu. Tulkojumi, ikonas un x86 WebP bibliotēka ir iegulti
 izpildāmajā failā. Nav vajadzīgas valodu mapes vai satelīta resursu DLL bibliotēkas. WebP tiek izpakota tikai

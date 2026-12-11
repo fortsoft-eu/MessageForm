@@ -19,11 +19,10 @@ Profile, .NET Framework 4.0 Client Profile in .NET Framework 4.8. `MessageForm.N
 vsebuje skupne izvorne datoteke. Drugi cilji se prek MSBuild sklicujejo na iste datoteke; povezave datotečnega
 sistema se ne uporabljajo.
 
-Odprite `MessageForm.sln` v Visual Studio 2026. Gradite z nastavitvama `Configuration=Release` in
-`Platform=x86`. Projekti uporabljajo C# 7.3 in klasično obliko MSBuild. Namestite potrebne referenčne sklope
-.NET Framework; NuGet zagotavlja paket referenčnih sklopov za cilj .NET Framework 4.0. Izhod vsakega projekta
-je v `bin/Release`. Viri se obdelujejo prek lokalnega predpomnilnika gradnje, zato je mogoče rešitev zgraditi
-tudi iz omrežne mape v skupni rabi.
+Odprite `MessageForm.sln` v Visual Studio 2015. Gradite z nastavitvama `Configuration=Release` in
+`Platform=x86`. Projekti uporabljajo C# 6 in klasično obliko MSBuild. Namestite potrebne referenčne
+sklope .NET Framework. Izhod vsakega projekta je v `bin/Release`. Viri se obdelujejo prek lokalnega
+predpomnilnika gradnje, zato je mogoče rešitev zgraditi tudi iz omrežne mape v skupni rabi.
 
 Aplikacija se distribuira kot ena datoteka `MessageForm.exe`. Prevodi, ikone in knjižnica WebP x86 so vdelani
 v izvršljivo datoteko. Jezikovne mape ali satelitske knjižnice DLL z viri niso potrebne. WebP se razširi šele

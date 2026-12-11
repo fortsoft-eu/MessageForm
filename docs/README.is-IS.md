@@ -18,10 +18,10 @@ inniheldur fjögur x86-markverkefni: .NET Framework 2.0, .NET Framework 3.5 Clie
 Client Profile og .NET Framework 4.8. `MessageForm.Net48` er sjálfgefna verkefnið og geymir sameiginlegan
 frumkóða. Hin markverkefnin vísa í sömu skrár með MSBuild; engir tenglar í skráakerfi eru notaðir.
 
-Opnaðu `MessageForm.sln` í Visual Studio 2026. Byggðu með `Configuration=Release` og `Platform=x86`. Verkefnin
-nota C# 7.3 og hefðbundið MSBuild-snið. Settu upp nauðsynlegar .NET Framework-viðmiðunarsamstæður; NuGet
-útvegar viðmiðunarpakkann fyrir .NET Framework 4.0. Úttak hvers verkefnis er í `bin/Release`. Tilföng eru
-unnin í staðbundnu byggingarflýtiminni, svo einnig er hægt að byggja lausnina af netsameign.
+Opnaðu `MessageForm.sln` í Visual Studio 2015. Byggðu með `Configuration=Release` og `Platform=x86`.
+Verkefnin nota C# 6 og hefðbundið MSBuild-snið. Settu upp nauðsynlegar .NET
+Framework-viðmiðunarsamstæður. Úttak hvers verkefnis er í `bin/Release`. Tilföng eru unnin í staðbundnu
+byggingarflýtiminni, svo einnig er hægt að byggja lausnina af netsameign.
 
 Forritinu er dreift sem einni `MessageForm.exe`-skrá. Þýðingar, tákn og x86-WebP-safnið eru felld inn í
 keyrsluskrána. Hvorki þarf tungumálamöppur né sérstakar tungumála-DLL-skrár með tilföngum. WebP er aðeins

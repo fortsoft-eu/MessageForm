@@ -18,11 +18,10 @@ dört x86 hedefi içerir: .NET Framework 2.0, .NET Framework 3.5 Client Profile,
 Profile ve .NET Framework 4.8. `MessageForm.Net48` varsayılan projedir ve ortak kaynak dosyalarını içerir.
 Diğer hedefler aynı dosyalara MSBuild aracılığıyla başvurur; dosya sistemi bağlantıları kullanılmaz.
 
-`MessageForm.sln` dosyasını Visual Studio 2026 ile açın. `Configuration=Release` ve `Platform=x86` ayarlarıyla
-derleyin. Projeler C# 7.3 ve klasik MSBuild biçimini kullanır. Gerekli .NET Framework başvuru derlemelerini
-yükleyin; .NET Framework 4.0 hedefinin başvuru derlemeleri paketi NuGet tarafından sağlanır. Her projenin
-çıktısı `bin/Release` klasöründedir. Kaynaklar yerel bir derleme önbelleği üzerinden işlendiğinden çözüm bir
-ağ paylaşımından da derlenebilir.
+`MessageForm.sln` dosyasını Visual Studio 2015 ile açın. `Configuration=Release` ve `Platform=x86`
+ayarlarıyla derleyin. Projeler C# 6 ve klasik MSBuild biçimini kullanır. Gerekli .NET Framework başvuru
+derlemelerini yükleyin. Her projenin çıktısı `bin/Release` klasöründedir. Kaynaklar yerel bir derleme
+önbelleği üzerinden işlendiğinden çözüm bir ağ paylaşımından da derlenebilir.
 
 Uygulama tek bir `MessageForm.exe` dosyası olarak dağıtılır. Çeviriler, simgeler ve x86 WebP kitaplığı
 çalıştırılabilir dosyaya gömülüdür. Dil klasörleri veya uydu kaynak DLL dosyaları gerekmez. WebP yalnızca ilk

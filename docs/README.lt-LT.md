@@ -19,11 +19,11 @@ Sprendinyje yra keturi x86 variantai: .NET Framework 2.0, .NET Framework 3.5 Cli
 bendri pirminiai failai. Kiti variantai per MSBuild nurodo tuos pačius failus; failų sistemos nuorodos
 nenaudojamos.
 
-Atverkite `MessageForm.sln` programoje Visual Studio 2026. Kompiliuokite su `Configuration=Release` ir
-`Platform=x86`. Projektuose naudojama C# 7.3 ir klasikinis MSBuild formatas. Įdiekite reikiamus .NET Framework
-nuorodų rinkinius; .NET Framework 4.0 varianto nuorodų rinkinių paketą pateikia NuGet. Kiekvieno projekto
-rezultatas yra aplanke `bin/Release`. Ištekliai apdorojami naudojant vietinį kompiliavimo podėlį, todėl
-sprendinį galima kompiliuoti ir iš bendrinamo tinklo aplanko.
+Atverkite `MessageForm.sln` programoje Visual Studio 2015. Kompiliuokite su `Configuration=Release` ir
+`Platform=x86`. Projektuose naudojama C# 6 ir klasikinis MSBuild formatas. Įdiekite reikiamus .NET
+Framework nuorodų rinkinius. Kiekvieno projekto rezultatas yra aplanke `bin/Release`. Ištekliai
+apdorojami naudojant vietinį kompiliavimo podėlį, todėl sprendinį galima kompiliuoti ir iš bendrinamo
+tinklo aplanko.
 
 Programa platinama kaip vienas `MessageForm.exe` failas. Vertimai, piktogramos ir x86 WebP biblioteka įterpti
 į vykdomąjį failą. Kalbų aplankų ar papildomų kalbinių išteklių DLL failų nereikia. WebP išskleidžiama tik

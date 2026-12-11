@@ -19,11 +19,11 @@ Profile, .NET Framework 4.0 Client Profile și .NET Framework 4.8. `MessageForm.
 și conține sursele comune. Celelalte ținte referă aceleași fișiere prin MSBuild; nu se folosesc legături ale
 sistemului de fișiere.
 
-Deschideți `MessageForm.sln` în Visual Studio 2026. Compilați cu `Configuration=Release` și `Platform=x86`.
-Proiectele utilizează C# 7.3 și formatul clasic MSBuild. Instalați ansamblurile de referință .NET Framework
-necesare; NuGet furnizează pachetul de ansambluri de referință pentru ținta .NET Framework 4.0. Rezultatul
-fiecărui proiect se află în `bin/Release`. Resursele sunt procesate printr-o memorie cache locală de
-compilare, astfel încât soluția poate fi compilată și de pe o partajare de rețea.
+Deschideți `MessageForm.sln` în Visual Studio 2015. Compilați cu `Configuration=Release` și
+`Platform=x86`. Proiectele utilizează C# 6 și formatul clasic MSBuild. Instalați ansamblurile de
+referință .NET Framework necesare. Rezultatul fiecărui proiect se află în `bin/Release`. Resursele sunt
+procesate printr-o memorie cache locală de compilare, astfel încât soluția poate fi compilată și de pe o
+partajare de rețea.
 
 Aplicația este distribuită ca un singur fișier `MessageForm.exe`. Traducerile, pictogramele și biblioteca WebP
 x86 sunt încorporate în executabil. Nu sunt necesare directoare de limbă sau DLL-uri satelit de resurse. WebP

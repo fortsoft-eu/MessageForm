@@ -19,11 +19,11 @@ Client Profile, .NET Framework 4.0 Client Profile y .NET Framework 4.8. `Message
 predeterminado y contiene el código fuente compartido. Los demás destinos hacen referencia a los mismos
 archivos mediante MSBuild; no se utilizan enlaces del sistema de archivos.
 
-Abra `MessageForm.sln` en Visual Studio 2026. Compile con `Configuration=Release` y `Platform=x86`. Los
-proyectos utilizan C# 7.3 y el formato clásico de MSBuild. Instale los ensamblados de referencia de .NET
-Framework necesarios; NuGet proporciona el paquete de ensamblados de referencia para el destino .NET Framework
-4.0. La salida de cada proyecto se encuentra en `bin/Release`. Los recursos se procesan mediante una caché de
-compilación local, por lo que la solución también puede compilarse desde un recurso compartido de red.
+Abra `MessageForm.sln` en Visual Studio 2015. Compile con `Configuration=Release` y `Platform=x86`. Los
+proyectos utilizan C# 6 y el formato clásico de MSBuild. Instale los ensamblados de referencia de .NET
+Framework necesarios. La salida de cada proyecto se encuentra en `bin/Release`. Los recursos se procesan
+mediante una caché de compilación local, por lo que la solución también puede compilarse desde un recurso
+compartido de red.
 
 La aplicación se distribuye como un único archivo `MessageForm.exe`. Las traducciones, los iconos y la
 biblioteca WebP x86 están integrados en el ejecutable. No se necesitan carpetas de idiomas ni DLL satélite de
