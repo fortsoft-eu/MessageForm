@@ -172,10 +172,10 @@
     <value>Varování</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemAbout" xml:space="preserve">
-    <value>&amp;O aplikaci...</value>
+    <value>&amp;O programu</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCheckForUpdates" xml:space="preserve">
-    <value>Zkontrolov&amp;at aktualizace...</value>
+    <value>Zkontrolov&amp;at aktualizace</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCopy" xml:space="preserve">
     <value>&amp;Kopírovat</value>
@@ -232,7 +232,7 @@
     <value>Testovací aplikace k testování třídy MessageForm. Vydáno pod licencí MIT. Tento software používá části kódu v rámci licence MIT a části kódu v rámci licence BSD, jak je uvedeno níže.</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCopyAbout" xml:space="preserve">
-    <value>Kopírovat text &amp;O aplikaci</value>
+    <value>Kopírovat text &amp;O programu</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCopyLink" xml:space="preserve">
     <value>&amp;Kopírovat odkaz</value>
@@ -304,13 +304,13 @@
     <value>&amp;Tisk...</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemPrintPreview" xml:space="preserve">
-    <value>Ná&amp;hled tisku...</value>
+    <value>Ná&amp;hled tisku</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemShowCode" xml:space="preserve">
-    <value>Zobrazit &amp;kód...</value>
+    <value>Zobrazit &amp;kód</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemShowDialog" xml:space="preserve">
-    <value>Zobrazit &amp;dialog...</value>
+    <value>Zobrazit &amp;dialog</value>
   </data>
   <data name="cs-CZ.Resources.MessageExportCanceled" xml:space="preserve">
     <value>Export byl zrušen</value>
@@ -355,7 +355,7 @@
     <value>Text zprávy musí být zadán.</value>
   </data>
   <data name="cs-CZ.Resources.CaptionAbout" xml:space="preserve">
-    <value>O aplikaci</value>
+    <value>O programu</value>
   </data>
   <data name="cs-CZ.Resources.LabelVersion" xml:space="preserve">
     <value>Verze:</value>
@@ -514,7 +514,7 @@
     <value>YesNo</value>
   </data>
   <data name="cs-CZ.MainForm.button1.Text" xml:space="preserve">
-    <value>Zobrazit &amp;dialog...</value>
+    <value>Zobrazit &amp;dialog</value>
   </data>
   <data name="cs-CZ.MainForm.radioButton9.Text" xml:space="preserve">
     <value>Information</value>
@@ -562,7 +562,7 @@
     <value>Question</value>
   </data>
   <data name="cs-CZ.MainForm.checkBox5.Text" xml:space="preserve">
-    <value>Nastavit &amp;parent form</value>
+    <value>N&amp;astavit vlastníka</value>
   </data>
   <data name="cs-CZ.MainForm.radioButton4.Text" xml:space="preserve">
     <value>Error</value>
