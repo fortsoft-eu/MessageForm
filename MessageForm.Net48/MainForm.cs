@@ -145,7 +145,6 @@ namespace MessageForm {
             saveFileDialog = new SaveFileDialog() {
                 AddExtension = true,
                 CheckPathExists = true,
-                FileName = Application.ProductName + Localization.GetText("CaptionExport"),
                 InitialDirectory = string.IsNullOrEmpty(settings.LastExportDirectory)
                     ? Environment.GetFolderPath(Environment.SpecialFolder.MyPictures)
                     : settings.LastExportDirectory,
@@ -656,12 +655,16 @@ namespace MessageForm {
         }
 
         /// <summary>
-        /// Exports a rendered dialog to the image format and path selected by the user.
+        /// Offers a timestamped filename for exporting the rendered dialog in the selected image format.
         /// </summary>
         /// <param name="sender">The source of the event.</param>
         /// <param name="e">The event data.</param>
         private void Export(object sender, EventArgs e) {
             try {
+                string prefix = checkBox6.Checked ? "MessageBox" : Application.ProductName;
+                string timestamp = DateTime.Now.ToString("yyyy-MM-dd-HHmmss", CultureInfo.InvariantCulture);
+                saveFileDialog.FileName = Path.Combine(saveFileDialog.InitialDirectory,
+                    prefix + "-" + timestamp);
                 if (!string.IsNullOrEmpty(pendingExportFileName)) {
                     string requested = pendingExportFileName;
                     pendingExportFileName = null;
@@ -687,7 +690,6 @@ namespace MessageForm {
             } finally {
                 saveFileDialog.InitialDirectory = Path.GetDirectoryName(saveFileDialog.FileName);
                 settings.LastExportDirectory = saveFileDialog.InitialDirectory;
-                saveFileDialog.FileName = Path.GetFileNameWithoutExtension(saveFileDialog.FileName);
                 fileExtensionFilter.SetFilterIndex(saveFileDialog.FilterIndex);
                 settings.ExtensionFilterIndex = fileExtensionFilter.GetFilterIndex();
             }
