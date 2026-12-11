@@ -171,6 +171,7 @@
     </Compile>
     <Compile Include="SingleInstance.cs" />
     <Compile Include="StaticMethods.cs" />
+    <Compile Include="ImageEncoder.cs" />
     <Compile Include="ContextMenu.cs" />
     <Compile Include="RichTextBox.cs">
       <SubType>Component</SubType>

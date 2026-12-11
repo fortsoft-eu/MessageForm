@@ -138,18 +138,19 @@ namespace MessageForm {
         /// <param name="bitmap">The bitmap to encode.</param>
         /// <param name="finePath">The output file name, including the desired format extension.</param>
         public static void SaveBitmap(Bitmap bitmap, string finePath) {
+            ImageFormat format = ImageFormat.Png;
             switch (Path.GetExtension(finePath).ToLowerInvariant()) {
                 case Constants.ExtensionBmp:
-                    bitmap.Save(finePath, ImageFormat.Bmp);
+                    format = ImageFormat.Bmp;
                     break;
                 case Constants.ExtensionGif:
-                    bitmap.Save(finePath, ImageFormat.Gif);
+                    format = ImageFormat.Gif;
                     break;
                 case Constants.ExtensionJpg:
-                    bitmap.Save(finePath, ImageFormat.Jpeg);
+                    format = ImageFormat.Jpeg;
                     break;
                 case Constants.ExtensionTif:
-                    bitmap.Save(finePath, ImageFormat.Tiff);
+                    format = ImageFormat.Tiff;
                     break;
                 case Constants.ExtensionWebP:
                     string directory = Environment.GetFolderPath(
@@ -158,13 +159,31 @@ namespace MessageForm {
                         Application.ProductName);
                     string libraryPath = Path.Combine(directory, "libwebp.dll");
                     PackedResource.Load(libraryPath);
-                    using (WebP webP = new WebP()) {
-                        File.WriteAllBytes(finePath, webP.EncodeLossless(bitmap));
+                    File.WriteAllBytes(finePath, EncodeWebP(bitmap));
+                    return;
+            }
+            if (!FortSoft.Tools.ImageEncoder.TrySave(bitmap, finePath, format)) {
+                bitmap.Save(finePath, format);
+            }
+        }
+
+        /// <summary>
+        /// Adapts captured opaque 32-bit pixels to the formats accepted by the WebP wrapper.
+        /// </summary>
+        /// <param name="bitmap">The original captured image, which remains owned by the caller.</param>
+        /// <returns>The losslessly encoded WebP bytes.</returns>
+        private static byte[] EncodeWebP(Bitmap bitmap) {
+            using (WebP webP = new WebP()) {
+                if (bitmap.PixelFormat != PixelFormat.Format32bppRgb) {
+                    return webP.EncodeLossless(bitmap);
+                }
+                using (Bitmap converted = new Bitmap(bitmap.Width, bitmap.Height,
+                        PixelFormat.Format24bppRgb)) {
+                    using (Graphics graphics = Graphics.FromImage(converted)) {
+                        graphics.DrawImageUnscaled(bitmap, Point.Empty);
                     }
-                    break;
-                default:
-                    bitmap.Save(finePath, ImageFormat.Png);
-                    break;
+                    return webP.EncodeLossless(converted);
+                }
             }
         }
     }

@@ -207,6 +207,9 @@
     <Compile Include="..\MessageForm.Net48\StaticMethods.cs">
       <Link>StaticMethods.cs</Link>
     </Compile>
+    <Compile Include="..\MessageForm.Net48\ImageEncoder.cs">
+      <Link>ImageEncoder.cs</Link>
+    </Compile>
     <Compile Include="..\MessageForm.Net48\ContextMenu.cs">
       <Link>ContextMenu.cs</Link>
     </Compile>
