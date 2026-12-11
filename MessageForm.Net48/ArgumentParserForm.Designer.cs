@@ -74,7 +74,7 @@ namespace MessageForm {
             this.labelNum = new System.Windows.Forms.ToolStripStatusLabel();
             this.labelInsert = new System.Windows.Forms.ToolStripStatusLabel();
             this.labelScrl = new System.Windows.Forms.ToolStripStatusLabel();
-            this.panel1 = new System.Windows.Forms.Panel();
+            this.panel = new System.Windows.Forms.Panel();
             this.textBox1 = new FortSoft.Controls.TextBox();
             this.textBoxOutput = new FortSoft.Controls.TextBox();
             this.textBox2 = new FortSoft.Controls.TextBox();
@@ -86,7 +86,7 @@ namespace MessageForm {
             this.textBox7 = new FortSoft.Controls.TextBox();
             this.textBox8 = new FortSoft.Controls.TextBox();
             this.statusStrip.SuspendLayout();
-            this.panel1.SuspendLayout();
+            this.panel.SuspendLayout();
             this.SuspendLayout();
             // 
             // label1
@@ -345,44 +345,44 @@ namespace MessageForm {
             this.labelScrl.Name = "labelScrl";
             this.labelScrl.Size = new System.Drawing.Size(39, 22);
             // 
-            // panel1
+            // panel
             // 
-            this.panel1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            this.panel.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel1.AutoScroll = true;
-            this.panel1.Controls.Add(this.label1);
-            this.panel1.Controls.Add(this.textBox1);
-            this.panel1.Controls.Add(this.label2);
-            this.panel1.Controls.Add(this.textBoxOutput);
-            this.panel1.Controls.Add(this.textBox2);
-            this.panel1.Controls.Add(this.label12);
-            this.panel1.Controls.Add(this.label3);
-            this.panel1.Controls.Add(this.textBoxInput);
-            this.panel1.Controls.Add(this.textBox3);
-            this.panel1.Controls.Add(this.label11);
-            this.panel1.Controls.Add(this.label4);
-            this.panel1.Controls.Add(this.label10);
-            this.panel1.Controls.Add(this.textBox4);
-            this.panel1.Controls.Add(this.label9);
-            this.panel1.Controls.Add(this.label5);
-            this.panel1.Controls.Add(this.checkBox6);
-            this.panel1.Controls.Add(this.textBox5);
-            this.panel1.Controls.Add(this.checkBox5);
-            this.panel1.Controls.Add(this.label6);
-            this.panel1.Controls.Add(this.checkBox4);
-            this.panel1.Controls.Add(this.textBox6);
-            this.panel1.Controls.Add(this.checkBox3);
-            this.panel1.Controls.Add(this.label7);
-            this.panel1.Controls.Add(this.checkBox2);
-            this.panel1.Controls.Add(this.textBox7);
-            this.panel1.Controls.Add(this.checkBox1);
-            this.panel1.Controls.Add(this.label8);
-            this.panel1.Controls.Add(this.textBox8);
-            this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(284, 467);
-            this.panel1.TabIndex = 30;
+            this.panel.AutoScroll = true;
+            this.panel.Controls.Add(this.label1);
+            this.panel.Controls.Add(this.textBox1);
+            this.panel.Controls.Add(this.label2);
+            this.panel.Controls.Add(this.textBoxOutput);
+            this.panel.Controls.Add(this.textBox2);
+            this.panel.Controls.Add(this.label12);
+            this.panel.Controls.Add(this.label3);
+            this.panel.Controls.Add(this.textBoxInput);
+            this.panel.Controls.Add(this.textBox3);
+            this.panel.Controls.Add(this.label11);
+            this.panel.Controls.Add(this.label4);
+            this.panel.Controls.Add(this.label10);
+            this.panel.Controls.Add(this.textBox4);
+            this.panel.Controls.Add(this.label9);
+            this.panel.Controls.Add(this.label5);
+            this.panel.Controls.Add(this.checkBox6);
+            this.panel.Controls.Add(this.textBox5);
+            this.panel.Controls.Add(this.checkBox5);
+            this.panel.Controls.Add(this.label6);
+            this.panel.Controls.Add(this.checkBox4);
+            this.panel.Controls.Add(this.textBox6);
+            this.panel.Controls.Add(this.checkBox3);
+            this.panel.Controls.Add(this.label7);
+            this.panel.Controls.Add(this.checkBox2);
+            this.panel.Controls.Add(this.textBox7);
+            this.panel.Controls.Add(this.checkBox1);
+            this.panel.Controls.Add(this.label8);
+            this.panel.Controls.Add(this.textBox8);
+            this.panel.Location = new System.Drawing.Point(0, 0);
+            this.panel.Name = "panel";
+            this.panel.Size = new System.Drawing.Size(284, 467);
+            this.panel.TabIndex = 30;
             // 
             // textBox1
             // 
@@ -487,7 +487,7 @@ namespace MessageForm {
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(284, 531);
-            this.Controls.Add(this.panel1);
+            this.Controls.Add(this.panel);
             this.Controls.Add(this.statusStrip);
             this.Controls.Add(this.buttonApply);
             this.Name = "ArgumentParserForm";
@@ -497,8 +497,8 @@ namespace MessageForm {
             this.HelpRequested += new System.Windows.Forms.HelpEventHandler(this.OpenHelp);
             this.statusStrip.ResumeLayout(false);
             this.statusStrip.PerformLayout();
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
+            this.panel.ResumeLayout(false);
+            this.panel.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -541,6 +541,6 @@ namespace MessageForm {
         private System.Windows.Forms.ToolStripStatusLabel labelNum;
         private System.Windows.Forms.ToolStripStatusLabel labelInsert;
         private System.Windows.Forms.ToolStripStatusLabel labelScrl;
-        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Panel panel;
     }
 }

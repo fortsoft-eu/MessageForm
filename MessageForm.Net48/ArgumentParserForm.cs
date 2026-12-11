@@ -270,7 +270,7 @@ namespace MessageForm {
         /// Displays the parsed switches without treating the update as user input.
         /// </summary>
         private void SetCheckBoxes() {
-            foreach (Control control in Controls) {
+            foreach (Control control in panel.Controls) {
                 if (control is CheckBox) {
                     ((CheckBox)control).CheckedChanged -= new EventHandler(OnCheckedChanged);
                 }
@@ -281,7 +281,7 @@ namespace MessageForm {
             checkBox4.Checked = argumentParser.IsHelp;
             checkBox5.Checked = argumentParser.IsThisTest;
             checkBox6.Checked = argumentParser.HasArguments;
-            foreach (Control control in Controls) {
+            foreach (Control control in panel.Controls) {
                 if (control is CheckBox) {
                     ((CheckBox)control).CheckedChanged += new EventHandler(OnCheckedChanged);
                 }
@@ -348,7 +348,7 @@ namespace MessageForm {
         /// Connects the form controls to their context menus and input handlers.
         /// </summary>
         private void SubscribeEvents() {
-            foreach (Control control in Controls) {
+            foreach (Control control in panel.Controls) {
                 if (control is Label) {
                     control.ContextMenu = BuildLabelAndCheckBoxContextMenu();
                 } else if (control is System.Windows.Forms.TextBox) {
