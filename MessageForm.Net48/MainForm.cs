@@ -704,6 +704,10 @@ namespace MessageForm {
         /// <summary>
         /// Captures the selected options before constructing a dialog on its capture thread.
         /// </summary>
+        /// <param name="appearance">The system or local frame to apply to the created dialog.</param>
+        /// <returns>
+        /// A dialog factory that uses the captured options without reading the main form controls.
+        /// </returns>
         private DialogFrame.FormFactory CreateMessageFormFactory(DialogFrame.Mode appearance) {
             Form parent = checkBox5.Checked ? this : null;
             string text = textBox2.Text;
@@ -729,8 +733,9 @@ namespace MessageForm {
         }
 
         /// <summary>
-        /// Captures the selected message dialog on an isolated desktop.
+        /// Captures the configured message dialog with its selected active appearance.
         /// </summary>
+        /// <param name="appearance">The system or local frame selected for the dialog.</param>
         /// <returns>The rendered dialog bitmap. The caller owns it.</returns>
         private Bitmap GetMessageForm(DialogFrame.Mode appearance) {
             if (checkBox6.Checked) {

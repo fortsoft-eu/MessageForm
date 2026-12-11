@@ -240,8 +240,16 @@ namespace MessageForm {
         /// </summary>
         private delegate void WindowCapture(IntPtr window);
 
+        /// <summary>
+        /// Creates a configured dialog on the thread that will display or capture it.
+        /// </summary>
+        /// <returns>A new dialog that the caller owns and disposes.</returns>
         internal delegate Form FormFactory();
 
+        /// <summary>
+        /// Captures a dialog using the calling thread and its current desktop.
+        /// </summary>
+        /// <returns>The captured bitmap that the caller owns and disposes.</returns>
         private delegate Bitmap ImageRenderer();
 
         /// <summary>
@@ -419,14 +427,20 @@ namespace MessageForm {
         /// </summary>
         private const int DWMWA_NCRENDERING_POLICY = 2, DWMNCRP_DISABLED = 1;
 
+        /// <summary>
+        /// Selects the visible DWM frame bounds without invisible resize borders.
+        /// </summary>
         private const int DWMWA_EXTENDED_FRAME_BOUNDS = 9;
 
         /// <summary>
-        /// Selects frame recalculation without moving, reordering, or activating the window.
+        /// Selects frame updates and display without resizing, moving, reordering, or activating the window.
         /// </summary>
         private const int SWP_NOSIZE = 0x0001, SWP_NOMOVE = 0x0002, SWP_NOZORDER = 0x0004,
             SWP_NOACTIVATE = 0x0010, SWP_FRAMECHANGED = 0x0020, SWP_SHOWWINDOW = 0x0040;
 
+        /// <summary>
+        /// Requests complete composited capture and synchronous repainting of the frame and child windows.
+        /// </summary>
         private const int PW_RENDERFULLCONTENT = 0x0002, RedrawCapture = 0x0585;
 
         /// <summary>
@@ -522,25 +536,74 @@ namespace MessageForm {
         private static extern int DwmSetWindowAttribute(IntPtr window, int attribute, ref int value,
             int size);
 
+        /// <summary>
+        /// Waits for the calling application's pending DWM updates before capturing its window.
+        /// </summary>
+        /// <returns>The HRESULT status of the synchronization request.</returns>
         [DllImport("dwmapi.dll", ExactSpelling = true)]
         private static extern int DwmFlush();
 
+        /// <summary>
+        /// Reads a rectangle-valued Desktop Window Manager attribute for the specified window.
+        /// </summary>
+        /// <param name="window">The native window whose attribute is requested.</param>
+        /// <param name="attribute">The DWM attribute identifier.</param>
+        /// <param name="value">Receives the rectangle stored in the requested attribute.</param>
+        /// <param name="size">The size of the output rectangle in bytes.</param>
+        /// <returns>The HRESULT status of the attribute query.</returns>
         [DllImport("dwmapi.dll", ExactSpelling = true)]
         private static extern int DwmGetWindowAttribute(IntPtr window, int attribute,
             out NativeRectangle value, int size);
 
+        /// <summary>
+        /// Converts physical screen coordinates using the legacy window-coordinate transformation.
+        /// </summary>
+        /// <param name="window">The window whose coordinate transformation is used.</param>
+        /// <param name="point">The physical point to replace with its logical coordinates.</param>
+        /// <returns>True if the coordinate conversion succeeds.</returns>
         [DllImport("user32.dll", ExactSpelling = true)]
         private static extern bool PhysicalToLogicalPoint(IntPtr window, ref Point point);
 
+        /// <summary>
+        /// Converts physical screen coordinates using the target window's DPI awareness.
+        /// </summary>
+        /// <param name="window">The window whose DPI coordinate transformation is used.</param>
+        /// <param name="point">The physical point to replace with its logical coordinates.</param>
+        /// <returns>True if the coordinate conversion succeeds.</returns>
         [DllImport("user32.dll", ExactSpelling = true)]
         private static extern bool PhysicalToLogicalPointForPerMonitorDPI(IntPtr window, ref Point point);
 
+        /// <summary>
+        /// Copies the native window and its frame into the supplied device context.
+        /// </summary>
+        /// <param name="window">The native window to capture.</param>
+        /// <param name="context">The destination device context.</param>
+        /// <param name="flags">The native capture options.</param>
+        /// <returns>True if the window image is copied successfully.</returns>
         [DllImport("user32.dll", ExactSpelling = true)]
         private static extern bool PrintWindow(IntPtr window, IntPtr context, int flags);
 
+        /// <summary>
+        /// Brings the specified window to the foreground and activates it.
+        /// </summary>
+        /// <param name="window">The native window to activate.</param>
+        /// <returns>True if the window is brought to the foreground.</returns>
         [DllImport("user32.dll", ExactSpelling = true)]
         private static extern bool SetForegroundWindow(IntPtr window);
 
+        /// <summary>
+        /// Copies a rectangular pixel region between device contexts using the specified raster operation.
+        /// </summary>
+        /// <param name="target">The destination device context.</param>
+        /// <param name="x">The destination rectangle's left coordinate.</param>
+        /// <param name="y">The destination rectangle's top coordinate.</param>
+        /// <param name="width">The width of the region to copy.</param>
+        /// <param name="height">The height of the region to copy.</param>
+        /// <param name="source">The source device context.</param>
+        /// <param name="sourceX">The source rectangle's left coordinate.</param>
+        /// <param name="sourceY">The source rectangle's top coordinate.</param>
+        /// <param name="operation">The raster operation applied to the source and destination pixels.</param>
+        /// <returns>True if the pixel region is copied successfully.</returns>
         [DllImport("gdi32.dll", ExactSpelling = true, SetLastError = true)]
         private static extern bool BitBlt(IntPtr target, int x, int y, int width, int height,
             IntPtr source, int sourceX, int sourceY, int operation);
@@ -826,6 +889,10 @@ namespace MessageForm {
         /// <summary>
         /// Captures the configured dialog, keeping composited rendering on an isolated desktop.
         /// </summary>
+        /// <param name="createForm">Creates a new dialog on the thread used for capture.</param>
+        /// <param name="defaultButton">The zero-based index of the initially selected action button.</param>
+        /// <param name="appearance">The system or local frame selected for the dialog.</param>
+        /// <returns>The captured bitmap that the caller owns and disposes.</returns>
         internal static Bitmap Render(FormFactory createForm, int defaultButton, Mode appearance) {
             if (appearance == Mode.WindowsBasic) {
                 return RenderActiveForm(createForm, defaultButton, appearance);
@@ -840,6 +907,13 @@ namespace MessageForm {
             }));
         }
 
+        /// <summary>
+        /// Captures a Windows Basic dialog after showing its active frame and initial button selection.
+        /// </summary>
+        /// <param name="createForm">Creates the temporary dialog shown during capture.</param>
+        /// <param name="defaultButton">The zero-based index of the initially selected action button.</param>
+        /// <param name="appearance">The local frame selected for the visible dialog.</param>
+        /// <returns>The captured bitmap that the caller owns and disposes.</returns>
         private static Bitmap RenderActiveForm(FormFactory createForm, int defaultButton, Mode appearance) {
             Bitmap image = null;
             Exception error = null;
@@ -867,6 +941,13 @@ namespace MessageForm {
             return image;
         }
 
+        /// <summary>
+        /// Prepares the dialog's child windows and default action before capturing the selected appearance.
+        /// </summary>
+        /// <param name="form">The dialog to prepare and capture.</param>
+        /// <param name="defaultButton">The zero-based index of the initially selected action button.</param>
+        /// <param name="appearance">The system or local frame selected for the dialog.</param>
+        /// <returns>The captured bitmap that the caller owns and disposes.</returns>
         private static Bitmap RenderForm(Form form, int defaultButton, Mode appearance) {
             PrepareRenderControls(form);
             List<Button> actions = new List<Button>();
@@ -902,6 +983,13 @@ namespace MessageForm {
         /// <summary>
         /// Captures a genuine native message box with the selected active frame.
         /// </summary>
+        /// <param name="text">The message shown in the native dialog.</param>
+        /// <param name="caption">The native dialog's title.</param>
+        /// <param name="buttons">The native button combination.</param>
+        /// <param name="icon">The native message icon.</param>
+        /// <param name="defaultButton">The action button initially selected by the native dialog.</param>
+        /// <param name="appearance">The system or local frame selected for the dialog.</param>
+        /// <returns>The captured bitmap that the caller owns and disposes.</returns>
         internal static Bitmap RenderMessageBox(string text, string caption, MessageBoxButtons buttons,
                 MessageBoxIcon icon, MessageBoxDefaultButton defaultButton, Mode appearance) {
             ImageRenderer render = new ImageRenderer(() => {
@@ -920,6 +1008,11 @@ namespace MessageForm {
             return appearance == Mode.WindowsBasic ? render() : RenderOnDesktop(render);
         }
 
+        /// <summary>
+        /// Runs the renderer on a dedicated thread and a desktop that never becomes the input desktop.
+        /// </summary>
+        /// <param name="render">Creates and captures the temporary dialog on the worker thread.</param>
+        /// <returns>The captured bitmap that the caller owns and disposes.</returns>
         private static Bitmap RenderOnDesktop(ImageRenderer render) {
             Bitmap image = null;
             Exception error = null;
@@ -962,6 +1055,9 @@ namespace MessageForm {
         /// <summary>
         /// Captures the active native frame and controls using the selected rendering path.
         /// </summary>
+        /// <param name="window">The native dialog window to capture.</param>
+        /// <param name="appearance">The selected frame and corresponding capture method.</param>
+        /// <returns>The captured visible frame and client area in a bitmap owned by the caller.</returns>
         private static Bitmap CaptureWindow(IntPtr window, Mode appearance) {
             if (appearance == Mode.WindowsBasic && !SetForegroundWindow(window)) {
                 throw new InvalidOperationException("The message dialog could not be activated for capture.");
@@ -1008,6 +1104,12 @@ namespace MessageForm {
             }
         }
 
+        /// <summary>
+        /// Copies the active Windows Basic window surface, including its nonclient frame, into the target.
+        /// </summary>
+        /// <param name="window">The foreground dialog on the input desktop.</param>
+        /// <param name="context">The destination device context.</param>
+        /// <param name="size">The dimensions of the complete window image.</param>
         private static void CaptureBasicWindow(IntPtr window, IntPtr context, Size size) {
             IntPtr source = GetWindowDC(window);
             if (source == IntPtr.Zero) {
@@ -1022,6 +1124,13 @@ namespace MessageForm {
             }
         }
 
+        /// <summary>
+        /// Calculates the visible frame bounds using the window's current DPI coordinate transformation.
+        /// </summary>
+        /// <param name="window">The native dialog whose visible frame is measured.</param>
+        /// <param name="bounds">The complete window rectangle in logical screen coordinates.</param>
+        /// <param name="appearance">The selected frame that determines whether DWM cropping applies.</param>
+        /// <returns>The visible frame rectangle relative to the complete window image.</returns>
         private static Rectangle GetCaptureBounds(IntPtr window, NativeRectangle bounds, Mode appearance) {
             Rectangle complete = new Rectangle(0, 0, bounds.Right - bounds.Left, bounds.Bottom - bounds.Top);
             if (appearance != Mode.System || Environment.OSVersion.Version.Major < 6) {
@@ -1156,6 +1265,10 @@ namespace MessageForm {
             }
         }
 
+        /// <summary>
+        /// Ends the temporary native message box after capture and records any close failure.
+        /// </summary>
+        /// <param name="window">The captured native dialog to close.</param>
         private static void CloseCapturedMessageBox(IntPtr window) {
             if (!EndDialog(window, new IntPtr(IDOK))) {
                 System.Diagnostics.Trace.TraceWarning("Closing captured message box: {0}",
