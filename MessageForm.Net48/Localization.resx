@@ -259,7 +259,7 @@
     <value>Neplatná odpověď serveru</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemPreferences" xml:space="preserve">
-    <value>Před&amp;volby...</value>
+    <value>Před&amp;volby</value>
   </data>
   <data name="cs-CZ.Resources.MessageHelpButtonClicked" xml:space="preserve">
     <value>Bylo kliknuto na tlačítko nápovědy</value>
@@ -280,7 +280,7 @@
     <value>Tisk byl dokončen</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>&amp;Reset aplikace</value>
+    <value>&amp;Reset aplikace...</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Zakáza&amp;t vizuální styly</value>
@@ -793,7 +793,7 @@
     <value>Invalid server response</value>
   </data>
   <data name="en-US.Resources.MenuItemPreferences" xml:space="preserve">
-    <value>&amp;Preferences…</value>
+    <value>&amp;Preferences</value>
   </data>
   <data name="en-US.Resources.MessageHelpButtonClicked" xml:space="preserve">
     <value>Help button clicked</value>
@@ -814,7 +814,7 @@
     <value>Printing finished</value>
   </data>
   <data name="en-US.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Application &amp;Reset</value>
+    <value>Application &amp;Reset…</value>
   </data>
   <data name="en-US.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Disable &amp;Themes</value>
@@ -1327,7 +1327,7 @@
     <value>Invalid server response</value>
   </data>
   <data name="en-GB.Resources.MenuItemPreferences" xml:space="preserve">
-    <value>&amp;Preferences…</value>
+    <value>&amp;Preferences</value>
   </data>
   <data name="en-GB.Resources.MessageHelpButtonClicked" xml:space="preserve">
     <value>Help button clicked</value>
@@ -1348,7 +1348,7 @@
     <value>Printing finished</value>
   </data>
   <data name="en-GB.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Application &amp;Reset</value>
+    <value>Application &amp;Reset…</value>
   </data>
   <data name="en-GB.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Disable &amp;Themes</value>
@@ -1861,7 +1861,7 @@
     <value>Invalid server response</value>
   </data>
   <data name="en-AU.Resources.MenuItemPreferences" xml:space="preserve">
-    <value>&amp;Preferences…</value>
+    <value>&amp;Preferences</value>
   </data>
   <data name="en-AU.Resources.MessageHelpButtonClicked" xml:space="preserve">
     <value>Help button clicked</value>
@@ -1882,7 +1882,7 @@
     <value>Printing finished</value>
   </data>
   <data name="en-AU.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Application &amp;Reset</value>
+    <value>Application &amp;Reset…</value>
   </data>
   <data name="en-AU.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Disable &amp;Themes</value>
@@ -2416,7 +2416,7 @@
     <value>Drucken: Abgeschlossen</value>
   </data>
   <data name="de-DE.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Anwendung zurücksetzen</value>
+    <value>Anwendung zurücksetzen…</value>
   </data>
   <data name="de-DE.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Visuelle Stile deaktivieren</value>
@@ -2950,7 +2950,7 @@
     <value>Impression: Terminé</value>
   </data>
   <data name="fr-FR.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Réinitialiser l’application</value>
+    <value>Réinitialiser l’application…</value>
   </data>
   <data name="fr-FR.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Désactiver les styles visuels</value>
@@ -3484,7 +3484,7 @@
     <value>Impresión: Finalizado</value>
   </data>
   <data name="es-ES.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Restablecer la aplicación</value>
+    <value>Restablecer la aplicación…</value>
   </data>
   <data name="es-ES.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Desactivar los estilos visuales</value>
@@ -4018,7 +4018,7 @@
     <value>Stampa: Completato</value>
   </data>
   <data name="it-IT.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Reimposta applicazione</value>
+    <value>Reimposta applicazione…</value>
   </data>
   <data name="it-IT.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Disattiva gli stili visivi</value>
@@ -4552,7 +4552,7 @@
     <value>Impressão: Concluído</value>
   </data>
   <data name="pt-PT.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Repor a aplicação</value>
+    <value>Repor a aplicação…</value>
   </data>
   <data name="pt-PT.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Desativar estilos visuais</value>
@@ -5086,7 +5086,7 @@
     <value>Drukowanie: Zakończono</value>
   </data>
   <data name="pl-PL.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Zresetuj aplikację</value>
+    <value>Zresetuj aplikację…</value>
   </data>
   <data name="pl-PL.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Wyłącz style wizualne</value>
@@ -5620,7 +5620,7 @@
     <value>Tlač: Dokončené</value>
   </data>
   <data name="sk-SK.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Reset aplikácie</value>
+    <value>Reset aplikácie…</value>
   </data>
   <data name="sk-SK.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Zakázať vizuálne štýly</value>
@@ -6154,7 +6154,7 @@
     <value>Udskrivning: Afsluttet</value>
   </data>
   <data name="da-DK.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Nulstil programmet</value>
+    <value>Nulstil programmet…</value>
   </data>
   <data name="da-DK.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Deaktiver visuelle typografier</value>
@@ -6688,7 +6688,7 @@
     <value>Tulostus: Valmis</value>
   </data>
   <data name="fi-FI.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Nollaa sovellus</value>
+    <value>Nollaa sovellus…</value>
   </data>
   <data name="fi-FI.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Poista visuaaliset tyylit käytöstä</value>
@@ -7222,7 +7222,7 @@
     <value>Prentun: Lokið</value>
   </data>
   <data name="is-IS.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Endurstilla forritið</value>
+    <value>Endurstilla forritið…</value>
   </data>
   <data name="is-IS.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Slökkva á útlitsstílum</value>
@@ -7756,7 +7756,7 @@
     <value>Utskrift: Fullført</value>
   </data>
   <data name="nb-NO.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Tilbakestill programmet</value>
+    <value>Tilbakestill programmet…</value>
   </data>
   <data name="nb-NO.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Deaktiver visuelle stiler</value>
@@ -8290,7 +8290,7 @@
     <value>Utskrift: Slutfört</value>
   </data>
   <data name="sv-SE.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Återställ programmet</value>
+    <value>Återställ programmet…</value>
   </data>
   <data name="sv-SE.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Inaktivera visuella format</value>
@@ -8824,7 +8824,7 @@
     <value>Yazdırma: Tamamlandı</value>
   </data>
   <data name="tr-TR.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Uygulamayı sıfırla</value>
+    <value>Uygulamayı sıfırla…</value>
   </data>
   <data name="tr-TR.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Görsel stilleri devre dışı bırak</value>
@@ -9358,7 +9358,7 @@
     <value>Printimine: Lõpetatud</value>
   </data>
   <data name="et-EE.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Lähtesta rakendus</value>
+    <value>Lähtesta rakendus…</value>
   </data>
   <data name="et-EE.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Keela visuaalsed laadid</value>
@@ -9892,7 +9892,7 @@
     <value>Priontáil: Críochnaithe</value>
   </data>
   <data name="ga-IE.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Athshocraigh an feidhmchlár</value>
+    <value>Athshocraigh an feidhmchlár…</value>
   </data>
   <data name="ga-IE.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Díchumasaigh stíleanna amhairc</value>
@@ -10426,7 +10426,7 @@
     <value>Spausdinimas: Baigta</value>
   </data>
   <data name="lt-LT.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Atkurti pradinę programos būseną</value>
+    <value>Atkurti pradinę programos būseną…</value>
   </data>
   <data name="lt-LT.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Išjungti vaizdinius stilius</value>
@@ -10960,7 +10960,7 @@
     <value>Drukāšana: Pabeigts</value>
   </data>
   <data name="lv-LV.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Atiestatīt lietotni</value>
+    <value>Atiestatīt lietotni…</value>
   </data>
   <data name="lv-LV.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Atspējot vizuālos stilus</value>
@@ -11494,7 +11494,7 @@
     <value>Nyomtatás: Befejezve</value>
   </data>
   <data name="hu-HU.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Alkalmazás alaphelyzetbe állítása</value>
+    <value>Alkalmazás alaphelyzetbe állítása…</value>
   </data>
   <data name="hu-HU.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Vizuális stílusok letiltása</value>
@@ -12028,7 +12028,7 @@
     <value>Stampar: Tlesta</value>
   </data>
   <data name="mt-MT.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Irrisettja l-applikazzjoni</value>
+    <value>Irrisettja l-applikazzjoni…</value>
   </data>
   <data name="mt-MT.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Iddiżattiva l-istili viżivi</value>
@@ -12562,7 +12562,7 @@
     <value>Afdrukken: Voltooid</value>
   </data>
   <data name="nl-NL.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Toepassing opnieuw instellen</value>
+    <value>Toepassing opnieuw instellen…</value>
   </data>
   <data name="nl-NL.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Visuele stijlen uitschakelen</value>
@@ -13096,7 +13096,7 @@
     <value>Imprimare: Finalizat</value>
   </data>
   <data name="ro-RO.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Resetează aplicația</value>
+    <value>Resetează aplicația…</value>
   </data>
   <data name="ro-RO.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Dezactivează stilurile vizuale</value>
@@ -13630,7 +13630,7 @@
     <value>Εκτύπωση: Ολοκληρώθηκε</value>
   </data>
   <data name="el-GR.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Επαναφορά της εφαρμογής</value>
+    <value>Επαναφορά της εφαρμογής…</value>
   </data>
   <data name="el-GR.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Απενεργοποίηση οπτικών στυλ</value>
@@ -14164,7 +14164,7 @@
     <value>Štampanje: Završeno</value>
   </data>
   <data name="bs-Latn-BA.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Resetuj aplikaciju</value>
+    <value>Resetuj aplikaciju…</value>
   </data>
   <data name="bs-Latn-BA.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Onemogući vizuelne stilove</value>
@@ -14698,7 +14698,7 @@
     <value>Ispis: Završeno</value>
   </data>
   <data name="hr-HR.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Ponovno postavi aplikaciju</value>
+    <value>Ponovno postavi aplikaciju…</value>
   </data>
   <data name="hr-HR.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Onemogući vizualne stilove</value>
@@ -15232,7 +15232,7 @@
     <value>Tiskanje: Končano</value>
   </data>
   <data name="sl-SI.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Ponastavi aplikacijo</value>
+    <value>Ponastavi aplikacijo…</value>
   </data>
   <data name="sl-SI.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Onemogoči vizualne sloge</value>
@@ -15766,7 +15766,7 @@
     <value>Štampanje: Završeno</value>
   </data>
   <data name="sr-Latn-ME.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Resetuj aplikaciju</value>
+    <value>Resetuj aplikaciju…</value>
   </data>
   <data name="sr-Latn-ME.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Onemogući vizuelne stilove</value>
@@ -16300,7 +16300,7 @@
     <value>Друк: Завершана</value>
   </data>
   <data name="be-BY.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Скінуць налады праграмы</value>
+    <value>Скінуць налады праграмы…</value>
   </data>
   <data name="be-BY.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Адключыць візуальныя стылі</value>
@@ -16834,7 +16834,7 @@
     <value>Печат: Завършено</value>
   </data>
   <data name="bg-BG.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Нулиране на приложението</value>
+    <value>Нулиране на приложението…</value>
   </data>
   <data name="bg-BG.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Изключване на визуалните стилове</value>
@@ -17368,7 +17368,7 @@
     <value>Печатење: Завршено</value>
   </data>
   <data name="mk-MK.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Ресетирај ја апликацијата</value>
+    <value>Ресетирај ја апликацијата…</value>
   </data>
   <data name="mk-MK.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Оневозможи визуелни стилови</value>
@@ -17902,7 +17902,7 @@
     <value>Штампање: Завршено</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Ресетуј апликацију</value>
+    <value>Ресетуј апликацију…</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Онемогући визуелне стилове</value>
@@ -18436,7 +18436,7 @@
     <value>Друк: Завершено</value>
   </data>
   <data name="uk-UA.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Скинути налаштування програми</value>
+    <value>Скинути налаштування програми…</value>
   </data>
   <data name="uk-UA.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Вимкнути візуальні стилі</value>
@@ -18970,7 +18970,7 @@
     <value>Печать: Завершено</value>
   </data>
   <data name="ru-RU.Resources.MenuItemApplicationReset" xml:space="preserve">
-    <value>Сбросить настройки приложения</value>
+    <value>Сбросить настройки приложения…</value>
   </data>
   <data name="ru-RU.Resources.MenuItemDisableThemes" xml:space="preserve">
     <value>Отключить визуальные стили</value>
@@ -21214,7 +21214,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Н&amp;айти предыдущее</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test příkazového řádku…</value>
+    <value>&amp;Test příkazového řádku</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Nápověda k &amp;příkazovému řádku</value>
@@ -21223,7 +21223,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Použít &amp;parametry</value>
   </data>
   <data name="en-US.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test command line…</value>
+    <value>&amp;Test command line</value>
   </data>
   <data name="en-US.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>&amp;Command-line help</value>
@@ -21232,7 +21232,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Apply &amp;parameters</value>
   </data>
   <data name="en-GB.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test command line…</value>
+    <value>&amp;Test command line</value>
   </data>
   <data name="en-GB.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>&amp;Command-line help</value>
@@ -21241,7 +21241,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Apply &amp;parameters</value>
   </data>
   <data name="en-AU.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test command line…</value>
+    <value>&amp;Test command line</value>
   </data>
   <data name="en-AU.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>&amp;Command-line help</value>
@@ -21250,7 +21250,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Apply &amp;parameters</value>
   </data>
   <data name="de-DE.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>Befehlszeile &amp;testen…</value>
+    <value>Befehlszeile &amp;testen</value>
   </data>
   <data name="de-DE.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Hilfe zur &amp;Befehlszeile</value>
@@ -21259,7 +21259,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Parameter übernehmen</value>
   </data>
   <data name="fr-FR.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Tester la ligne de commande…</value>
+    <value>&amp;Tester la ligne de commande</value>
   </data>
   <data name="fr-FR.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Aide sur la &amp;ligne de commande</value>
@@ -21268,7 +21268,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Appliquer les &amp;paramètres</value>
   </data>
   <data name="es-ES.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Probar la línea de comandos…</value>
+    <value>&amp;Probar la línea de comandos</value>
   </data>
   <data name="es-ES.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Ayuda de la &amp;línea de comandos</value>
@@ -21277,7 +21277,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Aplicar &amp;parámetros</value>
   </data>
   <data name="it-IT.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Prova riga di comando…</value>
+    <value>&amp;Prova riga di comando</value>
   </data>
   <data name="it-IT.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Guida alla &amp;riga di comando</value>
@@ -21286,7 +21286,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Applica &amp;parametri</value>
   </data>
   <data name="pt-PT.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Testar linha de comandos…</value>
+    <value>&amp;Testar linha de comandos</value>
   </data>
   <data name="pt-PT.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Ajuda da &amp;linha de comandos</value>
@@ -21295,7 +21295,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Aplicar &amp;parâmetros</value>
   </data>
   <data name="pl-PL.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test wiersza polecenia…</value>
+    <value>&amp;Test wiersza polecenia</value>
   </data>
   <data name="pl-PL.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Pomoc &amp;wiersza polecenia</value>
@@ -21304,7 +21304,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Zastosuj &amp;parametry</value>
   </data>
   <data name="sk-SK.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test príkazového riadka…</value>
+    <value>&amp;Test príkazového riadka</value>
   </data>
   <data name="sk-SK.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Pomocník k &amp;príkazovému riadku</value>
@@ -21313,7 +21313,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Použiť &amp;parametre</value>
   </data>
   <data name="da-DK.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test kommandolinjen…</value>
+    <value>&amp;Test kommandolinjen</value>
   </data>
   <data name="da-DK.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Hjælp til &amp;kommandolinjen</value>
@@ -21322,7 +21322,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Anvend &amp;parametre</value>
   </data>
   <data name="fi-FI.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Testaa komentoriviä…</value>
+    <value>&amp;Testaa komentoriviä</value>
   </data>
   <data name="fi-FI.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>&amp;Komentorivin ohje</value>
@@ -21331,7 +21331,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Käytä &amp;parametreja</value>
   </data>
   <data name="is-IS.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Prófa skipanalínu…</value>
+    <value>&amp;Prófa skipanalínu</value>
   </data>
   <data name="is-IS.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Hjálp fyrir &amp;skipanalínu</value>
@@ -21340,7 +21340,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Nota &amp;færibreytur</value>
   </data>
   <data name="nb-NO.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test kommandolinjen…</value>
+    <value>&amp;Test kommandolinjen</value>
   </data>
   <data name="nb-NO.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Hjelp for &amp;kommandolinjen</value>
@@ -21349,7 +21349,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Bruk &amp;parametere</value>
   </data>
   <data name="sv-SE.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Testa kommandoraden…</value>
+    <value>&amp;Testa kommandoraden</value>
   </data>
   <data name="sv-SE.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Hjälp om &amp;kommandoraden</value>
@@ -21358,7 +21358,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Använd &amp;parametrar</value>
   </data>
   <data name="tr-TR.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>Komut satırını &amp;sına…</value>
+    <value>Komut satırını &amp;sına</value>
   </data>
   <data name="tr-TR.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>&amp;Komut satırı yardımı</value>
@@ -21367,7 +21367,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Parametreleri uygula</value>
   </data>
   <data name="et-EE.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Testi käsurida…</value>
+    <value>&amp;Testi käsurida</value>
   </data>
   <data name="et-EE.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>&amp;Käsurea abi</value>
@@ -21376,7 +21376,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Rakenda &amp;parameetrid</value>
   </data>
   <data name="ga-IE.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Tástáil an líne ordaithe…</value>
+    <value>&amp;Tástáil an líne ordaithe</value>
   </data>
   <data name="ga-IE.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Cabhair don &amp;líne ordaithe</value>
@@ -21385,7 +21385,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Cuir na &amp;paraiméadair i bhfeidhm</value>
   </data>
   <data name="lt-LT.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Tikrinti komandų eilutę…</value>
+    <value>&amp;Tikrinti komandų eilutę</value>
   </data>
   <data name="lt-LT.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>&amp;Komandų eilutės žinynas</value>
@@ -21394,7 +21394,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Taikyti &amp;parametrus</value>
   </data>
   <data name="lv-LV.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Pārbaudīt komandrindu…</value>
+    <value>&amp;Pārbaudīt komandrindu</value>
   </data>
   <data name="lv-LV.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>&amp;Komandrindas palīdzība</value>
@@ -21403,7 +21403,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Lietot &amp;parametrus</value>
   </data>
   <data name="hu-HU.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Parancssor tesztelése…</value>
+    <value>&amp;Parancssor tesztelése</value>
   </data>
   <data name="hu-HU.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Parancssori &amp;súgó</value>
@@ -21412,7 +21412,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Paraméterek alkalmazása</value>
   </data>
   <data name="mt-MT.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Ittestja l-linja tal-kmand…</value>
+    <value>&amp;Ittestja l-linja tal-kmand</value>
   </data>
   <data name="mt-MT.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Għajnuna għal-&amp;linja tal-kmand</value>
@@ -21421,7 +21421,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Applika l-&amp;parametri</value>
   </data>
   <data name="nl-NL.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Opdrachtregel testen…</value>
+    <value>&amp;Opdrachtregel testen</value>
   </data>
   <data name="nl-NL.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Help voor de &amp;opdrachtregel</value>
@@ -21430,7 +21430,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Parameters toepassen</value>
   </data>
   <data name="ro-RO.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Testează linia de comandă…</value>
+    <value>&amp;Testează linia de comandă</value>
   </data>
   <data name="ro-RO.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Ajutor pentru &amp;linia de comandă</value>
@@ -21439,7 +21439,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Aplică &amp;parametrii</value>
   </data>
   <data name="el-GR.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Δοκιμή γραμμής εντολών…</value>
+    <value>&amp;Δοκιμή γραμμής εντολών</value>
   </data>
   <data name="el-GR.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Βοήθεια για τη &amp;γραμμή εντολών</value>
@@ -21448,7 +21448,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Εφαρμογή &amp;παραμέτρων</value>
   </data>
   <data name="bs-Latn-BA.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test komandne linije…</value>
+    <value>&amp;Test komandne linije</value>
   </data>
   <data name="bs-Latn-BA.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Pomoć za &amp;komandnu liniju</value>
@@ -21457,7 +21457,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Primijeni &amp;parametre</value>
   </data>
   <data name="hr-HR.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test naredbenog retka…</value>
+    <value>&amp;Test naredbenog retka</value>
   </data>
   <data name="hr-HR.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Pomoć za &amp;naredbeni redak</value>
@@ -21466,7 +21466,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Primijeni &amp;parametre</value>
   </data>
   <data name="sl-SI.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Preizkus ukazne vrstice…</value>
+    <value>&amp;Preizkus ukazne vrstice</value>
   </data>
   <data name="sl-SI.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Pomoč za &amp;ukazno vrstico</value>
@@ -21475,7 +21475,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Uporabi &amp;parametre</value>
   </data>
   <data name="sr-Latn-ME.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Test komandne linije…</value>
+    <value>&amp;Test komandne linije</value>
   </data>
   <data name="sr-Latn-ME.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Pomoć za &amp;komandnu liniju</value>
@@ -21484,7 +21484,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Primijeni &amp;parametre</value>
   </data>
   <data name="be-BY.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Праверыць камандны радок…</value>
+    <value>&amp;Праверыць камандны радок</value>
   </data>
   <data name="be-BY.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Даведка па &amp;камандным радку</value>
@@ -21493,7 +21493,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Ужыць &amp;параметры</value>
   </data>
   <data name="bg-BG.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Тест на командния ред…</value>
+    <value>&amp;Тест на командния ред</value>
   </data>
   <data name="bg-BG.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Помощ за &amp;командния ред</value>
@@ -21502,7 +21502,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Приложи &amp;параметрите</value>
   </data>
   <data name="mk-MK.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Тест на командната линија…</value>
+    <value>&amp;Тест на командната линија</value>
   </data>
   <data name="mk-MK.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Помош за &amp;командната линија</value>
@@ -21511,7 +21511,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Примени &amp;параметри</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Тест командне линије…</value>
+    <value>&amp;Тест командне линије</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Помоћ за &amp;командну линију</value>
@@ -21520,7 +21520,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Примени &amp;параметре</value>
   </data>
   <data name="uk-UA.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Перевірити командний рядок…</value>
+    <value>&amp;Перевірити командний рядок</value>
   </data>
   <data name="uk-UA.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Довідка з &amp;командного рядка</value>
@@ -21529,7 +21529,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Застосувати &amp;параметри</value>
   </data>
   <data name="ru-RU.Resources.MenuItemCommandLineTest" xml:space="preserve">
-    <value>&amp;Проверить командную строку…</value>
+    <value>&amp;Проверить командную строку</value>
   </data>
   <data name="ru-RU.Resources.MenuItemCommandLineHelp" xml:space="preserve">
     <value>Справка по &amp;командной строке</value>
@@ -21541,7 +21541,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Nás&amp;troje</value>
   </data>
   <data name="cs-CZ.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Reset &amp;hlavního formuláře</value>
+    <value>Reset &amp;hlavního formuláře...</value>
   </data>
   <data name="cs-CZ.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Opravdu chcete resetovat hlavní formulář?</value>
@@ -21553,7 +21553,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Tools</value>
   </data>
   <data name="en-US.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Reset &amp;main form</value>
+    <value>Reset &amp;main form…</value>
   </data>
   <data name="en-US.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Reset the main form?</value>
@@ -21565,7 +21565,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Tools</value>
   </data>
   <data name="en-GB.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Reset &amp;main form</value>
+    <value>Reset &amp;main form…</value>
   </data>
   <data name="en-GB.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Reset the main form?</value>
@@ -21577,7 +21577,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Tools</value>
   </data>
   <data name="en-AU.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Reset &amp;main form</value>
+    <value>Reset &amp;main form…</value>
   </data>
   <data name="en-AU.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Reset the main form?</value>
@@ -21589,7 +21589,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Werkzeuge</value>
   </data>
   <data name="de-DE.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>&amp;Hauptformular zurücksetzen</value>
+    <value>&amp;Hauptformular zurücksetzen…</value>
   </data>
   <data name="de-DE.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Möchten Sie das Hauptformular wirklich zurücksetzen?</value>
@@ -21601,7 +21601,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Outils</value>
   </data>
   <data name="fr-FR.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Réinitialiser le formulaire &amp;principal</value>
+    <value>Réinitialiser le formulaire &amp;principal…</value>
   </data>
   <data name="fr-FR.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Voulez-vous vraiment réinitialiser le formulaire principal ?</value>
@@ -21613,7 +21613,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Herramientas</value>
   </data>
   <data name="es-ES.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Restablecer el formulario &amp;principal</value>
+    <value>Restablecer el formulario &amp;principal…</value>
   </data>
   <data name="es-ES.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>¿Seguro que desea restablecer el formulario principal?</value>
@@ -21625,7 +21625,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Strumenti</value>
   </data>
   <data name="it-IT.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Ripristina il modulo &amp;principale</value>
+    <value>Ripristina il modulo &amp;principale…</value>
   </data>
   <data name="it-IT.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Ripristinare il modulo principale?</value>
@@ -21637,7 +21637,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Ferramentas</value>
   </data>
   <data name="pt-PT.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Repor formulário &amp;principal</value>
+    <value>Repor formulário &amp;principal…</value>
   </data>
   <data name="pt-PT.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Pretende repor o formulário principal?</value>
@@ -21649,7 +21649,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Narzędzia</value>
   </data>
   <data name="pl-PL.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Resetuj formularz &amp;główny</value>
+    <value>Resetuj formularz &amp;główny…</value>
   </data>
   <data name="pl-PL.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Czy na pewno zresetować formularz główny?</value>
@@ -21661,7 +21661,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>Nás&amp;troje</value>
   </data>
   <data name="sk-SK.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Resetovať &amp;hlavný formulár</value>
+    <value>Resetovať &amp;hlavný formulár…</value>
   </data>
   <data name="sk-SK.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Naozaj chcete resetovať hlavný formulár?</value>
@@ -21673,7 +21673,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Værktøjer</value>
   </data>
   <data name="da-DK.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Nulstil &amp;hovedformular</value>
+    <value>Nulstil &amp;hovedformular…</value>
   </data>
   <data name="da-DK.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Vil du nulstille hovedformularen?</value>
@@ -21685,7 +21685,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Työkalut</value>
   </data>
   <data name="fi-FI.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Palauta &amp;päälomake</value>
+    <value>Palauta &amp;päälomake…</value>
   </data>
   <data name="fi-FI.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Haluatko varmasti palauttaa päälomakkeen oletusarvot?</value>
@@ -21697,7 +21697,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Verkfæri</value>
   </data>
   <data name="is-IS.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Endurstilla &amp;aðalglugga</value>
+    <value>Endurstilla &amp;aðalglugga…</value>
   </data>
   <data name="is-IS.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Viltu endurstilla aðalgluggann?</value>
@@ -21709,7 +21709,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Verktøy</value>
   </data>
   <data name="nb-NO.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Tilbakestill &amp;hovedskjema</value>
+    <value>Tilbakestill &amp;hovedskjema…</value>
   </data>
   <data name="nb-NO.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Vil du tilbakestille hovedskjemaet?</value>
@@ -21721,7 +21721,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Verktyg</value>
   </data>
   <data name="sv-SE.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Återställ &amp;huvudformuläret</value>
+    <value>Återställ &amp;huvudformuläret…</value>
   </data>
   <data name="sv-SE.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Vill du återställa huvudformuläret?</value>
@@ -21733,7 +21733,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Araçlar</value>
   </data>
   <data name="tr-TR.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>&amp;Ana formu sıfırla</value>
+    <value>&amp;Ana formu sıfırla…</value>
   </data>
   <data name="tr-TR.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Ana formu sıfırlamak istediğinizden emin misiniz?</value>
@@ -21745,7 +21745,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Tööriistad</value>
   </data>
   <data name="et-EE.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Lähtesta &amp;põhivorm</value>
+    <value>Lähtesta &amp;põhivorm…</value>
   </data>
   <data name="et-EE.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Kas soovite põhivormi lähtestada?</value>
@@ -21757,7 +21757,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Uirlisí</value>
   </data>
   <data name="ga-IE.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Athshocraigh an &amp;phríomhfhoirm</value>
+    <value>Athshocraigh an &amp;phríomhfhoirm…</value>
   </data>
   <data name="ga-IE.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>An bhfuil tú cinnte gur mian leat an phríomhfhoirm a athshocrú?</value>
@@ -21769,7 +21769,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Įrankiai</value>
   </data>
   <data name="lt-LT.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Atkurti &amp;pagrindinę formą</value>
+    <value>Atkurti &amp;pagrindinę formą…</value>
   </data>
   <data name="lt-LT.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Ar tikrai norite atkurti pagrindinę formą?</value>
@@ -21781,7 +21781,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Rīki</value>
   </data>
   <data name="lv-LV.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Atiestatīt &amp;galveno veidlapu</value>
+    <value>Atiestatīt &amp;galveno veidlapu…</value>
   </data>
   <data name="lv-LV.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Vai tiešām vēlaties atiestatīt galveno veidlapu?</value>
@@ -21793,7 +21793,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Eszközök</value>
   </data>
   <data name="hu-HU.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>A &amp;főűrlap alaphelyzetbe állítása</value>
+    <value>A &amp;főűrlap alaphelyzetbe állítása…</value>
   </data>
   <data name="hu-HU.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Biztosan alaphelyzetbe állítja a főűrlapot?</value>
@@ -21805,7 +21805,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Għodod</value>
   </data>
   <data name="mt-MT.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Irrisettja l-formola &amp;prinċipali</value>
+    <value>Irrisettja l-formola &amp;prinċipali…</value>
   </data>
   <data name="mt-MT.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Żgur li trid tirrisettja l-formola prinċipali?</value>
@@ -21817,7 +21817,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Extra</value>
   </data>
   <data name="nl-NL.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>&amp;Hoofdformulier herstellen</value>
+    <value>&amp;Hoofdformulier herstellen…</value>
   </data>
   <data name="nl-NL.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Wilt u het hoofdformulier herstellen?</value>
@@ -21829,7 +21829,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Instrumente</value>
   </data>
   <data name="ro-RO.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Resetează formularul &amp;principal</value>
+    <value>Resetează formularul &amp;principal…</value>
   </data>
   <data name="ro-RO.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Sigur doriți să resetați formularul principal?</value>
@@ -21841,7 +21841,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Εργαλεία</value>
   </data>
   <data name="el-GR.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Επαναφορά της &amp;κύριας φόρμας</value>
+    <value>Επαναφορά της &amp;κύριας φόρμας…</value>
   </data>
   <data name="el-GR.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Θέλετε σίγουρα να επαναφέρετε την κύρια φόρμα;</value>
@@ -21853,7 +21853,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Alati</value>
   </data>
   <data name="bs-Latn-BA.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Resetuj &amp;glavni obrazac</value>
+    <value>Resetuj &amp;glavni obrazac…</value>
   </data>
   <data name="bs-Latn-BA.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Želite li zaista resetovati glavni obrazac?</value>
@@ -21865,7 +21865,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Alati</value>
   </data>
   <data name="hr-HR.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Vrati &amp;glavni obrazac na početne vrijednosti</value>
+    <value>Vrati &amp;glavni obrazac na početne vrijednosti…</value>
   </data>
   <data name="hr-HR.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Želite li zaista vratiti glavni obrazac na početne vrijednosti?</value>
@@ -21877,7 +21877,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Orodja</value>
   </data>
   <data name="sl-SI.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Ponastavi &amp;glavni obrazec</value>
+    <value>Ponastavi &amp;glavni obrazec…</value>
   </data>
   <data name="sl-SI.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Ali res želite ponastaviti glavni obrazec?</value>
@@ -21889,7 +21889,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Alati</value>
   </data>
   <data name="sr-Latn-ME.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Resetuj &amp;glavni obrazac</value>
+    <value>Resetuj &amp;glavni obrazac…</value>
   </data>
   <data name="sr-Latn-ME.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Želite li zaista da resetujete glavni obrazac?</value>
@@ -21901,7 +21901,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Інструменты</value>
   </data>
   <data name="be-BY.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Скінуць &amp;галоўную форму</value>
+    <value>Скінуць &amp;галоўную форму…</value>
   </data>
   <data name="be-BY.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Сапраўды скінуць галоўную форму?</value>
@@ -21913,7 +21913,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Инструменти</value>
   </data>
   <data name="bg-BG.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Нулиране на &amp;главния формуляр</value>
+    <value>Нулиране на &amp;главния формуляр…</value>
   </data>
   <data name="bg-BG.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Наистина ли искате да нулирате главния формуляр?</value>
@@ -21925,7 +21925,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Алатки</value>
   </data>
   <data name="mk-MK.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Ресетирај го &amp;главниот формулар</value>
+    <value>Ресетирај го &amp;главниот формулар…</value>
   </data>
   <data name="mk-MK.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Дали навистина сакате да го ресетирате главниот формулар?</value>
@@ -21937,7 +21937,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Алати</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Ресетуј &amp;главни образац</value>
+    <value>Ресетуј &amp;главни образац…</value>
   </data>
   <data name="sr-Cyrl-RS.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Желите ли заиста да ресетујете главни образац?</value>
@@ -21949,7 +21949,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Інструменти</value>
   </data>
   <data name="uk-UA.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Скинути &amp;головну форму</value>
+    <value>Скинути &amp;головну форму…</value>
   </data>
   <data name="uk-UA.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Справді скинути головну форму?</value>
@@ -21961,7 +21961,7 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
     <value>&amp;Инструменты</value>
   </data>
   <data name="ru-RU.Resources.MenuItemMainFormReset" xml:space="preserve">
-    <value>Сбросить &amp;главную форму</value>
+    <value>Сбросить &amp;главную форму…</value>
   </data>
   <data name="ru-RU.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
     <value>Вы действительно хотите сбросить главную форму?</value>
