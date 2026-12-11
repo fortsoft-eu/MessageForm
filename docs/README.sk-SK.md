@@ -27,7 +27,7 @@ miestnej vyrovnávacej pamäti zostavenia, takže riešenie možno zostaviť aj 
 Aplikácia sa distribuuje ako jediný súbor `MessageForm.exe`. Preklady, ikony a knižnica WebP pre x86 sú
 vložené priamo do spustiteľného súboru. Jazykové podpriečinky ani satelitné knižnice prostriedkov DLL nie sú
 potrebné. WebP sa rozbalí až pri prvom použití do vyrovnávacej pamäte v
-`%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Všetky štyri zostavenia používajú tú istú natívnu knižnicu, ak
+`%LOCALAPPDATA%/FortSoft/MessageForm`. Všetky štyri zostavenia používajú tú istú natívnu knižnicu, ak
 je jej obsah zhodný.
 
 `Resources/Resources.dll` je vstupom zostavenia, nie závislosťou pri behu aplikácie. Prípravný skript prečíta

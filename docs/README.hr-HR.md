@@ -25,7 +25,7 @@ lokalnu predmemoriju sastavljanja, pa je rješenje moguće sastaviti i s mrežno
 
 Aplikacija se distribuira kao jedna datoteka `MessageForm.exe`. Prijevodi, ikone i biblioteka WebP x86
 ugrađeni su u izvršnu datoteku. Nisu potrebne jezične mape ni satelitske DLL biblioteke resursa. WebP se
-raspakira tek pri prvoj upotrebi, u predmemoriju pod `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Sva četiri
+raspakira tek pri prvoj upotrebi, u predmemoriju pod `%LOCALAPPDATA%/FortSoft/MessageForm`. Sva četiri
 cilja ponovno koriste istu nativnu biblioteku kada je njezin sadržaj jednak.
 
 `Resources/Resources.dll` ulaz je sastavljanja, a ne ovisnost pri izvođenju. Pripremna skripta čita svih deset

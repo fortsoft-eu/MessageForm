@@ -25,7 +25,7 @@ koostamisvahemälu kaudu, mistõttu saab lahenduse koostada ka võrgujagamisest.
 
 Rakendust levitatakse ühe `MessageForm.exe` failina. Tõlked, ikoonid ja x86 WebP teek on täitmisfaili
 manustatud. Keelekaustu ega satelliitressursside DLL-faile pole vaja. WebP pakitakse lahti alles esimesel
-kasutamisel vahemällu asukohas `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Kõik neli sihtvarianti kasutavad
+kasutamisel vahemällu asukohas `%LOCALAPPDATA%/FortSoft/MessageForm`. Kõik neli sihtvarianti kasutavad
 sama omakooditeeki, kui selle sisu on sama.
 
 `Resources/Resources.dll` on koostamise sisend, mitte käitusaegne sõltuvus. Ettevalmistusskript loeb kõik

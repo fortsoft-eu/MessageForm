@@ -47,6 +47,11 @@ namespace MessageForm {
         private readonly ArgumentParser argumentParser;
 
         /// <summary>
+        /// Stores and restores the parser test window's placement.
+        /// </summary>
+        private readonly PersistWindowState persistWindowState;
+
+        /// <summary>
         /// Updates parser-test status messages and keyboard-state indicators.
         /// </summary>
         private readonly StatusStripHandler statusHandler;
@@ -93,7 +98,6 @@ namespace MessageForm {
                 Localization.GetText("CaptionInsert"));
             statusHandler.RegisterKeyIndicator(Keys.Scroll, labelScrl,
                 Localization.GetText("CaptionScrollLock"));
-            Disposed += new EventHandler(OnStatusDisposed);
             SubscribeEvents();
             StringBuilder stringBuilder = new StringBuilder()
                 .Append(Constants.CommandLineSwitchWC)
@@ -131,6 +135,9 @@ namespace MessageForm {
                 .Append(StaticMethods.EscapeArgument(Constants.ExampleOutputFilePath));
             textBox1.Text = stringBuilder.ToString();
             textBoxInput.Text = Constants.ExampleOutputFilePath;
+            persistWindowState = new PersistWindowState();
+            persistWindowState.Parent = this;
+            Disposed += new EventHandler(OnStatusDisposed);
         }
 
         /// <summary>
@@ -218,10 +225,11 @@ namespace MessageForm {
         private void OnCheckedChanged(object sender, EventArgs e) => SetCheckBoxes();
 
         /// <summary>
-        /// Releases the application's idle subscription when the form is disposed.
+        /// Releases window-state tracking and the application's idle subscription when the form is disposed.
         /// </summary>
         private void OnStatusDisposed(object sender, EventArgs e) {
             Application.Idle -= new EventHandler(OnApplicationIdle);
+            persistWindowState.Dispose();
         }
 
         /// <summary>

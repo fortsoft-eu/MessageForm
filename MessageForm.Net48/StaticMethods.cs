@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using System;
@@ -152,7 +152,12 @@ namespace MessageForm {
                     bitmap.Save(finePath, ImageFormat.Tiff);
                     break;
                 case Constants.ExtensionWebP:
-                    PackedResource.Load();
+                    string directory = Environment.GetFolderPath(
+                        Environment.SpecialFolder.LocalApplicationData);
+                    directory = Path.Combine(Path.Combine(directory, Application.CompanyName),
+                        Application.ProductName);
+                    string libraryPath = Path.Combine(directory, "libwebp.dll");
+                    PackedResource.Load(libraryPath);
                     using (WebP webP = new WebP()) {
                         File.WriteAllBytes(finePath, webP.EncodeLossless(bitmap));
                     }

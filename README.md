@@ -26,7 +26,7 @@ the solution can also be built from a network share.
 
 The application is distributed as a single `MessageForm.exe`. Translations, icons, and the x86 WebP library
 are embedded in the executable. No culture folders or satellite resource DLLs are required. WebP is extracted
-only when first needed, to a cache under `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. All four targets reuse
+only when first needed, directly into `%LOCALAPPDATA%/FortSoft/MessageForm` as `libwebp.dll`. All targets reuse
 the same native library when its contents match.
 
 `Resources/Resources.dll` is a build input, not a runtime dependency. The prepare script reads all ten icons,

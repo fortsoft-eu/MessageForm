@@ -135,9 +135,6 @@ namespace MessageForm {
             Icon = Program.ApplicationIcon;
             Text = Program.GetTitle();
             fileExtensionFilter = new FileExtensionFilter(settings.ExtensionFilterIndex);
-            persistWindowState = new PersistWindowState();
-            persistWindowState.Parent = this;
-            persistWindowState.DisableSavePosition = settings.MainFormCenterScreen;
             saveFileDialog = new SaveFileDialog() {
                 AddExtension = true,
                 CheckPathExists = true,
@@ -191,9 +188,13 @@ namespace MessageForm {
             Localization.Attach(this);
             layoutInitialized = true;
             AdjustLocalizedLayout();
+            persistWindowState = new PersistWindowState();
+            persistWindowState.Parent = this;
+            persistWindowState.DisableSavePosition = settings.MainFormCenterScreen;
             Localization.LanguageChanged += new EventHandler(OnLanguageChanged);
             Disposed += new EventHandler((sender, e) => {
                 Localization.LanguageChanged -= new EventHandler(OnLanguageChanged);
+                persistWindowState.Dispose();
             });
         }
 
@@ -287,10 +288,44 @@ namespace MessageForm {
                 FortSoft.Tools.MessageForm.BoxIcon.Warning);
             dialog.HelpRequested += new HelpEventHandler(OpenHelp);
             if (dialog.ShowDialog(this).Equals(DialogResult.Yes)) {
+                FindForm.CloseModeless();
+                HelpForm.CloseModeless();
+                AboutForm.CloseModeless();
                 settings.Clear();
                 suppressSaveData = true;
                 RestartApplication();
             }
+        }
+
+        /// <summary>
+        /// Confirms and restores the main form's dialog inputs without resetting application preferences.
+        /// </summary>
+        /// <param name="sender">The source of the event.</param>
+        /// <param name="e">The event data.</param>
+        private void MainFormReset(object sender, EventArgs e) {
+            StringBuilder message = new StringBuilder()
+                .Append(Localization.GetText("MessageMainFormResetWarningLine1"))
+                .Append(Environment.NewLine)
+                .Append(Localization.GetText("MessageMainFormResetWarningLine2"));
+            DialogResult result;
+            using (FortSoft.Tools.MessageForm confirmation = new FortSoft.Tools.MessageForm(this,
+                    message.ToString(), null, FortSoft.Tools.MessageForm.Buttons.YesNo,
+                    FortSoft.Tools.MessageForm.BoxIcon.Warning)) {
+                dialog = confirmation;
+                confirmation.HelpRequested += new HelpEventHandler(OpenHelp);
+                result = confirmation.ShowDialog(this);
+            }
+            dialog = null;
+            if (result != DialogResult.Yes) {
+                return;
+            }
+            using (Settings defaults = new Settings(load: false)) {
+                numericUpDown.Maximum = SystemInformation.VirtualScreen.Width;
+                ApplyDialogSettings(defaults);
+            }
+            pendingExportFileName = null;
+            statusHandler.SetMessage();
+            SaveSettings();
         }
 
         /// <summary>
@@ -321,6 +356,7 @@ namespace MessageForm {
             ToolStripMenuItem file = CreateMainMenuItem("MenuItemFile");
             ToolStripMenuItem view = CreateMainMenuItem("MenuItemView");
             ToolStripMenuItem options = CreateMainMenuItem("MenuItemOptions");
+            ToolStripMenuItem tools = CreateMainMenuItem("MenuItemTools");
             ToolStripMenuItem help = CreateMainMenuItem("MenuItemHelp");
             file.DropDownItems.AddRange(new ToolStripItem[] {
                 CreateMainMenuItem("MenuItemExport", new EventHandler(Export), Keys.Control | Keys.E),
@@ -335,14 +371,15 @@ namespace MessageForm {
                 new EventHandler(ShowDialog), Keys.F5));
             view.DropDownItems.Add(CreateMainMenuItem("MenuItemShowCode",
                 new EventHandler(ShowCode), Keys.F7));
-            view.DropDownItems.Add(new ToolStripSeparator());
-            view.DropDownItems.Add(CreateMainMenuItem("MenuItemCommandLineTest",
+            tools.DropDownItems.Add(CreateMainMenuItem("MenuItemCommandLineTest",
                 new EventHandler(ShowCommandLineTest)));
             if (settings.DisableThemes || settings.RenderWithVisualStyles) {
                 string key = settings.DisableThemes ? "MenuItemEnableThemes" : "MenuItemDisableThemes";
                 options.DropDownItems.Add(CreateMainMenuItem(key, new EventHandler(ToggleThemes),
                     Keys.Alt | Keys.F9));
             }
+            options.DropDownItems.Add(CreateMainMenuItem("MenuItemMainFormReset",
+                new EventHandler(MainFormReset)));
             options.DropDownItems.Add(CreateMainMenuItem("MenuItemApplicationReset",
                 new EventHandler(ApplicationReset)));
             options.DropDownItems.Add(new ToolStripSeparator());
@@ -372,7 +409,7 @@ namespace MessageForm {
             mainMenu.Items.CopyTo(previous, 0);
             mainMenu.SuspendLayout();
             mainMenu.Items.Clear();
-            mainMenu.Items.AddRange(new ToolStripItem[] { file, view, options, help });
+            mainMenu.Items.AddRange(new ToolStripItem[] { file, view, options, tools, help });
             mainMenu.ResumeLayout();
             foreach (ToolStripItem item in previous) {
                 item.Dispose();
@@ -738,32 +775,41 @@ namespace MessageForm {
         /// Applies saved dialog options and print settings to the demo controls.
         /// </summary>
         private void LoadSettings() {
-            textBox1.Text = settings.Caption;
-            textBox2.Text = settings.Text;
-            checkBox6.Checked = settings.ShowMessageBox;
-            if (!settings.UseCustomMenu) {
-                radioNativeMenu.Checked = true;
-            } else if (settings.UseContextMenuStrip) {
-                radioContextMenuStrip.Checked = true;
-            } else {
-                radioContextMenu.Checked = true;
-            }
-            checkBox5.Checked = settings.SetParentForm;
-            checkBox4.Checked = settings.SetNoWrap;
-            checkBox3.Checked = settings.SetMaximumWidth;
-            checkBox2.Checked = settings.DisplayHelpButton;
-            checkBox1.Checked = settings.BoxCenterScreen;
-            SetMaximumWidthValue(settings.MaximumWidth);
-            SelectDialogOption(groupBox1, (FortSoft.Tools.MessageForm.BoxIcon)settings.IconIndex);
-            SelectDialogOption(groupBox2, (FortSoft.Tools.MessageForm.Buttons)settings.ButtonsIndex);
-            SelectDialogOption(groupBox3,
-                (FortSoft.Tools.MessageForm.DefaultButton)settings.DefaultButtonIndex);
-            EnableControls();
-            CheckDefaultRadioButtons();
+            ApplyDialogSettings(settings);
             if (settings.MainFormCenterScreen) {
                 StartPosition = FormStartPosition.CenterScreen;
             }
             fileExtensionFilter.SetFilterIndex(settings.ExtensionFilterIndex);
+        }
+
+        /// <summary>
+        /// Applies saved or initial dialog values through the same main-form controls.
+        /// </summary>
+        /// <param name="source">The dialog values to display in the main form.</param>
+        private void ApplyDialogSettings(Settings source) {
+            textBox1.Text = source.Caption;
+            textBox2.Text = source.Text;
+            checkBox6.Checked = source.ShowMessageBox;
+            if (!source.UseCustomMenu) {
+                radioNativeMenu.Checked = true;
+            } else if (source.UseContextMenuStrip) {
+                radioContextMenuStrip.Checked = true;
+            } else {
+                radioContextMenu.Checked = true;
+            }
+            checkBox5.Checked = source.SetParentForm;
+            checkBox4.Checked = source.SetNoWrap;
+            checkBox3.Checked = source.SetMaximumWidth;
+            checkBox2.Checked = source.DisplayHelpButton;
+            checkBox1.Checked = source.BoxCenterScreen;
+            SetMaximumWidthValue(source.MaximumWidth);
+            SelectDialogOption(groupBox1, (FortSoft.Tools.MessageForm.BoxIcon)source.IconIndex);
+            SelectDialogOption(groupBox2, (FortSoft.Tools.MessageForm.Buttons)source.ButtonsIndex);
+            SelectDialogOption(groupBox3,
+                (FortSoft.Tools.MessageForm.DefaultButton)source.DefaultButtonIndex);
+            appearanceButtons[(int)source.DialogAppearance].Checked = true;
+            EnableControls();
+            CheckDefaultRadioButtons();
         }
 
         /// <summary>
@@ -1263,6 +1309,7 @@ namespace MessageForm {
                 form.PrintSettings = Program.PrintSettings;
 #endif
                 Localization.Attach(form, "CaptionAbout");
+                Program.RememberInformationWindow(form, false);
                 return form;
             } catch {
                 form.Dispose();
@@ -1422,6 +1469,7 @@ namespace MessageForm {
                 preferencesForm.HelpButtonClicked += new CancelEventHandler(OpenHelp);
                 preferencesForm.HelpRequested += new HelpEventHandler(OpenHelp);
                 preferencesForm.Settings = settings;
+                Program.RememberInformationWindow(preferencesForm, false);
                 dialog = preferencesForm;
                 try {
                     if (preferencesForm.ShowDialog(this) == DialogResult.OK) {

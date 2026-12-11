@@ -27,7 +27,7 @@ tinklo aplanko.
 
 Programa platinama kaip vienas `MessageForm.exe` failas. Vertimai, piktogramos ir x86 WebP biblioteka įterpti
 į vykdomąjį failą. Kalbų aplankų ar papildomų kalbinių išteklių DLL failų nereikia. WebP išskleidžiama tik
-pirmą kartą prireikus į podėlį po `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Visi keturi variantai
+pirmą kartą prireikus į podėlį po `%LOCALAPPDATA%/FortSoft/MessageForm`. Visi keturi variantai
 pakartotinai naudoja tą pačią savąją biblioteką, jei jos turinys sutampa.
 
 `Resources/Resources.dll` yra kompiliavimo įvesties failas, o ne vykdymo priklausomybė. Parengimo scenarijus

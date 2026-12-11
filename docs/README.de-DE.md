@@ -28,7 +28,7 @@ sodass die Projektmappe auch von einer Netzwerkfreigabe erstellt werden kann.
 Die Anwendung wird als einzelne Datei `MessageForm.exe` weitergegeben. Übersetzungen, Symbole und die
 x86-WebP-Bibliothek sind in die ausführbare Datei eingebettet. Sprachordner oder Satellitenassemblys für
 Ressourcen sind nicht erforderlich. WebP wird erst bei der ersten Verwendung in einen Cache unter
-`%LOCALAPPDATA%/FortSoft/MessageForm/Native` entpackt. Alle vier Ziele verwenden dieselbe native Bibliothek,
+`%LOCALAPPDATA%/FortSoft/MessageForm` entpackt. Alle vier Ziele verwenden dieselbe native Bibliothek,
 sofern deren Inhalt übereinstimmt.
 
 `Resources/Resources.dll` ist eine Eingabedatei für den Build und keine Laufzeitabhängigkeit. Das

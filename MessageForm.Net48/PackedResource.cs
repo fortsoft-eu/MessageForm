@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using System;
@@ -30,7 +30,6 @@ using System.Diagnostics;
 using System.IO;
 using System.IO.Compression;
 using System.Runtime.InteropServices;
-using System.Security.Cryptography;
 
 namespace MessageForm {
 
@@ -40,14 +39,14 @@ namespace MessageForm {
     internal static class PackedResource {
 
         /// <summary>
-        /// Names the DLL that the WebP wrapper imports.
-        /// </summary>
-        private const string LibraryFileName = "libwebp.dll";
-
-        /// <summary>
         /// Names the compressed manifest resource that contains the WebP DLL.
         /// </summary>
         private const string PackedResourceName = "IDR_LIBRARY_WEBP";
+
+        /// <summary>
+        /// Replaces the fixed DLL path only after the complete temporary file has been written.
+        /// </summary>
+        private const int ReplaceExisting = 0x0001, WriteThrough = 0x0008;
 
         /// <summary>
         /// Identifies the shared packed resource format and bounds its uncompressed size.
@@ -79,22 +78,35 @@ namespace MessageForm {
         private static extern IntPtr LoadLibrary(string path);
 
         /// <summary>
+        /// Publishes a complete temporary DLL at the destination selected by the application.
+        /// </summary>
+        /// <param name="source">The temporary file containing the complete DLL.</param>
+        /// <param name="destination">The fixed path of the extracted DLL.</param>
+        /// <param name="flags">The native replacement and write-through options.</param>
+        /// <returns>True if the file is moved successfully.</returns>
+        [DllImport("kernel32.dll", EntryPoint = "MoveFileExW", CharSet = CharSet.Unicode,
+            SetLastError = true)]
+        private static extern bool MoveFile(string source, string destination, int flags);
+
+        /// <summary>
         /// Loads the embedded library once, when an export first needs it.
         /// </summary>
-        internal static void Load() {
+        /// <param name="path">The complete native-library path selected by the application.</param>
+        internal static void Load(string path) {
             lock (loadSync) {
                 if (loaded) {
                     return;
                 }
-                LoadEmbeddedLibrary();
+                LoadEmbeddedLibrary(path);
                 loaded = true;
             }
         }
 
         /// <summary>
-        /// Extracts the embedded bytes under the module name used by the shared WebP wrapper.
+        /// Extracts and loads the embedded bytes at the path supplied by the application.
         /// </summary>
-        private static void LoadEmbeddedLibrary() {
+        /// <param name="path">The complete native-library path selected by the application.</param>
+        private static void LoadEmbeddedLibrary(string path) {
             byte[] bytes;
             using (Stream input = typeof(PackedResource).Assembly.GetManifestResourceStream(
                     PackedResourceName)) {
@@ -103,18 +115,11 @@ namespace MessageForm {
                 }
                 bytes = UnpackLibraryBytes(input);
             }
-            string hash;
-            using (SHA256 algorithm = SHA256.Create()) {
-                hash = BitConverter.ToString(algorithm.ComputeHash(bytes)).Replace("-", string.Empty);
-            }
-            string directory = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
-            directory = Path.Combine(Path.Combine(directory, "FortSoft"), "MessageForm");
-            directory = Path.Combine(directory, "Native");
-            directory = Path.Combine(directory, hash);
+            uint checksum = ComputeCrc32(bytes);
+            string directory = Path.GetDirectoryName(path);
             Directory.CreateDirectory(directory);
-            string path = Path.Combine(directory, LibraryFileName);
-            if (!File.Exists(path)) {
-                Extract(bytes, path, directory);
+            if (!LibraryMatches(path, bytes.Length, checksum)) {
+                Extract(bytes, path, directory, checksum);
             }
             if (LoadLibrary(path) == IntPtr.Zero) {
                 throw new Win32Exception(Marshal.GetLastWin32Error(),
@@ -166,22 +171,46 @@ namespace MessageForm {
         }
 
         /// <summary>
-        /// Writes the embedded library to a temporary file before publishing it at the cache path.
+        /// Checks whether the extracted DLL has the embedded library's length and CRC32.
+        /// </summary>
+        /// <param name="path">The fixed path of the extracted DLL.</param>
+        /// <param name="size">The expected uncompressed length.</param>
+        /// <param name="checksum">The expected CRC32 of the DLL.</param>
+        /// <returns>True if the existing file matches the embedded library.</returns>
+        private static bool LibraryMatches(string path, int size, uint checksum) {
+            if (!File.Exists(path)) {
+                return false;
+            }
+            using (FileStream input = new FileStream(path, FileMode.Open, FileAccess.Read,
+                    FileShare.Read | FileShare.Delete)) {
+                if (input.Length != size) {
+                    return false;
+                }
+                using (BinaryReader reader = new BinaryReader(input)) {
+                    byte[] bytes = reader.ReadBytes(size);
+                    return bytes.Length == size && ComputeCrc32(bytes) == checksum;
+                }
+            }
+        }
+
+        /// <summary>
+        /// Writes the embedded library to a temporary file before publishing it at the fixed path.
         /// </summary>
         /// <param name="bytes">The embedded library contents to write.</param>
         /// <param name="path">The final path of the extracted DLL.</param>
         /// <param name="directory">The directory used for extraction.</param>
-        private static void Extract(byte[] bytes, string path, string directory) {
+        /// <param name="checksum">The expected CRC32 of the DLL.</param>
+        private static void Extract(byte[] bytes, string path, string directory, uint checksum) {
             string temporary = Path.Combine(directory, Guid.NewGuid().ToString("N") + ".tmp");
             try {
                 File.WriteAllBytes(temporary, bytes);
-                try {
-                    File.Move(temporary, path);
-                } catch (IOException exception) {
-                    if (!File.Exists(path)) {
-                        throw;
+                if (!MoveFile(temporary, path, ReplaceExisting | WriteThrough)) {
+                    int error = Marshal.GetLastWin32Error();
+                    if (!LibraryMatches(path, bytes.Length, checksum)) {
+                        throw new Win32Exception(error, "Publishing embedded libwebp failed: " + path);
                     }
-                    Trace.TraceInformation("Another process extracted libwebp: {0}", exception);
+                    Trace.TraceInformation("Another process extracted libwebp; move returned error {0}.",
+                        error);
                 }
             } finally {
                 if (File.Exists(temporary)) {

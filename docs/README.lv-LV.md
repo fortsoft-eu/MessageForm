@@ -26,7 +26,7 @@ vietējā kompilēšanas kešatmiņā, tāpēc risinājumu var kompilēt arī no
 
 Lietotni izplata kā vienu `MessageForm.exe` failu. Tulkojumi, ikonas un x86 WebP bibliotēka ir iegulti
 izpildāmajā failā. Nav vajadzīgas valodu mapes vai satelīta resursu DLL bibliotēkas. WebP tiek izpakota tikai
-pirmajā lietošanas reizē kešatmiņā zem `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Visi četri mērķi
+pirmajā lietošanas reizē kešatmiņā zem `%LOCALAPPDATA%/FortSoft/MessageForm`. Visi četri mērķi
 atkārtoti izmanto vienu un to pašu natīvo bibliotēku, ja tās saturs sakrīt.
 
 `Resources/Resources.dll` ir kompilēšanas ievade, nevis izpildlaika atkarība. Sagatavošanas skripts nolasa

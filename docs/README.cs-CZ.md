@@ -26,7 +26,7 @@ v místní mezipaměti sestavení, takže lze řešení sestavit i ze síťovéh
 
 Aplikace se distribuuje jako jediný soubor `MessageForm.exe`. Překlady, ikony a knihovna WebP pro x86 jsou
 vloženy přímo do spustitelného souboru. Nejsou potřeba jazykové podsložky ani satelitní knihovny prostředků
-DLL. WebP se rozbalí až při prvním použití do mezipaměti v `%LOCALAPPDATA%/FortSoft/MessageForm/Native`.
+DLL. WebP se rozbalí až při prvním použití do mezipaměti v `%LOCALAPPDATA%/FortSoft/MessageForm`.
 Všechna čtyři cílení používají tutéž nativní knihovnu, pokud je její obsah shodný.
 
 `Resources/Resources.dll` je vstupem sestavení, nikoli závislostí pro běh aplikace. Přípravný skript přečte

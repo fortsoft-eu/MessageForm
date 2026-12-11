@@ -228,7 +228,7 @@ namespace MessageForm {
             this.label9.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.label9.Location = new System.Drawing.Point(12, 384);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(281, 2);
+            this.label9.Size = new System.Drawing.Size(260, 2);
             this.label9.TabIndex = 22;
             // 
             // label10
@@ -390,7 +390,7 @@ namespace MessageForm {
             | System.Windows.Forms.AnchorStyles.Right)));
             this.textBox1.Location = new System.Drawing.Point(150, 12);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(143, 20);
+            this.textBox1.Size = new System.Drawing.Size(122, 20);
             this.textBox1.TabIndex = 1;
             // 
             // textBoxOutput
@@ -400,7 +400,7 @@ namespace MessageForm {
             this.textBoxOutput.Location = new System.Drawing.Point(150, 447);
             this.textBoxOutput.Name = "textBoxOutput";
             this.textBoxOutput.ReadOnly = true;
-            this.textBoxOutput.Size = new System.Drawing.Size(143, 20);
+            this.textBoxOutput.Size = new System.Drawing.Size(122, 20);
             this.textBoxOutput.TabIndex = 27;
             // 
             // textBox2
@@ -410,7 +410,7 @@ namespace MessageForm {
             this.textBox2.Location = new System.Drawing.Point(150, 38);
             this.textBox2.Name = "textBox2";
             this.textBox2.ReadOnly = true;
-            this.textBox2.Size = new System.Drawing.Size(143, 20);
+            this.textBox2.Size = new System.Drawing.Size(122, 20);
             this.textBox2.TabIndex = 3;
             // 
             // textBoxInput
@@ -419,7 +419,7 @@ namespace MessageForm {
             | System.Windows.Forms.AnchorStyles.Right)));
             this.textBoxInput.Location = new System.Drawing.Point(150, 421);
             this.textBoxInput.Name = "textBoxInput";
-            this.textBoxInput.Size = new System.Drawing.Size(143, 20);
+            this.textBoxInput.Size = new System.Drawing.Size(122, 20);
             this.textBoxInput.TabIndex = 25;
             // 
             // textBox3
@@ -429,7 +429,7 @@ namespace MessageForm {
             this.textBox3.Location = new System.Drawing.Point(150, 64);
             this.textBox3.Name = "textBox3";
             this.textBox3.ReadOnly = true;
-            this.textBox3.Size = new System.Drawing.Size(143, 20);
+            this.textBox3.Size = new System.Drawing.Size(122, 20);
             this.textBox3.TabIndex = 5;
             // 
             // textBox4
@@ -439,7 +439,7 @@ namespace MessageForm {
             this.textBox4.Location = new System.Drawing.Point(150, 90);
             this.textBox4.Name = "textBox4";
             this.textBox4.ReadOnly = true;
-            this.textBox4.Size = new System.Drawing.Size(143, 20);
+            this.textBox4.Size = new System.Drawing.Size(122, 20);
             this.textBox4.TabIndex = 7;
             // 
             // textBox5
@@ -449,7 +449,7 @@ namespace MessageForm {
             this.textBox5.Location = new System.Drawing.Point(150, 116);
             this.textBox5.Name = "textBox5";
             this.textBox5.ReadOnly = true;
-            this.textBox5.Size = new System.Drawing.Size(143, 20);
+            this.textBox5.Size = new System.Drawing.Size(122, 20);
             this.textBox5.TabIndex = 9;
             // 
             // textBox6
@@ -459,7 +459,7 @@ namespace MessageForm {
             this.textBox6.Location = new System.Drawing.Point(150, 142);
             this.textBox6.Name = "textBox6";
             this.textBox6.ReadOnly = true;
-            this.textBox6.Size = new System.Drawing.Size(143, 20);
+            this.textBox6.Size = new System.Drawing.Size(122, 20);
             this.textBox6.TabIndex = 11;
             // 
             // textBox7
@@ -469,7 +469,7 @@ namespace MessageForm {
             this.textBox7.Location = new System.Drawing.Point(150, 168);
             this.textBox7.Name = "textBox7";
             this.textBox7.ReadOnly = true;
-            this.textBox7.Size = new System.Drawing.Size(143, 20);
+            this.textBox7.Size = new System.Drawing.Size(122, 20);
             this.textBox7.TabIndex = 13;
             // 
             // textBox8
@@ -479,7 +479,7 @@ namespace MessageForm {
             this.textBox8.Location = new System.Drawing.Point(150, 194);
             this.textBox8.Name = "textBox8";
             this.textBox8.ReadOnly = true;
-            this.textBox8.Size = new System.Drawing.Size(143, 20);
+            this.textBox8.Size = new System.Drawing.Size(122, 20);
             this.textBox8.TabIndex = 15;
             // 
             // ArgumentParserForm

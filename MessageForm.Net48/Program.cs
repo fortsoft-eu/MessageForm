@@ -242,6 +242,7 @@ namespace MessageForm {
             form.Error += new System.Threading.ThreadExceptionEventHandler(
                 (sender, e) => ErrorLog.WriteLine(e.Exception));
             Localization.Attach(form, "CaptionUpdateCheck");
+            RememberInformationWindow(form, false);
             return form;
         }
 
@@ -271,6 +272,7 @@ namespace MessageForm {
                     e.Handled = true;
                 });
                 Localization.Attach(form, "CaptionFind");
+                RememberInformationWindow(form, true);
                 return form;
             };
             try {
@@ -347,11 +349,29 @@ namespace MessageForm {
                 form.PrintSettings = PrintSettings;
 #endif
                 Localization.Attach(form, "CaptionHelp");
+                RememberInformationWindow(form, false);
                 return form;
             } catch {
                 form.Dispose();
                 throw;
             }
+        }
+
+        /// <summary>
+        /// Associates the supplied information window with its placement tracker.
+        /// </summary>
+        /// <param name="form">The initialized form whose placement is stored and restored.</param>
+        /// <param name="fixedHeight">Whether the form retains its current height.</param>
+        internal static void RememberInformationWindow(Form form, bool fixedHeight) {
+            PersistWindowState placement = new PersistWindowState {
+                DetectionOptions = PersistWindowState.WindowDetectionOptions.NoDetection,
+                FixHeight = fixedHeight,
+                AllowSaveTopMost = false
+            };
+            placement.Error += new EventHandler<PersistWindowStateEventArgs>(
+                (sender, e) => ErrorLog.WriteLine(e.Exception));
+            form.Disposed += new EventHandler((sender, e) => placement.Dispose());
+            placement.Parent = form;
         }
     }
 }

@@ -27,7 +27,7 @@ gyorsítótáron keresztül történik, ezért a megoldás hálózati megosztás
 
 Az alkalmazás egyetlen `MessageForm.exe` fájlként terjeszthető. A fordítások, az ikonok és az x86-os
 WebP-könyvtár a futtatható fájlba vannak ágyazva. Nincs szükség nyelvi mappákra vagy külön erőforrás-DLL-ekre.
-A WebP csak az első használatkor csomagolódik ki a `%LOCALAPPDATA%/FortSoft/MessageForm/Native` alatti
+A WebP csak az első használatkor csomagolódik ki a `%LOCALAPPDATA%/FortSoft/MessageForm` alatti
 gyorsítótárba. Mind a négy célverzió ugyanazt a natív könyvtárat használja újra, ha annak tartalma azonos.
 
 A `Resources/Resources.dll` fordítási bemenet, nem futásidejű függőség. Az előkészítő szkript mind a tíz ikont

@@ -26,7 +26,7 @@ paikallisen koostevälimuistin kautta, joten ratkaisun voi koostaa myös verkkoj
 
 Sovellus jaetaan yhtenä `MessageForm.exe`-tiedostona. Käännökset, kuvakkeet ja x86-WebP-kirjasto on upotettu
 suoritettavaan tiedostoon. Kielikansioita tai resurssien satelliitti-DLL-tiedostoja ei tarvita. WebP puretaan
-vasta ensimmäisellä käyttökerralla välimuistiin polun `%LOCALAPPDATA%/FortSoft/MessageForm/Native` alle.
+vasta ensimmäisellä käyttökerralla välimuistiin polun `%LOCALAPPDATA%/FortSoft/MessageForm` alle.
 Kaikki neljä kohdetta käyttävät samaa natiivikirjastoa, jos sen sisältö on sama.
 
 `Resources/Resources.dll` on koostamisen lähtötiedosto, ei ajonaikainen riippuvuus. Valmisteluskripti lukee

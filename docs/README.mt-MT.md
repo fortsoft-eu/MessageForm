@@ -27,7 +27,7 @@ ta’ cache lokali tal-bini, għalhekk is-soluzzjoni tista’ tinbena wkoll minn
 L-applikazzjoni titqassam bħala fajl wieħed `MessageForm.exe`. It-traduzzjonijiet, l-ikoni u l-librerija WebP
 x86 huma inkorporati fil-fajl eżegwibbli. Mhumiex meħtieġa folders tal-lingwi jew DLL satelliti tar-riżorsi.
 WebP tiġi estratta biss meta tintuża għall-ewwel darba, f’cache taħt
-`%LOCALAPPDATA%/FortSoft/MessageForm/Native`. L-erba’ miri jerġgħu jużaw l-istess librerija nattiva meta
+`%LOCALAPPDATA%/FortSoft/MessageForm`. L-erba’ miri jerġgħu jużaw l-istess librerija nattiva meta
 l-kontenut tagħha jkun identiku.
 
 `Resources/Resources.dll` huwa input għall-bini, mhux dipendenza waqt it-tħaddim. L-iskript ta’ preparazzjoni

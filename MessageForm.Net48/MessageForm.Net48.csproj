@@ -40,6 +40,9 @@
     <ApplicationIcon>obj\$(Configuration)\Application.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="ArgumentParserForm.resx">
+      <DependentUpon>ArgumentParserForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="obj\$(Configuration)\Icon0.ico">
       <LogicalName>MessageForm.Icons.0.ico</LogicalName>
       <WithCulture>false</WithCulture>

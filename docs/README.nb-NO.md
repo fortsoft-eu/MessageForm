@@ -25,7 +25,7 @@ gjennom en lokal byggbuffer, slik at løsningen også kan bygges fra en nettverk
 
 Programmet distribueres som én `MessageForm.exe`. Oversettelser, ikoner og x86-WebP-biblioteket er innebygd i
 den kjørbare filen. Språkmapper og satellitt-DLL-er med ressurser er ikke nødvendige. WebP pakkes bare ut når
-det brukes første gang, til en buffer under `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Alle fire mål
+det brukes første gang, til en buffer under `%LOCALAPPDATA%/FortSoft/MessageForm`. Alle fire mål
 gjenbruker det samme native biblioteket når innholdet er identisk.
 
 `Resources/Resources.dll` er inndata til byggingen, ikke en avhengighet ved kjøring. Klargjøringsskriptet

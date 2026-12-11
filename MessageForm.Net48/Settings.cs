@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using FortSoft.Tools;
@@ -47,11 +47,14 @@ namespace MessageForm {
         public event EventHandler Saved;
 
         /// <summary>
-        /// Creates the registry-settings provider and loads the saved demo preferences.
+        /// Creates the settings provider and optionally loads the saved demo preferences.
         /// </summary>
-        public Settings() {
+        /// <param name="load">Whether to load saved values instead of retaining the initial defaults.</param>
+        public Settings(bool load = true) {
             persistentSettings = new PersistentSettings();
-            Load();
+            if (load) {
+                Load();
+            }
         }
 
         /// <summary>

@@ -26,7 +26,7 @@ een lokale bouwcache verwerkt, zodat de oplossing ook vanaf een netwerkshare kan
 
 De toepassing wordt verspreid als één `MessageForm.exe`. Vertalingen, pictogrammen en de x86-WebP-bibliotheek
 zijn in het uitvoerbare bestand opgenomen. Taalmappen en satelliet-DLL's met resources zijn niet nodig. WebP
-wordt pas bij het eerste gebruik uitgepakt naar een cache onder `%LOCALAPPDATA%/FortSoft/MessageForm/Native`.
+wordt pas bij het eerste gebruik uitgepakt naar een cache onder `%LOCALAPPDATA%/FortSoft/MessageForm`.
 Alle vier doelen hergebruiken dezelfde native bibliotheek wanneer de inhoud overeenkomt.
 
 `Resources/Resources.dll` is een invoerbestand voor het bouwen, geen afhankelijkheid tijdens de uitvoering.

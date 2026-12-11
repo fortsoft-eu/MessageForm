@@ -28,7 +28,7 @@ udziału sieciowego.
 Aplikacja jest rozpowszechniana jako pojedynczy plik `MessageForm.exe`. Tłumaczenia, ikony i biblioteka WebP
 x86 są osadzone w pliku wykonywalnym. Nie są wymagane foldery językowe ani satelitarne biblioteki DLL zasobów.
 WebP jest wypakowywana dopiero przy pierwszym użyciu, do pamięci podręcznej w
-`%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Wszystkie cztery kompilacje korzystają z tej samej biblioteki
+`%LOCALAPPDATA%/FortSoft/MessageForm`. Wszystkie cztery kompilacje korzystają z tej samej biblioteki
 natywnej, jeśli jej zawartość jest identyczna.
 
 `Resources/Resources.dll` jest plikiem wejściowym kompilacji, a nie zależnością wymaganą podczas działania.

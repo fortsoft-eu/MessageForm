@@ -28,7 +28,7 @@ freisin.
 Dáiltear an feidhmchlár mar chomhad aonair `MessageForm.exe`. Tá na haistriúcháin, na deilbhíní agus an
 leabharlann WebP x86 leabaithe sa chomhad inrite. Ní theastaíonn fillteáin teanga ná DLLanna satailíte
 acmhainní. Ní bhaintear WebP amach go dtí go dteastaíonn sí den chéad uair, i dtaisce faoi
-`%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Athúsáideann na ceithre sprioc an leabharlann dhúchasach chéanna
+`%LOCALAPPDATA%/FortSoft/MessageForm`. Athúsáideann na ceithre sprioc an leabharlann dhúchasach chéanna
 nuair atá an t-ábhar céanna iontu.
 
 Is ionchur don tógáil é `Resources/Resources.dll`, ní spleáchas le linn rite. Léann an script ullmhúcháin na

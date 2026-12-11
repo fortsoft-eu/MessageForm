@@ -28,7 +28,7 @@ un partage réseau.
 L’application est distribuée sous la forme d’un seul fichier `MessageForm.exe`. Les traductions, les icônes et
 la bibliothèque WebP x86 sont intégrées à l’exécutable. Aucun dossier de langue ni aucune DLL satellite de
 ressources n’est nécessaire. WebP est extrait uniquement lors de sa première utilisation, dans un cache sous
-`%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Les quatre cibles réutilisent la même bibliothèque native
+`%LOCALAPPDATA%/FortSoft/MessageForm`. Les quatre cibles réutilisent la même bibliothèque native
 lorsque son contenu est identique.
 
 `Resources/Resources.dll` est une entrée de compilation, pas une dépendance d’exécution. Le script de

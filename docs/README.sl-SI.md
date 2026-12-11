@@ -26,7 +26,7 @@ predpomnilnika gradnje, zato je mogoče rešitev zgraditi tudi iz omrežne mape 
 
 Aplikacija se distribuira kot ena datoteka `MessageForm.exe`. Prevodi, ikone in knjižnica WebP x86 so vdelani
 v izvršljivo datoteko. Jezikovne mape ali satelitske knjižnice DLL z viri niso potrebne. WebP se razširi šele
-ob prvi uporabi v predpomnilnik pod `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Vsi štirje cilji ponovno
+ob prvi uporabi v predpomnilnik pod `%LOCALAPPDATA%/FortSoft/MessageForm`. Vsi štirje cilji ponovno
 uporabljajo isto nativno knjižnico, če je njena vsebina enaka.
 
 `Resources/Resources.dll` je vhod gradnje in ne odvisnost med izvajanjem. Pripravljalni skript prebere vseh

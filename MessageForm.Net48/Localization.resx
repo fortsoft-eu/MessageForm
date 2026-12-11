@@ -21537,4 +21537,436 @@ Ctrl+E экспортирует снимок экрана в формате PNG,
   <data name="ru-RU.ArgumentParserForm.buttonApply.Text" xml:space="preserve">
     <value>Применить &amp;параметры</value>
   </data>
+  <data name="cs-CZ.Resources.MenuItemTools" xml:space="preserve">
+    <value>Nás&amp;troje</value>
+  </data>
+  <data name="cs-CZ.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Reset &amp;hlavního formuláře</value>
+  </data>
+  <data name="cs-CZ.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Opravdu chcete resetovat hlavní formulář?</value>
+  </data>
+  <data name="cs-CZ.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Všechna data zadaná do hlavního formuláře budou ztracena.</value>
+  </data>
+  <data name="en-US.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Tools</value>
+  </data>
+  <data name="en-US.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Reset &amp;main form</value>
+  </data>
+  <data name="en-US.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Reset the main form?</value>
+  </data>
+  <data name="en-US.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>All data entered in the main form will be lost.</value>
+  </data>
+  <data name="en-GB.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Tools</value>
+  </data>
+  <data name="en-GB.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Reset &amp;main form</value>
+  </data>
+  <data name="en-GB.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Reset the main form?</value>
+  </data>
+  <data name="en-GB.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>All data entered in the main form will be lost.</value>
+  </data>
+  <data name="en-AU.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Tools</value>
+  </data>
+  <data name="en-AU.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Reset &amp;main form</value>
+  </data>
+  <data name="en-AU.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Reset the main form?</value>
+  </data>
+  <data name="en-AU.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>All data entered in the main form will be lost.</value>
+  </data>
+  <data name="de-DE.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Werkzeuge</value>
+  </data>
+  <data name="de-DE.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>&amp;Hauptformular zurücksetzen</value>
+  </data>
+  <data name="de-DE.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Möchten Sie das Hauptformular wirklich zurücksetzen?</value>
+  </data>
+  <data name="de-DE.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Alle im Hauptformular eingegebenen Daten gehen verloren.</value>
+  </data>
+  <data name="fr-FR.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Outils</value>
+  </data>
+  <data name="fr-FR.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Réinitialiser le formulaire &amp;principal</value>
+  </data>
+  <data name="fr-FR.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Voulez-vous vraiment réinitialiser le formulaire principal ?</value>
+  </data>
+  <data name="fr-FR.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Toutes les données saisies dans le formulaire principal seront perdues.</value>
+  </data>
+  <data name="es-ES.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Herramientas</value>
+  </data>
+  <data name="es-ES.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Restablecer el formulario &amp;principal</value>
+  </data>
+  <data name="es-ES.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>¿Seguro que desea restablecer el formulario principal?</value>
+  </data>
+  <data name="es-ES.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Se perderán todos los datos introducidos en el formulario principal.</value>
+  </data>
+  <data name="it-IT.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Strumenti</value>
+  </data>
+  <data name="it-IT.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Ripristina il modulo &amp;principale</value>
+  </data>
+  <data name="it-IT.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Ripristinare il modulo principale?</value>
+  </data>
+  <data name="it-IT.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Tutti i dati inseriti nel modulo principale andranno persi.</value>
+  </data>
+  <data name="pt-PT.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Ferramentas</value>
+  </data>
+  <data name="pt-PT.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Repor formulário &amp;principal</value>
+  </data>
+  <data name="pt-PT.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Pretende repor o formulário principal?</value>
+  </data>
+  <data name="pt-PT.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Todos os dados introduzidos no formulário principal serão perdidos.</value>
+  </data>
+  <data name="pl-PL.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Narzędzia</value>
+  </data>
+  <data name="pl-PL.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Resetuj formularz &amp;główny</value>
+  </data>
+  <data name="pl-PL.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Czy na pewno zresetować formularz główny?</value>
+  </data>
+  <data name="pl-PL.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Wszystkie dane wprowadzone w formularzu głównym zostaną utracone.</value>
+  </data>
+  <data name="sk-SK.Resources.MenuItemTools" xml:space="preserve">
+    <value>Nás&amp;troje</value>
+  </data>
+  <data name="sk-SK.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Resetovať &amp;hlavný formulár</value>
+  </data>
+  <data name="sk-SK.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Naozaj chcete resetovať hlavný formulár?</value>
+  </data>
+  <data name="sk-SK.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Všetky údaje zadané do hlavného formulára sa stratia.</value>
+  </data>
+  <data name="da-DK.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Værktøjer</value>
+  </data>
+  <data name="da-DK.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Nulstil &amp;hovedformular</value>
+  </data>
+  <data name="da-DK.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Vil du nulstille hovedformularen?</value>
+  </data>
+  <data name="da-DK.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Alle data, der er indtastet i hovedformularen, går tabt.</value>
+  </data>
+  <data name="fi-FI.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Työkalut</value>
+  </data>
+  <data name="fi-FI.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Palauta &amp;päälomake</value>
+  </data>
+  <data name="fi-FI.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Haluatko varmasti palauttaa päälomakkeen oletusarvot?</value>
+  </data>
+  <data name="fi-FI.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Kaikki päälomakkeeseen syötetyt tiedot menetetään.</value>
+  </data>
+  <data name="is-IS.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Verkfæri</value>
+  </data>
+  <data name="is-IS.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Endurstilla &amp;aðalglugga</value>
+  </data>
+  <data name="is-IS.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Viltu endurstilla aðalgluggann?</value>
+  </data>
+  <data name="is-IS.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Öll gögn sem færð hafa verið inn í aðalgluggann glatast.</value>
+  </data>
+  <data name="nb-NO.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Verktøy</value>
+  </data>
+  <data name="nb-NO.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Tilbakestill &amp;hovedskjema</value>
+  </data>
+  <data name="nb-NO.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Vil du tilbakestille hovedskjemaet?</value>
+  </data>
+  <data name="nb-NO.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Alle data som er lagt inn i hovedskjemaet, går tapt.</value>
+  </data>
+  <data name="sv-SE.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Verktyg</value>
+  </data>
+  <data name="sv-SE.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Återställ &amp;huvudformuläret</value>
+  </data>
+  <data name="sv-SE.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Vill du återställa huvudformuläret?</value>
+  </data>
+  <data name="sv-SE.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Alla data som har angetts i huvudformuläret går förlorade.</value>
+  </data>
+  <data name="tr-TR.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Araçlar</value>
+  </data>
+  <data name="tr-TR.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>&amp;Ana formu sıfırla</value>
+  </data>
+  <data name="tr-TR.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Ana formu sıfırlamak istediğinizden emin misiniz?</value>
+  </data>
+  <data name="tr-TR.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Ana forma girilen tüm veriler kaybolacak.</value>
+  </data>
+  <data name="et-EE.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Tööriistad</value>
+  </data>
+  <data name="et-EE.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Lähtesta &amp;põhivorm</value>
+  </data>
+  <data name="et-EE.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Kas soovite põhivormi lähtestada?</value>
+  </data>
+  <data name="et-EE.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Kõik põhivormi sisestatud andmed lähevad kaotsi.</value>
+  </data>
+  <data name="ga-IE.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Uirlisí</value>
+  </data>
+  <data name="ga-IE.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Athshocraigh an &amp;phríomhfhoirm</value>
+  </data>
+  <data name="ga-IE.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>An bhfuil tú cinnte gur mian leat an phríomhfhoirm a athshocrú?</value>
+  </data>
+  <data name="ga-IE.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Caillfear na sonraí go léir a cuireadh isteach sa phríomhfhoirm.</value>
+  </data>
+  <data name="lt-LT.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Įrankiai</value>
+  </data>
+  <data name="lt-LT.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Atkurti &amp;pagrindinę formą</value>
+  </data>
+  <data name="lt-LT.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Ar tikrai norite atkurti pagrindinę formą?</value>
+  </data>
+  <data name="lt-LT.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Visi pagrindinėje formoje įvesti duomenys bus prarasti.</value>
+  </data>
+  <data name="lv-LV.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Rīki</value>
+  </data>
+  <data name="lv-LV.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Atiestatīt &amp;galveno veidlapu</value>
+  </data>
+  <data name="lv-LV.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Vai tiešām vēlaties atiestatīt galveno veidlapu?</value>
+  </data>
+  <data name="lv-LV.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Visi galvenajā veidlapā ievadītie dati tiks zaudēti.</value>
+  </data>
+  <data name="hu-HU.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Eszközök</value>
+  </data>
+  <data name="hu-HU.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>A &amp;főűrlap alaphelyzetbe állítása</value>
+  </data>
+  <data name="hu-HU.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Biztosan alaphelyzetbe állítja a főűrlapot?</value>
+  </data>
+  <data name="hu-HU.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>A főűrlapon megadott összes adat elvész.</value>
+  </data>
+  <data name="mt-MT.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Għodod</value>
+  </data>
+  <data name="mt-MT.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Irrisettja l-formola &amp;prinċipali</value>
+  </data>
+  <data name="mt-MT.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Żgur li trid tirrisettja l-formola prinċipali?</value>
+  </data>
+  <data name="mt-MT.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Id-dejta kollha mdaħħla fil-formola prinċipali tintilef.</value>
+  </data>
+  <data name="nl-NL.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Extra</value>
+  </data>
+  <data name="nl-NL.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>&amp;Hoofdformulier herstellen</value>
+  </data>
+  <data name="nl-NL.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Wilt u het hoofdformulier herstellen?</value>
+  </data>
+  <data name="nl-NL.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Alle gegevens die in het hoofdformulier zijn ingevoerd, gaan verloren.</value>
+  </data>
+  <data name="ro-RO.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Instrumente</value>
+  </data>
+  <data name="ro-RO.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Resetează formularul &amp;principal</value>
+  </data>
+  <data name="ro-RO.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Sigur doriți să resetați formularul principal?</value>
+  </data>
+  <data name="ro-RO.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Toate datele introduse în formularul principal se vor pierde.</value>
+  </data>
+  <data name="el-GR.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Εργαλεία</value>
+  </data>
+  <data name="el-GR.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Επαναφορά της &amp;κύριας φόρμας</value>
+  </data>
+  <data name="el-GR.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Θέλετε σίγουρα να επαναφέρετε την κύρια φόρμα;</value>
+  </data>
+  <data name="el-GR.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Όλα τα δεδομένα που έχουν εισαχθεί στην κύρια φόρμα θα χαθούν.</value>
+  </data>
+  <data name="bs-Latn-BA.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Alati</value>
+  </data>
+  <data name="bs-Latn-BA.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Resetuj &amp;glavni obrazac</value>
+  </data>
+  <data name="bs-Latn-BA.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Želite li zaista resetovati glavni obrazac?</value>
+  </data>
+  <data name="bs-Latn-BA.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Svi podaci uneseni u glavni obrazac bit će izgubljeni.</value>
+  </data>
+  <data name="hr-HR.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Alati</value>
+  </data>
+  <data name="hr-HR.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Vrati &amp;glavni obrazac na početne vrijednosti</value>
+  </data>
+  <data name="hr-HR.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Želite li zaista vratiti glavni obrazac na početne vrijednosti?</value>
+  </data>
+  <data name="hr-HR.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Svi podaci uneseni u glavni obrazac bit će izgubljeni.</value>
+  </data>
+  <data name="sl-SI.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Orodja</value>
+  </data>
+  <data name="sl-SI.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Ponastavi &amp;glavni obrazec</value>
+  </data>
+  <data name="sl-SI.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Ali res želite ponastaviti glavni obrazec?</value>
+  </data>
+  <data name="sl-SI.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Vsi podatki, vneseni v glavni obrazec, bodo izgubljeni.</value>
+  </data>
+  <data name="sr-Latn-ME.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Alati</value>
+  </data>
+  <data name="sr-Latn-ME.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Resetuj &amp;glavni obrazac</value>
+  </data>
+  <data name="sr-Latn-ME.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Želite li zaista da resetujete glavni obrazac?</value>
+  </data>
+  <data name="sr-Latn-ME.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Svi podaci unijeti u glavni obrazac biće izgubljeni.</value>
+  </data>
+  <data name="be-BY.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Інструменты</value>
+  </data>
+  <data name="be-BY.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Скінуць &amp;галоўную форму</value>
+  </data>
+  <data name="be-BY.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Сапраўды скінуць галоўную форму?</value>
+  </data>
+  <data name="be-BY.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Усе даныя, уведзеныя ў галоўную форму, будуць страчаны.</value>
+  </data>
+  <data name="bg-BG.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Инструменти</value>
+  </data>
+  <data name="bg-BG.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Нулиране на &amp;главния формуляр</value>
+  </data>
+  <data name="bg-BG.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Наистина ли искате да нулирате главния формуляр?</value>
+  </data>
+  <data name="bg-BG.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Всички данни, въведени в главния формуляр, ще бъдат загубени.</value>
+  </data>
+  <data name="mk-MK.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Алатки</value>
+  </data>
+  <data name="mk-MK.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Ресетирај го &amp;главниот формулар</value>
+  </data>
+  <data name="mk-MK.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Дали навистина сакате да го ресетирате главниот формулар?</value>
+  </data>
+  <data name="mk-MK.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Сите податоци внесени во главниот формулар ќе бидат изгубени.</value>
+  </data>
+  <data name="sr-Cyrl-RS.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Алати</value>
+  </data>
+  <data name="sr-Cyrl-RS.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Ресетуј &amp;главни образац</value>
+  </data>
+  <data name="sr-Cyrl-RS.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Желите ли заиста да ресетујете главни образац?</value>
+  </data>
+  <data name="sr-Cyrl-RS.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Сви подаци унети у главни образац биће изгубљени.</value>
+  </data>
+  <data name="uk-UA.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Інструменти</value>
+  </data>
+  <data name="uk-UA.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Скинути &amp;головну форму</value>
+  </data>
+  <data name="uk-UA.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Справді скинути головну форму?</value>
+  </data>
+  <data name="uk-UA.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Усі дані, введені в головну форму, буде втрачено.</value>
+  </data>
+  <data name="ru-RU.Resources.MenuItemTools" xml:space="preserve">
+    <value>&amp;Инструменты</value>
+  </data>
+  <data name="ru-RU.Resources.MenuItemMainFormReset" xml:space="preserve">
+    <value>Сбросить &amp;главную форму</value>
+  </data>
+  <data name="ru-RU.Resources.MessageMainFormResetWarningLine1" xml:space="preserve">
+    <value>Вы действительно хотите сбросить главную форму?</value>
+  </data>
+  <data name="ru-RU.Resources.MessageMainFormResetWarningLine2" xml:space="preserve">
+    <value>Все данные, введённые в главную форму, будут потеряны.</value>
+  </data>
 </root>

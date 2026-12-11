@@ -25,7 +25,7 @@ derlemelerini yükleyin. Her projenin çıktısı `bin/Release` klasöründedir.
 
 Uygulama tek bir `MessageForm.exe` dosyası olarak dağıtılır. Çeviriler, simgeler ve x86 WebP kitaplığı
 çalıştırılabilir dosyaya gömülüdür. Dil klasörleri veya uydu kaynak DLL dosyaları gerekmez. WebP yalnızca ilk
-gerektiğinde `%LOCALAPPDATA%/FortSoft/MessageForm/Native` altındaki bir önbelleğe çıkarılır. İçerikleri aynı
+gerektiğinde `%LOCALAPPDATA%/FortSoft/MessageForm` altındaki bir önbelleğe çıkarılır. İçerikleri aynı
 olduğunda dört hedef de aynı yerel kitaplığı yeniden kullanır.
 
 `Resources/Resources.dll` bir derleme girdisidir; çalışma zamanı bağımlılığı değildir. Hazırlık betiği on

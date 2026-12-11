@@ -27,7 +27,7 @@ partajare de rețea.
 
 Aplicația este distribuită ca un singur fișier `MessageForm.exe`. Traducerile, pictogramele și biblioteca WebP
 x86 sunt încorporate în executabil. Nu sunt necesare directoare de limbă sau DLL-uri satelit de resurse. WebP
-este extrasă numai la prima utilizare, într-un cache sub `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Toate
+este extrasă numai la prima utilizare, într-un cache sub `%LOCALAPPDATA%/FortSoft/MessageForm`. Toate
 cele patru ținte reutilizează aceeași bibliotecă nativă atunci când conținutul ei coincide.
 
 `Resources/Resources.dll` este un fișier de intrare pentru compilare, nu o dependență la rulare. Scriptul de

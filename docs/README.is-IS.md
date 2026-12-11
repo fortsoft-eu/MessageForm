@@ -25,7 +25,7 @@ byggingarflýtiminni, svo einnig er hægt að byggja lausnina af netsameign.
 
 Forritinu er dreift sem einni `MessageForm.exe`-skrá. Þýðingar, tákn og x86-WebP-safnið eru felld inn í
 keyrsluskrána. Hvorki þarf tungumálamöppur né sérstakar tungumála-DLL-skrár með tilföngum. WebP er aðeins
-afþjappað þegar þess er fyrst þörf, í flýtiminni undir `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Öll
+afþjappað þegar þess er fyrst þörf, í flýtiminni undir `%LOCALAPPDATA%/FortSoft/MessageForm`. Öll
 fjögur markverkefnin endurnota sama kerfissafnið þegar innihaldið er eins.
 
 `Resources/Resources.dll` er inntak byggingarinnar, ekki keyrsluhæði. Undirbúningsskriftan les öll tíu táknin,

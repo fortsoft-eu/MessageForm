@@ -25,7 +25,7 @@ en lokal buildcache, så løsningen også kan bygges fra en netværksdeling.
 
 Programmet distribueres som én `MessageForm.exe`. Oversættelser, ikoner og x86-WebP-biblioteket er indlejret i
 den eksekverbare fil. Sprogmapper og satellit-DLL'er med ressourcer er ikke nødvendige. WebP pakkes først ud,
-når det skal bruges, i en cache under `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Alle fire mål genbruger
+når det skal bruges, i en cache under `%LOCALAPPDATA%/FortSoft/MessageForm`. Alle fire mål genbruger
 det samme native bibliotek, når indholdet er identisk.
 
 `Resources/Resources.dll` er input til bygningen, ikke en afhængighed ved kørsel. Forberedelsesscriptet læser

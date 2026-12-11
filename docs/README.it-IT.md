@@ -26,7 +26,7 @@ cache di compilazione locale, quindi la soluzione può essere compilata anche da
 
 L’applicazione viene distribuita come singolo file `MessageForm.exe`. Le traduzioni, le icone e la libreria
 WebP x86 sono incorporate nell’eseguibile. Non servono cartelle delle lingue né DLL satellite di risorse. WebP
-viene estratta solo al primo utilizzo, in una cache sotto `%LOCALAPPDATA%/FortSoft/MessageForm/Native`. Tutte
+viene estratta solo al primo utilizzo, in una cache sotto `%LOCALAPPDATA%/FortSoft/MessageForm`. Tutte
 e quattro le destinazioni riutilizzano la stessa libreria nativa se il contenuto coincide.
 
 `Resources/Resources.dll` è un file di input della compilazione, non una dipendenza in fase di esecuzione. Lo
