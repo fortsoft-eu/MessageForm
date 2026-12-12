@@ -78,6 +78,7 @@ namespace MessageForm {
             } else {
                 int height = ClientSize.Height - buttonApply.Height - buttonApply.Margin.Vertical;
                 ClientSize = new Size(ClientSize.Width, height);
+                panel.Dock = DockStyle.Fill;
             }
             Text = new StringBuilder()
                 .Append(Program.GetTitle())
