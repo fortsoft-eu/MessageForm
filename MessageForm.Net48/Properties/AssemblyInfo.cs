@@ -6,12 +6,12 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following 
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("FortSoft Message Form Test")]
-[assembly: AssemblyDescription("Test application for testing the MessageForm class.")]
+[assembly: AssemblyTitle("Test application for testing the MessageForm class.")]
+[assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("FortSoft")]
 [assembly: AssemblyProduct("MessageForm")]
-[assembly: AssemblyCopyright("Copyright © Petr Červinka — FortSoft 2020—2024")]
+[assembly: AssemblyCopyright("Copyright © Petr Červinka — FortSoft 2020—2026")]
 [assembly: AssemblyTrademark("FortSoft")]
 [assembly: AssemblyCulture("")]
 
