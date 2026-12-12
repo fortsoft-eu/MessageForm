@@ -159,7 +159,7 @@
     <value>textBox1</value>
   </data>
   <data name="&gt;&gt;textBox1.Type" xml:space="preserve">
-    <value>FortSoft.Controls.TextBox, MessageForm, Version=1.1.1.1, Culture=neutral, PublicKeyToken=null</value>
+    <value>FortSoft.Controls.TextBox, MessageForm, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;textBox1.Parent" xml:space="preserve">
     <value>contentPanel</value>
@@ -214,7 +214,7 @@
     <value>textBox2</value>
   </data>
   <data name="&gt;&gt;textBox2.Type" xml:space="preserve">
-    <value>FortSoft.Controls.TextBox, MessageForm, Version=1.1.1.1, Culture=neutral, PublicKeyToken=null</value>
+    <value>FortSoft.Controls.TextBox, MessageForm, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;textBox2.Parent" xml:space="preserve">
     <value>contentPanel</value>
@@ -1513,7 +1513,7 @@
     <value>2</value>
   </data>
   <data name="groupBoxMenu.Location" type="System.Drawing.Point, System.Drawing">
-    <value>344, 275</value>
+    <value>344, 281</value>
   </data>
   <data name="groupBoxMenu.Size" type="System.Drawing.Size, System.Drawing">
     <value>150, 85</value>
@@ -1535,6 +1535,138 @@
   </data>
   <data name="&gt;&gt;groupBoxMenu.ZOrder" xml:space="preserve">
     <value>0</value>
+  </data>
+  <data name="radioSystemAppearance.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="radioSystemAppearance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 19</value>
+  </data>
+  <data name="radioSystemAppearance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 17</value>
+  </data>
+  <data name="radioSystemAppearance.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="radioSystemAppearance.Text" xml:space="preserve">
+    <value>System default</value>
+  </data>
+  <data name="&gt;&gt;radioSystemAppearance.Name" xml:space="preserve">
+    <value>radioSystemAppearance</value>
+  </data>
+  <data name="&gt;&gt;radioSystemAppearance.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;radioSystemAppearance.Parent" xml:space="preserve">
+    <value>groupBoxAppearance</value>
+  </data>
+  <data name="&gt;&gt;radioSystemAppearance.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="radioWindowsBasic.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="radioWindowsBasic.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 38</value>
+  </data>
+  <data name="radioWindowsBasic.Size" type="System.Drawing.Size, System.Drawing">
+    <value>98, 17</value>
+  </data>
+  <data name="radioWindowsBasic.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="radioWindowsBasic.Text" xml:space="preserve">
+    <value>Windows Basic</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsBasic.Name" xml:space="preserve">
+    <value>radioWindowsBasic</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsBasic.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsBasic.Parent" xml:space="preserve">
+    <value>groupBoxAppearance</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsBasic.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="radioWindowsStandard.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="radioWindowsStandard.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 57</value>
+  </data>
+  <data name="radioWindowsStandard.Size" type="System.Drawing.Size, System.Drawing">
+    <value>115, 17</value>
+  </data>
+  <data name="radioWindowsStandard.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="radioWindowsStandard.Text" xml:space="preserve">
+    <value>Windows Standard</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsStandard.Name" xml:space="preserve">
+    <value>radioWindowsStandard</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsStandard.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsStandard.Parent" xml:space="preserve">
+    <value>groupBoxAppearance</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsStandard.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="radioWindowsClassic.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="radioWindowsClassic.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 76</value>
+  </data>
+  <data name="radioWindowsClassic.Size" type="System.Drawing.Size, System.Drawing">
+    <value>105, 17</value>
+  </data>
+  <data name="radioWindowsClassic.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="radioWindowsClassic.Text" xml:space="preserve">
+    <value>Windows Classic</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsClassic.Name" xml:space="preserve">
+    <value>radioWindowsClassic</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsClassic.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsClassic.Parent" xml:space="preserve">
+    <value>groupBoxAppearance</value>
+  </data>
+  <data name="&gt;&gt;radioWindowsClassic.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="groupBoxAppearance.Location" type="System.Drawing.Point, System.Drawing">
+    <value>344, 376</value>
+  </data>
+  <data name="groupBoxAppearance.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 104</value>
+  </data>
+  <data name="groupBoxAppearance.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="groupBoxAppearance.Text" xml:space="preserve">
+    <value>Dialog appearance</value>
+  </data>
+  <data name="&gt;&gt;groupBoxAppearance.Name" xml:space="preserve">
+    <value>groupBoxAppearance</value>
+  </data>
+  <data name="&gt;&gt;groupBoxAppearance.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBoxAppearance.Parent" xml:space="preserve">
+    <value>contentPanel</value>
+  </data>
+  <data name="&gt;&gt;groupBoxAppearance.ZOrder" xml:space="preserve">
+    <value>16</value>
   </data>
   <metadata name="mainMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>126, 17</value>
@@ -1631,137 +1763,5 @@
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
     <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="groupBoxAppearance.Location" type="System.Drawing.Point, System.Drawing">
-    <value>344, 366</value>
-  </data>
-  <data name="groupBoxAppearance.Size" type="System.Drawing.Size, System.Drawing">
-    <value>150, 104</value>
-  </data>
-  <data name="groupBoxAppearance.TabIndex" type="System.Int32, mscorlib">
-    <value>17</value>
-  </data>
-  <data name="groupBoxAppearance.Text" xml:space="preserve">
-    <value>Dialog appearance</value>
-  </data>
-  <data name="&gt;&gt;groupBoxAppearance.Name" xml:space="preserve">
-    <value>groupBoxAppearance</value>
-  </data>
-  <data name="&gt;&gt;groupBoxAppearance.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;groupBoxAppearance.Parent" xml:space="preserve">
-    <value>contentPanel</value>
-  </data>
-  <data name="&gt;&gt;groupBoxAppearance.ZOrder" xml:space="preserve">
-    <value>16</value>
-  </data>
-  <data name="radioSystemAppearance.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="radioSystemAppearance.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 19</value>
-  </data>
-  <data name="radioSystemAppearance.Size" type="System.Drawing.Size, System.Drawing">
-    <value>98, 17</value>
-  </data>
-  <data name="radioSystemAppearance.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="radioSystemAppearance.Text" xml:space="preserve">
-    <value>System default</value>
-  </data>
-  <data name="&gt;&gt;radioSystemAppearance.Name" xml:space="preserve">
-    <value>radioSystemAppearance</value>
-  </data>
-  <data name="&gt;&gt;radioSystemAppearance.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;radioSystemAppearance.Parent" xml:space="preserve">
-    <value>groupBoxAppearance</value>
-  </data>
-  <data name="&gt;&gt;radioSystemAppearance.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="radioWindowsBasic.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="radioWindowsBasic.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 38</value>
-  </data>
-  <data name="radioWindowsBasic.Size" type="System.Drawing.Size, System.Drawing">
-    <value>97, 17</value>
-  </data>
-  <data name="radioWindowsBasic.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="radioWindowsBasic.Text" xml:space="preserve">
-    <value>Windows Basic</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsBasic.Name" xml:space="preserve">
-    <value>radioWindowsBasic</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsBasic.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsBasic.Parent" xml:space="preserve">
-    <value>groupBoxAppearance</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsBasic.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="radioWindowsStandard.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="radioWindowsStandard.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 57</value>
-  </data>
-  <data name="radioWindowsStandard.Size" type="System.Drawing.Size, System.Drawing">
-    <value>113, 17</value>
-  </data>
-  <data name="radioWindowsStandard.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="radioWindowsStandard.Text" xml:space="preserve">
-    <value>Windows Standard</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsStandard.Name" xml:space="preserve">
-    <value>radioWindowsStandard</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsStandard.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsStandard.Parent" xml:space="preserve">
-    <value>groupBoxAppearance</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsStandard.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="radioWindowsClassic.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="radioWindowsClassic.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 76</value>
-  </data>
-  <data name="radioWindowsClassic.Size" type="System.Drawing.Size, System.Drawing">
-    <value>105, 17</value>
-  </data>
-  <data name="radioWindowsClassic.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="radioWindowsClassic.Text" xml:space="preserve">
-    <value>Windows Classic</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsClassic.Name" xml:space="preserve">
-    <value>radioWindowsClassic</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsClassic.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsClassic.Parent" xml:space="preserve">
-    <value>groupBoxAppearance</value>
-  </data>
-  <data name="&gt;&gt;radioWindowsClassic.ZOrder" xml:space="preserve">
-    <value>3</value>
   </data>
 </root>

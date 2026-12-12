@@ -686,19 +686,20 @@ namespace MessageForm {
         private void Export(object sender, EventArgs e) {
             try {
                 string timestamp = DateTime.Now.ToString("yyyyMMdd-HHmmss", CultureInfo.InvariantCulture);
-                saveFileDialog.FileName = Path.Combine(saveFileDialog.InitialDirectory,
-                    "MessageBox-export-" + timestamp);
+                saveFileDialog.FileName = "MessageBox-export-" + timestamp;
                 if (!string.IsNullOrEmpty(pendingExportFileName)) {
                     string requested = pendingExportFileName;
                     pendingExportFileName = null;
                     string path = Path.GetFullPath(requested);
                     fileExtensionFilter.SetFilterForPath(path);
                     saveFileDialog.InitialDirectory = Path.GetDirectoryName(path);
-                    saveFileDialog.FileName = path;
+                    saveFileDialog.FileName = Path.GetFileName(path);
                 }
                 saveFileDialog.Filter = fileExtensionFilter.GetFilter();
                 saveFileDialog.FilterIndex = fileExtensionFilter.GetFilterIndex();
                 if (saveFileDialog.ShowDialog(this).Equals(DialogResult.OK)) {
+                    saveFileDialog.InitialDirectory = Path.GetDirectoryName(saveFileDialog.FileName);
+                    settings.LastExportDirectory = saveFileDialog.InitialDirectory;
                     using (Bitmap image = GetMessageForm(settings.DialogAppearance)) {
                         StaticMethods.SaveBitmap(image, saveFileDialog.FileName);
                     }
@@ -711,8 +712,6 @@ namespace MessageForm {
             } catch (Exception exception) {
                 ShowException(exception, Localization.GetText("MessageExportFailed"));
             } finally {
-                saveFileDialog.InitialDirectory = Path.GetDirectoryName(saveFileDialog.FileName);
-                settings.LastExportDirectory = saveFileDialog.InitialDirectory;
                 fileExtensionFilter.SetFilterIndex(saveFileDialog.FilterIndex);
                 settings.ExtensionFilterIndex = fileExtensionFilter.GetFilterIndex();
             }
