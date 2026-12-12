@@ -27,7 +27,7 @@ The following component are licensed under the MIT License:
 
 WebPWrapper
 -----------
-Copyright (c) 2020-2021 Jose M. Piñeiro [WebPWrapper.cs]
+Copyright (c) 2020-2021 Jose M. Piñeiro
 
 
 libwebp 1.1.0
