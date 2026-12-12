@@ -49,7 +49,7 @@ namespace MessageForm {
         /// <summary>
         /// Retains the page setup shared by the main window and information dialogs.
         /// </summary>
-        internal static readonly Print PrintSettings = new Print();
+        internal static readonly Print PrintSettings = FortSoft.Tools.PrintSettings.Create("MainForm");
 #endif
 
         /// <summary>

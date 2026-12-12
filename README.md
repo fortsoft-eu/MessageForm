@@ -60,7 +60,12 @@ selected. MessageForm displays its message in a `Label`, which has no built-in c
 `HelpForm` also accept `useCustomMenu: false` to retain the native edit menu; their default uses
 `ContextMenuStrip`.
 
-The .NET Framework 4.8 target includes the shared text-printing system. Earlier targets omit that system.
+The .NET Framework 4.8 target uses the shared print component with the Windows 11 print panel and
+classic printing on earlier Windows. Legacy framework targets use classic printing. All four targets
+restore the main window's page setup after restart. Page setup, Print preview and Print remain in that
+order. The print profile is stored as XML in the current-user application registry key, under
+Printing.MainForm. The Windows modern print panel controls its printer selection. Print.cs can be reused
+independently; add PrintSettings.cs to enable persistent print profiles.
 Regular-expression searching is available in all targets; the built-in match timeout is enabled only in the
 4.8 target. In print preferences, printer margins use the printer's printable area, while page margins use the
 configured page margins. Run `MessageForm.exe /h` or `MessageForm.exe /?` for command-line help.

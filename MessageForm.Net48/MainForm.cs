@@ -147,6 +147,11 @@ namespace MessageForm {
             };
             saveFileDialog.HelpRequest += new EventHandler(OpenHelp);
             InitializeComponent();
+#if !NET48
+            PrinterSettings printer = pageSettings.PrinterSettings;
+            int[] modernOptions;
+            PrintSettings.Load("MainForm", ref printer, ref pageSettings, out modernOptions);
+#endif
             appearanceButtons = new RadioButton[] {
                 radioSystemAppearance,
                 radioWindowsBasic,
@@ -1138,6 +1143,7 @@ namespace MessageForm {
                 PageSettings selected = FortSoft.Tools.Print.SelectPageSettings(this, pageSettings);
                 if (selected != null) {
                     pageSettings = selected;
+                    PrintSettings.Save("MainForm", pageSettings.PrinterSettings, pageSettings, null);
                 }
 #endif
             } catch (Exception exception) {
@@ -1190,6 +1196,8 @@ namespace MessageForm {
                                 if (printDialog.ShowDialog(this) == DialogResult.OK) {
                                     document.DefaultPageSettings.PrinterSettings = document.PrinterSettings;
                                     pageSettings = document.DefaultPageSettings;
+                                    PrintSettings.Save("MainForm", document.PrinterSettings,
+                                        pageSettings, null);
                                     document.Print();
                                 }
                             }
@@ -1205,8 +1213,9 @@ namespace MessageForm {
                             new HelpEventHandler(OpenHelp),
                             print);
 #else
+                        MethodInvoker print = new MethodInvoker(() => PrintOutput(false));
                         FortSoft.Tools.Print.ShowPreview(this, document, caption,
-                            new HelpEventHandler(OpenHelp));
+                            new HelpEventHandler(OpenHelp), print);
 #endif
                     }
                 }

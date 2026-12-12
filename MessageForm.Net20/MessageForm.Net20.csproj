@@ -113,6 +113,9 @@
       <Link>Print.cs</Link>
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="..\MessageForm.Net48\PrintSettings.cs">
+      <Link>PrintSettings.cs</Link>
+    </Compile>
     <Compile Include="..\MessageForm.Net48\ComboBox.cs">
       <Link>ComboBox.cs</Link>
       <SubType>Component</SubType>
