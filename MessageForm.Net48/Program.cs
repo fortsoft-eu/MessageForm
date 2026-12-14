@@ -305,8 +305,7 @@ namespace MessageForm {
         /// Displays the same local switch reference for the application menu, the tester and /h.
         /// </summary>
         internal static void ShowCommandLineHelp(IWin32Window owner) {
-            string title = Localization.GetText("MenuItemCommandLineHelp").Replace("&", string.Empty);
-            MessageBox.Show(owner, GetCommandLineHelp(), GetTitle(title), MessageBoxButtons.OK,
+            MessageBox.Show(owner, GetCommandLineHelp(), Application.ProductName, MessageBoxButtons.OK,
                 MessageBoxIcon.Information);
         }
 
