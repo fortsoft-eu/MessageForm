@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using System;
@@ -118,6 +118,45 @@ namespace FortSoft.Controls {
             set {
                 base.MaxDropDownItems = value;
             }
+        }
+
+        /// <summary>
+        /// Gets or sets whether Insert enables character overwrite in the editable portion.
+        /// </summary>
+        [DefaultValue(false)]
+        public bool OverwriteEnabled { get; set; }
+
+        /// <summary>
+        /// Prepares the overwrite selection before the key is processed normally.
+        /// </summary>
+        protected override void OnKeyPress(KeyPressEventArgs e) {
+            base.OnKeyPress(e);
+            if (!OverwriteEnabled
+                    || !IsKeyLocked(Keys.Insert)
+                    || e.Handled
+                    || char.IsControl(e.KeyChar)
+                    || DropDownStyle == ComboBoxStyle.DropDownList
+                    || SelectionLength != 0) {
+                return;
+            }
+            int start = SelectionStart;
+            string text = Text;
+            if (start >= text.Length || text[start] == '\r' || text[start] == '\n') {
+                return;
+            }
+            if (char.IsLowSurrogate(e.KeyChar) && start > 0 && char.IsHighSurrogate(text[start - 1])) {
+                return;
+            }
+            if (char.IsLowSurrogate(text[start]) && start > 0 && char.IsHighSurrogate(text[start - 1])) {
+                start--;
+            }
+            int length = 1;
+            if (char.IsHighSurrogate(text[start])
+                    && start + 1 < text.Length
+                    && char.IsLowSurrogate(text[start + 1])) {
+                length = 2;
+            }
+            Select(start, length);
         }
 
         /// <summary>

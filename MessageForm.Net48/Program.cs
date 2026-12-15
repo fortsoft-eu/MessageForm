@@ -265,7 +265,8 @@ namespace MessageForm {
             FindForm.ModelessFactory = () => {
                 FindForm form = new FindForm(Localization.GetMenuText) {
                     Text = GetTitle(Localization.GetText("CaptionFind")),
-                    Icon = LoadEmbeddedIcon(8)
+                    Icon = LoadEmbeddedIcon(8),
+                    OverwriteEnabled = true
                 };
                 form.HelpRequested += new HelpEventHandler((sender, e) => {
                     ShowHelp();

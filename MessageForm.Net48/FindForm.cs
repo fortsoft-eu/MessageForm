@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  **
- * Last modified for version 1.1.1.1
+ * Last modified for version 2.0.0.0
  */
 
 using System;
@@ -269,6 +269,19 @@ namespace FortSoft.Tools {
         /// Gets or sets the factory used to create the shared modeless Find window.
         /// </summary>
         public static FormFactory ModelessFactory { get; set; }
+
+        /// <summary>
+        /// Gets or sets whether Insert enables character overwrite in the search field.
+        /// </summary>
+        [DefaultValue(false)]
+        public bool OverwriteEnabled {
+            get {
+                return comboBoxFind.OverwriteEnabled;
+            }
+            set {
+                comboBoxFind.OverwriteEnabled = value;
+            }
+        }
 
         /// <summary>
         /// Creates the search dialog and initializes its controls.
